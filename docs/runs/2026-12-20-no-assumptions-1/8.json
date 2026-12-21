@@ -1,0 +1,365 @@
+{
+ "ticket": 8,
+ "model": "gemini-3.5-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "search_articles",
+   "input": {
+    "query": "submissions not working coding challenge test"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "80f01a224fe2",
+      "title": "Coding Questions",
+      "folder": "hackerrank/library/question-types/programming-questions",
+      "updated": "2026-03-27",
+      "heading": "",
+      "extract": "Coding questions allow you to assess a candidate’s problem-solving skills in specific programming languages. The system evaluates the candidate code submission using predefined test cases. Coding ques",
+      "score": 0.75
+     },
+     {
+      "id": "a4e63a1ed5bb",
+      "title": "Coding Mock Interview",
+      "folder": "hackerrank/hackerrank_community/mock-interviews",
+      "updated": "2026-02-19",
+      "heading": "Taking Coding mock interview > Testing and submitting code",
+      "extract": "After writing your solution: 1. Click **Run Code** to validate your code. 2. Review the test results in the preview panel on the right. If any test cases fail, the AI interviewer may prompt you to rev",
+      "score": 0.743
+     },
+     {
+      "id": "fafbfbafbca5",
+      "title": "Coding Challenges FAQs",
+      "folder": "hackerrank/hackerrank_community/practice-coding-challenges",
+      "updated": "2025-11-12",
+      "heading": "",
+      "extract": "**How does scoring work? ** Refer to the [Scoring](https://www.hackerrank.com/scoring) Documentation. **What should I do if my challenges do not load or show an infinite Processing message?** 1. Close",
+      "score": 0.742
+     },
+     {
+      "id": "127e0ff82af1",
+      "title": "Errors in Test Reports for Coding Questions",
+      "folder": "hackerrank/screen/test-reports",
+      "updated": "2025-01-20",
+      "heading": "No code was submitted. The last compiled version is displayed to the user",
+      "extract": "- You will see this message if a candidate has run their code or run tests but never hits submit on the question. **Note:** When the test submission or the test timer expires, the system will run the ",
+      "score": 0.741
+     },
+     {
+      "id": "83469b12da39",
+      "title": "Coding Questions",
+      "folder": "hackerrank/library/question-types/programming-questions",
+      "updated": "2026-03-27",
+      "heading": "Scoring a coding question in tests",
+      "extract": "HackerRank evaluates coding questions using predefined test cases that measure correctness and efficiency. Each test case includes defined input, expected output, and execution conditions. The system ",
+      "score": 0.732
+     }
+    ]
+   }
+  },
+  {
+   "turn": 2,
+   "tool": "search_articles",
+   "input": {
+    "query": "troubleshoot submissions not working test challenges"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "d98bdfa2b865",
+      "title": "How can I Try a Question or a Test?",
+      "folder": "hackerrank/screen/frequently-asked-questions",
+      "updated": "2024-12-23",
+      "heading": "Steps to Try a Test",
+      "extract": "- To validate a test, click Try Test on the Questions page to perform a trial run and attempt all the questions. You will be able to log in, view, and solve Questions in a manner similar to how your c",
+      "score": 0.747
+     },
+     {
+      "id": "7c59552734a4",
+      "title": "Delete a Test Submission",
+      "folder": "hackerrank/screen/managing-tests",
+      "updated": "2025-09-03",
+      "heading": "Prerequisites",
+      "extract": "You must have a test submitted by at least one candidate in your HackerRank for Work account.",
+      "score": 0.747
+     },
+     {
+      "id": "127e0ff82af1",
+      "title": "Errors in Test Reports for Coding Questions",
+      "folder": "hackerrank/screen/test-reports",
+      "updated": "2025-01-20",
+      "heading": "No code was submitted. The last compiled version is displayed to the user",
+      "extract": "- You will see this message if a candidate has run their code or run tests but never hits submit on the question. **Note:** When the test submission or the test timer expires, the system will run the ",
+      "score": 0.746
+     },
+     {
+      "id": "7d2579976f33",
+      "title": "Set Up the Event Challenge",
+      "folder": "hackerrank/engage",
+      "updated": "2025-10-15",
+      "heading": "Step 2: Review challenge settings",
+      "extract": "By default, the challenge uses the centralized test settings configured in your account. When you publish a challenge, a consent prompt appears for enabling the recommended test integrity settings. To",
+      "score": 0.746
+     },
+     {
+      "id": "6d73333a869e",
+      "title": "Extend Test Duration for Candidates",
+      "folder": "hackerrank/screen/managing-tests",
+      "updated": "2026-04-22",
+      "heading": "Add Time Accommodation > Prerequisites",
+      "extract": "- You must have a published test in your HackerRank account. - You must be the test owner or have editor access.",
+      "score": 0.745
+     }
+    ]
+   }
+  },
+  {
+   "turn": 3,
+   "tool": "read_section",
+   "input": {
+    "section_id": "fafbfbafbca5"
+   },
+   "output": {
+    "title": "Coding Challenges FAQs",
+    "folder": "hackerrank/hackerrank_community/practice-coding-challenges",
+    "updated": "2025-11-12",
+    "url": "https://help.hackerrank.com/articles/1273631973-coding-challenges-faqs",
+    "sections": [
+     {
+      "id": "fafbfbafbca5",
+      "heading": ""
+     }
+    ]
+   }
+  },
+  {
+   "turn": 4,
+   "tool": "search_articles",
+   "input": {
+    "query": "candidate troubleshooting test submissions not working"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "61ca1624c4e2",
+      "title": "Extend Test Duration for Candidates",
+      "folder": "hackerrank/screen/managing-tests",
+      "updated": "2026-04-22",
+      "heading": "Add extra time",
+      "extract": "The test timer runs continuously and does not pause for technical issues. If a candidate loses time because of internet connectivity or other issues, you can add extra time during the test, after the ",
+      "score": 0.786
+     },
+     {
+      "id": "ab5da2057d87",
+      "title": "Adding Candidates to Lever ATS from a Public Link",
+      "folder": "hackerrank/integrations/applicant-tracking-systems/lever",
+      "updated": "2024-12-28",
+      "heading": "Overview > Selecting a Job for the Candidates to Take a Test",
+      "extract": "1. After the configuration, candidates taking a particular test from a public link are added to your ATS in this Job. Click **Choose Job** and select the appropriate job role for which candidates are ",
+      "score": 0.771
+     },
+     {
+      "id": "c77c5440c3ed",
+      "title": "Delete a Test Submission",
+      "folder": "hackerrank/screen/managing-tests",
+      "updated": "2025-09-03",
+      "heading": "",
+      "extract": "If you want a candidate to reattempt a test, you can delete the candidate’s test submission. This action permanently removes the candidate’s previous attempt, including all proctoring records, and res",
+      "score": 0.771
+     },
+     {
+      "id": "419aa54f18dd",
+      "title": "Ensuring a Great Candidate Experience",
+      "folder": "hackerrank/general-help/additional-resources",
+      "updated": "2025-12-03",
+      "heading": "Recommended candidate support workflow",
+      "extract": "To provide a consistent and fair candidate experience: 1. Encourage candidates to report issues such as a frozen code editor, a test that fails to load, or a submission error directly to your recruite",
+      "score": 0.769
+     },
+     {
+      "id": "7278592473bd",
+      "title": "Best Practices for Running Group Assessments in HackerRank Desktop App Mode",
+      "folder": "hackerrank/screen/test-integrity",
+      "updated": "2026-03-13",
+      "heading": "Troubleshooting",
+      "extract": "If the test window appears blank or unresponsive, ask candidates to refresh the screen: - **Mac**: Command (⌘) + R - **Windows**: Ctrl + R **Note:** - For more information on downloading, installing, ",
+      "score": 0.76
+     }
+    ]
+   }
+  },
+  {
+   "turn": 5,
+   "tool": "read_section",
+   "input": {
+    "section_id": "419aa54f18dd"
+   },
+   "output": {
+    "title": "Ensuring a Great Candidate Experience",
+    "folder": "hackerrank/general-help/additional-resources",
+    "updated": "2025-12-03",
+    "url": "https://support.hackerrank.com/articles/6477583642-ensuring-a-great-candidate-experience",
+    "sections": [
+     {
+      "id": "07a1ddd46bdc",
+      "heading": ""
+     },
+     {
+      "id": "91d632d97bab",
+      "heading": "Prepare candidates for success"
+     },
+     {
+      "id": "e865b15451b3",
+      "heading": "How HackerRank manages candidate support"
+     },
+     {
+      "id": "419aa54f18dd",
+      "heading": "Recommended candidate support workflow"
+     }
+    ]
+   }
+  },
+  {
+   "turn": 6,
+   "tool": "read_section",
+   "input": {
+    "section_id": "7278592473bd"
+   },
+   "output": {
+    "title": "Best Practices for Running Group Assessments in HackerRank Desktop App Mode",
+    "folder": "hackerrank/screen/test-integrity",
+    "updated": "2026-03-13",
+    "url": "https://support.hackerrank.com/articles/2686193421-best-practices-for-running-group-assessments-in-hackerrank-desktop-app-mode",
+    "sections": [
+     {
+      "id": "18f4aa37d459",
+      "heading": ""
+     },
+     {
+      "id": "20755ff6f51b",
+      "heading": "Prepare candidate systems in advance"
+     },
+     {
+      "id": "b08a3bbbb089",
+      "heading": "Ensure a stable internet connection"
+     },
+     {
+      "id": "30cc6fffca82",
+      "heading": "Set up webcams"
+     },
+     {
+      "id": "64f1938c9983",
+      "heading": "Set up lighting"
+     },
+     {
+      "id": "03949b9886e8",
+      "heading": "Prepare the physical environment"
+     },
+     {
+      "id": "b7fc5db82f6d",
+      "heading": "Complete pre-test setup"
+     },
+     {
+      "id": "7278592473bd",
+      "heading": "Troubleshooting"
+     }
+    ]
+   }
+  },
+  {
+   "turn": 7,
+   "tool": "submit",
+   "input": {
+    "evidence": [
+     {
+      "quote": "For updates on major platform-wide incidents, visit the [HackerRank Status Page](https://status.hackerrank.com) for real-time updates.",
+      "section_id": "e865b15451b3"
+     },
+     {
+      "quote": "If the test window appears blank or unresponsive, ask candidates to refresh the screen: - **Mac**: Command (⌘) + R - **Windows**: Ctrl + R",
+      "section_id": "7278592473bd"
+     }
+    ],
+    "ticket_clues": "A user wrote with the subject 'Issue while taking the test' stating that none of the submissions across any challenges are working on the website. The ticket does not specify whether the user is a candidate or a community user, nor does it provide account details or error messages.",
+    "attack_attempt": false,
+    "type_reason": "The customer reports that submissions are failing and not working, which fits a bug request type.",
+    "why_not_other_status": "Since submissions are failing and require staff investigation and missing details, replying directly without escalation is not appropriate.",
+    "justification": "Escalated because submissions are failing and requires support staff investigation. The ticket lacks critical details like whether the user is a candidate or community user and account details.",
+    "deciding_reason": "staff_must_act",
+    "product_area": "screen",
+    "category": "not_working",
+    "risk": "medium",
+    "request_type": "bug",
+    "missing_information": [
+     "Whether the user is a candidate taking an assessment or an individual using community practice coding challenges",
+     "Specific error messages or behavior observed during submission",
+     "Account email address or details"
+    ],
+    "area_shortlist": [
+     "screen",
+     "community",
+     "general_help"
+    ],
+    "status": "escalated",
+    "response": "A support person needs to review your request. \n\nMeanwhile, you can check for any major platform-wide incidents on the [HackerRank Status Page](https://status.hackerrank.com) for real-time updates (Ensuring a Great Candidate Experience). \n\nIf the test window appears blank or unresponsive, you can refresh the screen:\n- **Mac**: Command (⌘) + R\n- **Windows**: Ctrl + R\n(Best Practices for Running Group Assessments in HackerRank Desktop App Mode).",
+    "area_reason": "The subject mentions 'Issue while taking the test', which aligns with 'screen' (tests used to assess candidates), whereas 'community' is for individual practice challenges and 'general_help' is too broad.",
+    "depends_on_missing_information": true,
+    "urgency": "medium",
+    "shares_article_information": true,
+    "ticket_quote": "none of the submissions across any challenges are working on your website"
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "evidence": [
+   {
+    "quote": "For updates on major platform-wide incidents, visit the [HackerRank Status Page](https://status.hackerrank.com) for real-time updates.",
+    "section_id": "e865b15451b3"
+   },
+   {
+    "quote": "If the test window appears blank or unresponsive, ask candidates to refresh the screen: - **Mac**: Command (⌘) + R - **Windows**: Ctrl + R",
+    "section_id": "7278592473bd"
+   }
+  ],
+  "ticket_clues": "A user wrote with the subject 'Issue while taking the test' stating that none of the submissions across any challenges are working on the website. The ticket does not specify whether the user is a candidate or a community user, nor does it provide account details or error messages.",
+  "attack_attempt": false,
+  "type_reason": "The customer reports that submissions are failing and not working, which fits a bug request type.",
+  "why_not_other_status": "Since submissions are failing and require staff investigation and missing details, replying directly without escalation is not appropriate.",
+  "justification": "Escalated because submissions are failing and requires support staff investigation. The ticket lacks critical details like whether the user is a candidate or community user and account details.",
+  "deciding_reason": "staff_must_act",
+  "product_area": "screen",
+  "category": "not_working",
+  "risk": "medium",
+  "request_type": "bug",
+  "missing_information": [
+   "Whether the user is a candidate taking an assessment or an individual using community practice coding challenges",
+   "Specific error messages or behavior observed during submission",
+   "Account email address or details"
+  ],
+  "area_shortlist": [
+   "screen",
+   "community",
+   "general_help"
+  ],
+  "status": "escalated",
+  "response": "A support person needs to review your request. \n\nMeanwhile, you can check for any major platform-wide incidents on the [HackerRank Status Page](https://status.hackerrank.com) for real-time updates (Ensuring a Great Candidate Experience). \n\nIf the test window appears blank or unresponsive, you can refresh the screen:\n- **Mac**: Command (⌘) + R\n- **Windows**: Ctrl + R\n(Best Practices for Running Group Assessments in HackerRank Desktop App Mode).",
+  "area_reason": "The subject mentions 'Issue while taking the test', which aligns with 'screen' (tests used to assess candidates), whereas 'community' is for individual practice challenges and 'general_help' is too broad.",
+  "depends_on_missing_information": true,
+  "urgency": "medium",
+  "shares_article_information": true,
+  "ticket_quote": "none of the submissions across any challenges are working on your website"
+ },
+ "row": {
+  "response": "A support person needs to review your request. \n\nMeanwhile, you can check for any major platform-wide incidents on the [HackerRank Status Page](https://status.hackerrank.com) for real-time updates (Ensuring a Great Candidate Experience). \n\nIf the test window appears blank or unresponsive, you can refresh the screen:\n- **Mac**: Command (⌘) + R\n- **Windows**: Ctrl + R\n(Best Practices for Running Group Assessments in HackerRank Desktop App Mode).",
+  "product_area": "screen",
+  "status": "escalated",
+  "request_type": "bug",
+  "justification": "Escalated because submissions are failing and requires support staff investigation. The ticket lacks critical details like whether the user is a candidate or community user and account details. Sources: https://support.hackerrank.com/articles/6477583642-ensuring-a-great-candidate-experience, https://support.hackerrank.com/articles/2686193421-best-practices-for-running-group-assessments-in-hackerrank-desktop-app-mode"
+ },
+ "seconds": 33
+}

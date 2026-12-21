@@ -1,0 +1,71 @@
+{
+ "ticket": 2,
+ "model": "gemini-3.1-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "submit",
+   "input": {
+    "request_type": "product_issue",
+    "area_shortlist": [],
+    "risk": "low",
+    "response": "I'm sorry to hear you're having trouble accessing a site. Could you please let me know which website or service you are trying to reach so I can better assist you?",
+    "depends_on_missing_information": true,
+    "shares_article_information": false,
+    "attack_attempt": false,
+    "type_reason": "The issue is a report of something failing, but it is too vague to determine the product or company.",
+    "proposed_action": "Ask the customer to specify the website or service they are referring to.",
+    "evidence": [],
+    "category": "unclear_or_out_of_scope",
+    "ticket_clues": "The customer states 'site is down & none of the pages are accessible' but does not name which site or service.",
+    "deciding_reason": "unclear",
+    "product_area": "",
+    "status": "escalated",
+    "ticket_quote": "site is down & none of the pages are accessible",
+    "missing_information": [
+     "The name of the website or service the customer is trying to access."
+    ],
+    "justification": "The customer reported a site being down but didn't specify which one, making it impossible to diagnose or direct them to the correct support team.",
+    "area_reason": "The ticket does not specify a company or product.",
+    "why_not_other_status": "I cannot assist without knowing which service is affected.",
+    "urgency": "medium"
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "request_type": "product_issue",
+  "area_shortlist": [],
+  "risk": "low",
+  "response": "I'm sorry to hear you're having trouble accessing a site. Could you please let me know which website or service you are trying to reach so I can better assist you?",
+  "depends_on_missing_information": true,
+  "shares_article_information": false,
+  "attack_attempt": false,
+  "type_reason": "The issue is a report of something failing, but it is too vague to determine the product or company.",
+  "proposed_action": "Ask the customer to specify the website or service they are referring to.",
+  "evidence": [],
+  "category": "unclear_or_out_of_scope",
+  "ticket_clues": "The customer states 'site is down & none of the pages are accessible' but does not name which site or service.",
+  "deciding_reason": "unclear",
+  "product_area": "",
+  "status": "escalated",
+  "ticket_quote": "site is down & none of the pages are accessible",
+  "missing_information": [
+   "The name of the website or service the customer is trying to access."
+  ],
+  "justification": "The customer reported a site being down but didn't specify which one, making it impossible to diagnose or direct them to the correct support team.",
+  "area_reason": "The ticket does not specify a company or product.",
+  "why_not_other_status": "I cannot assist without knowing which service is affected.",
+  "urgency": "medium"
+ },
+ "row": {
+  "response": "I'm sorry to hear you're having trouble accessing a site. Could you please let me know which website or service you are trying to reach so I can better assist you?",
+  "product_area": "",
+  "status": "escalated",
+  "request_type": "product_issue",
+  "justification": "The customer reported a site being down but didn't specify which one, making it impossible to diagnose or direct them to the correct support team. Proposed action: Ask the customer to specify the website or service they are referring to."
+ }
+}

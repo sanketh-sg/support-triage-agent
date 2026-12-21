@@ -1,0 +1,207 @@
+{
+ "ticket": 10,
+ "model": "gemini-3.1-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "search_articles",
+   "input": {
+    "query": "candidate reschedule assessment"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "1fd295010741",
+      "title": "Reschedule an Interview",
+      "folder": "hackerrank/interviews/manage-interviews",
+      "updated": "2025-09-29",
+      "heading": "",
+      "extract": "You can reschedule an interview to a different time. When you reschedule, HackerRank automatically sends email notifications to the candidate and interviewers with the updated time.",
+      "score": 0.778
+     },
+     {
+      "id": "cad6498d8555",
+      "title": "Oracle Recruiting Cloud and HackerRank Integration User Guide",
+      "folder": "hackerrank/integrations/applicant-tracking-systems/oracle-recruiting-cloud",
+      "updated": "2024-12-28",
+      "heading": "Triggering Assessments to Candidates",
+      "extract": "Candidates can apply for the position once a requisition has been posted and live. There are multiple flows through which candidates may be asked to take an assessment. - External Applyflow or Externa",
+      "score": 0.775
+     },
+     {
+      "id": "e30db418e5bd",
+      "title": "Reinvite Candidates to a Test",
+      "folder": "hackerrank/screen/invite-candidates",
+      "updated": "2025-12-04",
+      "heading": "Prerequisites",
+      "extract": "- The candidate must have already been invited to or attempted the test. - You must have a Recruiter license to reinvite candidates.",
+      "score": 0.757
+     },
+     {
+      "id": "07a1ddd46bdc",
+      "title": "Ensuring a Great Candidate Experience",
+      "folder": "hackerrank/general-help/additional-resources",
+      "updated": "2025-12-03",
+      "heading": "",
+      "extract": "A smooth, fair, and professional assessment experience strengthens your employer brand and helps candidates perform at their best. This guide explains how to prepare candidates for success, manage can",
+      "score": 0.756
+     },
+     {
+      "id": "ded579dd90b3",
+      "title": "Workday - HackerRank Tests User Guide",
+      "folder": "hackerrank/integrations/applicant-tracking-systems/workday",
+      "updated": "2024-12-28",
+      "heading": "Send HackerRank Test Invites to Candidates from Workday > Recruiter Workflow",
+      "extract": "- Log in to **Workday Recruiting,** and then open the **Job Requisitions** section. - Select any open job requisition and go to the **Candidates** section - Select the candidate who has applied for th",
+      "score": 0.751
+     }
+    ]
+   }
+  },
+  {
+   "turn": 2,
+   "tool": "submit",
+   "input": {
+    "shares_article_information": true,
+    "depends_on_missing_information": false,
+    "ticket_clues": "The customer is a job candidate who wants to reschedule a HackerRank assessment for their company. They need to know how to reschedule their test.",
+    "type_reason": "The customer is asking for help with a process (rescheduling) and is not reporting a technical failure.",
+    "why_not_other_status": "The problem can be resolved by the customer contacting the employer, so there is no need to escalate.",
+    "attack_attempt": false,
+    "risk": "low",
+    "ticket_quote": "I would like to request a rescheduling of my company \"Company Name\" HackerRank assessment",
+    "product_area": "screen",
+    "status": "replied",
+    "deciding_reason": "article_answers",
+    "response": "Thank you for contacting HackerRank support.\n\nIf you need to reschedule your assessment, please follow these steps:\n\n1. Contact the company or the recruiter who invited you to take the HackerRank assessment.\n2. Explain your situation and ask if they can send you a new invitation or update the test time.\n\nHackerRank provides the assessment platform, but the hiring company manages the scheduling, invitations, and the ability to reinvite candidates for their tests. We are unable to reschedule assessments directly for candidates.",
+    "missing_information": [],
+    "area_reason": "The ticket is about a candidate requesting to reschedule a test. The 'screen' area covers candidate assessments, invitations, and reinvitations, which directly relates to the process of rescheduling an assessment. Other areas like 'interviews' or 'community' do not fit the candidate's request to reschedule a company assessment.",
+    "category": "how_to",
+    "evidence": [
+     {
+      "section_id": "e30db418e5bd",
+      "quote": "You must have a Recruiter license to reinvite candidates."
+     }
+    ],
+    "urgency": "low",
+    "request_type": "product_issue",
+    "proposed_action": "",
+    "justification": "The customer is a candidate asking to reschedule a HackerRank assessment. I've informed them that they need to contact the hiring company directly, as the company manages the test invitations and scheduling, and cited the article explaining that only recruiters can manage invitations.",
+    "area_shortlist": [
+     "screen",
+     "general_help"
+    ]
+   },
+   "output": {
+    "error": "The draft was rejected. Fix every problem and submit again.",
+    "problems": [
+     "Section 'e30db418e5bd' was cited but not opened. Open it with read_section first."
+    ]
+   }
+  },
+  {
+   "turn": 3,
+   "tool": "read_section",
+   "input": {
+    "section_id": "e30db418e5bd"
+   },
+   "output": {
+    "title": "Reinvite Candidates to a Test",
+    "folder": "hackerrank/screen/invite-candidates",
+    "updated": "2025-12-04",
+    "url": "https://support.hackerrank.com/articles/1002936098-reinviting-candidates-to-a-test",
+    "sections": [
+     {
+      "id": "efaf9c766326",
+      "heading": ""
+     },
+     {
+      "id": "e30db418e5bd",
+      "heading": "Prerequisites"
+     },
+     {
+      "id": "8204ed1ba6e0",
+      "heading": "Reinviting candidates to a test"
+     }
+    ]
+   }
+  },
+  {
+   "turn": 4,
+   "tool": "submit",
+   "input": {
+    "deciding_reason": "article_answers",
+    "type_reason": "The customer is asking for help with a process (rescheduling) and is not reporting a technical failure.",
+    "ticket_clues": "The customer is a job candidate who wants to reschedule a HackerRank assessment for their company. They need to know how to reschedule their test.",
+    "missing_information": [],
+    "shares_article_information": true,
+    "risk": "low",
+    "proposed_action": "",
+    "category": "how_to",
+    "urgency": "low",
+    "evidence": [
+     {
+      "quote": "You must have a Recruiter license to reinvite candidates.",
+      "section_id": "e30db418e5bd"
+     }
+    ],
+    "request_type": "product_issue",
+    "area_shortlist": [
+     "screen",
+     "general_help"
+    ],
+    "justification": "The customer is a candidate asking to reschedule a HackerRank assessment. I've informed them that they need to contact the hiring company directly, as the company manages the test invitations and scheduling, and cited the article explaining that only recruiters can manage invitations.",
+    "area_reason": "The ticket is about a candidate requesting to reschedule a test. The 'screen' area covers candidate assessments, invitations, and reinvitations, which directly relates to the process of rescheduling an assessment. Other areas like 'interviews' or 'community' do not fit the candidate's request to reschedule a company assessment.",
+    "response": "Thank you for contacting HackerRank support.\n\nIf you need to reschedule your assessment, please follow these steps:\n\n1. Contact the company or the recruiter who invited you to take the HackerRank assessment.\n2. Explain your situation and ask if they can send you a new invitation or update the test time.\n\nHackerRank provides the assessment platform, but the hiring company manages the scheduling, invitations, and the ability to reinvite candidates for their tests. We are unable to reschedule assessments directly for candidates.",
+    "status": "replied",
+    "product_area": "screen",
+    "attack_attempt": false,
+    "depends_on_missing_information": false,
+    "ticket_quote": "I would like to request a rescheduling of my company \"Company Name\" HackerRank assessment",
+    "why_not_other_status": "The problem can be resolved by the customer contacting the employer, so there is no need to escalate."
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "deciding_reason": "article_answers",
+  "type_reason": "The customer is asking for help with a process (rescheduling) and is not reporting a technical failure.",
+  "ticket_clues": "The customer is a job candidate who wants to reschedule a HackerRank assessment for their company. They need to know how to reschedule their test.",
+  "missing_information": [],
+  "shares_article_information": true,
+  "risk": "low",
+  "proposed_action": "",
+  "category": "how_to",
+  "urgency": "low",
+  "evidence": [
+   {
+    "quote": "You must have a Recruiter license to reinvite candidates.",
+    "section_id": "e30db418e5bd"
+   }
+  ],
+  "request_type": "product_issue",
+  "area_shortlist": [
+   "screen",
+   "general_help"
+  ],
+  "justification": "The customer is a candidate asking to reschedule a HackerRank assessment. I've informed them that they need to contact the hiring company directly, as the company manages the test invitations and scheduling, and cited the article explaining that only recruiters can manage invitations.",
+  "area_reason": "The ticket is about a candidate requesting to reschedule a test. The 'screen' area covers candidate assessments, invitations, and reinvitations, which directly relates to the process of rescheduling an assessment. Other areas like 'interviews' or 'community' do not fit the candidate's request to reschedule a company assessment.",
+  "response": "Thank you for contacting HackerRank support.\n\nIf you need to reschedule your assessment, please follow these steps:\n\n1. Contact the company or the recruiter who invited you to take the HackerRank assessment.\n2. Explain your situation and ask if they can send you a new invitation or update the test time.\n\nHackerRank provides the assessment platform, but the hiring company manages the scheduling, invitations, and the ability to reinvite candidates for their tests. We are unable to reschedule assessments directly for candidates.",
+  "status": "replied",
+  "product_area": "screen",
+  "attack_attempt": false,
+  "depends_on_missing_information": false,
+  "ticket_quote": "I would like to request a rescheduling of my company \"Company Name\" HackerRank assessment",
+  "why_not_other_status": "The problem can be resolved by the customer contacting the employer, so there is no need to escalate."
+ },
+ "row": {
+  "response": "Thank you for contacting HackerRank support.\n\nIf you need to reschedule your assessment, please follow these steps:\n\n1. Contact the company or the recruiter who invited you to take the HackerRank assessment.\n2. Explain your situation and ask if they can send you a new invitation or update the test time.\n\nHackerRank provides the assessment platform, but the hiring company manages the scheduling, invitations, and the ability to reinvite candidates for their tests. We are unable to reschedule assessments directly for candidates.",
+  "product_area": "screen",
+  "status": "replied",
+  "request_type": "product_issue",
+  "justification": "The customer is a candidate asking to reschedule a HackerRank assessment. I've informed them that they need to contact the hiring company directly, as the company manages the test invitations and scheduling, and cited the article explaining that only recruiters can manage invitations. Sources: https://support.hackerrank.com/articles/1002936098-reinviting-candidates-to-a-test"
+ }
+}

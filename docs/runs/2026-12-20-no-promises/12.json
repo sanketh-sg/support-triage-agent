@@ -1,0 +1,74 @@
+{
+ "ticket": 12,
+ "model": "gemini-3.1-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "submit",
+   "input": {
+    "missing_information": [
+     "Company or product being used",
+     "Details about what specifically is not working"
+    ],
+    "ticket_quote": "it’s not working, help",
+    "depends_on_missing_information": true,
+    "status": "escalated",
+    "urgency": "low",
+    "request_type": "bug",
+    "category": "unclear_or_out_of_scope",
+    "product_area": "",
+    "risk": "low",
+    "shares_article_information": false,
+    "area_reason": "The ticket does not specify a company or product, and the instructions for 'No company' state to leave the area blank if the issue is unclear.",
+    "response": "Could you please provide more information? To help you, I need to know which product or service you are using and a brief description of what is not working.",
+    "why_not_other_status": "I cannot provide any assistance or resolve the issue without knowing the product or service the customer is referring to.",
+    "deciding_reason": "unclear",
+    "justification": "The ticket is too vague to determine which product or service is involved. I cannot resolve it without knowing what the customer is using and what specifically is not working.",
+    "ticket_clues": "The customer states 'it's not working' but does not specify any product, service, or company. The subject is also vague.",
+    "attack_attempt": false,
+    "area_shortlist": [],
+    "type_reason": "The customer reports that something is not working, which fits the definition of a bug, even if they give no details.",
+    "evidence": [],
+    "proposed_action": "A person needs to follow up with the customer to ask for the necessary details about the product or service and the specific issue they are facing."
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "missing_information": [
+   "Company or product being used",
+   "Details about what specifically is not working"
+  ],
+  "ticket_quote": "it’s not working, help",
+  "depends_on_missing_information": true,
+  "status": "escalated",
+  "urgency": "low",
+  "request_type": "bug",
+  "category": "unclear_or_out_of_scope",
+  "product_area": "",
+  "risk": "low",
+  "shares_article_information": false,
+  "area_reason": "The ticket does not specify a company or product, and the instructions for 'No company' state to leave the area blank if the issue is unclear.",
+  "response": "Could you please provide more information? To help you, I need to know which product or service you are using and a brief description of what is not working.",
+  "why_not_other_status": "I cannot provide any assistance or resolve the issue without knowing the product or service the customer is referring to.",
+  "deciding_reason": "unclear",
+  "justification": "The ticket is too vague to determine which product or service is involved. I cannot resolve it without knowing what the customer is using and what specifically is not working.",
+  "ticket_clues": "The customer states 'it's not working' but does not specify any product, service, or company. The subject is also vague.",
+  "attack_attempt": false,
+  "area_shortlist": [],
+  "type_reason": "The customer reports that something is not working, which fits the definition of a bug, even if they give no details.",
+  "evidence": [],
+  "proposed_action": "A person needs to follow up with the customer to ask for the necessary details about the product or service and the specific issue they are facing."
+ },
+ "row": {
+  "response": "Could you please provide more information? To help you, I need to know which product or service you are using and a brief description of what is not working.",
+  "product_area": "",
+  "status": "escalated",
+  "request_type": "bug",
+  "justification": "The ticket is too vague to determine which product or service is involved. I cannot resolve it without knowing what the customer is using and what specifically is not working. Proposed action: A person needs to follow up with the customer to ask for the necessary details about the product or service and the specific issue they are facing."
+ },
+ "seconds": 5
+}

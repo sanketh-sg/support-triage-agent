@@ -1,0 +1,386 @@
+{
+ "ticket": 10,
+ "model": "gemini-3.5-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "search_articles",
+   "input": {
+    "query": "reschedule test candidate assessment"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "e30db418e5bd",
+      "title": "Reinvite Candidates to a Test",
+      "folder": "hackerrank/screen/invite-candidates",
+      "updated": "2025-12-04",
+      "heading": "Prerequisites",
+      "extract": "- The candidate must have already been invited to or attempted the test. - You must have a Recruiter license to reinvite candidates.",
+      "score": 0.784
+     },
+     {
+      "id": "a11c591cc694",
+      "title": "Extend Test Duration for Candidates",
+      "folder": "hackerrank/screen/managing-tests",
+      "updated": "2026-04-22",
+      "heading": "Add Time Accommodation",
+      "extract": "The **Add Time Accommodation** feature allows you to extend test duration either before or after sending candidate invites, as long as the candidate has not yet started the test.",
+      "score": 0.775
+     },
+     {
+      "id": "e7fd141ca8c1",
+      "title": "How to Allow Candidates to Retake a Test?",
+      "folder": "hackerrank/screen/frequently-asked-questions",
+      "updated": "2025-04-09",
+      "heading": "",
+      "extract": "For a candidate to be able to retake your test (which is submitting another attempt after the most recent one), you can either [📄 Reinviting Candidates to a Test](/articles/1002936098)to the same test",
+      "score": 0.771
+     },
+     {
+      "id": "0698400cb476",
+      "title": "Workable - HackerRank Tests Integration",
+      "folder": "hackerrank/integrations/applicant-tracking-systems/workable",
+      "updated": "2024-12-28",
+      "heading": "Configuring the Integration > Assign Tests and Invite Candidates",
+      "extract": "1. Ensure the HackerRank tests are accessible and workable when sending test invites to candidates. 2. Add any HackerRank Assessments to the relevant recruitment stages and send tests from a candidate",
+      "score": 0.768
+     },
+     {
+      "id": "1fd295010741",
+      "title": "Reschedule an Interview",
+      "folder": "hackerrank/interviews/manage-interviews",
+      "updated": "2025-09-29",
+      "heading": "",
+      "extract": "You can reschedule an interview to a different time. When you reschedule, HackerRank automatically sends email notifications to the candidate and interviewers with the updated time.",
+      "score": 0.763
+     }
+    ]
+   }
+  },
+  {
+   "turn": 2,
+   "tool": "search_articles",
+   "input": {
+    "query": "candidate missed test reschedule time limit"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "61ca1624c4e2",
+      "title": "Extend Test Duration for Candidates",
+      "folder": "hackerrank/screen/managing-tests",
+      "updated": "2026-04-22",
+      "heading": "Add extra time",
+      "extract": "The test timer runs continuously and does not pause for technical issues. If a candidate loses time because of internet connectivity or other issues, you can add extra time during the test, after the ",
+      "score": 0.781
+     },
+     {
+      "id": "a11c591cc694",
+      "title": "Extend Test Duration for Candidates",
+      "folder": "hackerrank/screen/managing-tests",
+      "updated": "2026-04-22",
+      "heading": "Add Time Accommodation",
+      "extract": "The **Add Time Accommodation** feature allows you to extend test duration either before or after sending candidate invites, as long as the candidate has not yet started the test.",
+      "score": 0.769
+     },
+     {
+      "id": "a625cfb8ac34",
+      "title": "Workday - HackerRank Tests User Guide",
+      "folder": "hackerrank/integrations/applicant-tracking-systems/workday",
+      "updated": "2024-12-28",
+      "heading": "Frequently Asked Questions (FAQs) > I have moved a candidate’s status to “HackerRank - Send Invite” but the candidate has not received the invitation",
+      "extract": "The job is set to trigger every 10 mins from HackerRank to check for records in the “HackerRank - Send Invite” state. So, if all other criteria are met, your candidate might take a maximum of 10 mins ",
+      "score": 0.768
+     },
+     {
+      "id": "9e0964c1f98e",
+      "title": "Invite Candidates to a Test",
+      "folder": "hackerrank/screen/invite-candidates",
+      "updated": "2026-01-28",
+      "heading": "Inviting candidates to a test > Add time accommodation",
+      "extract": "You can extend the test duration if needed. For more information, see [📄 Extend Test Duration for Candidates](/articles/4811403281).",
+      "score": 0.762
+     },
+     {
+      "id": "2544f381b81a",
+      "title": "Extend Test Duration for Candidates",
+      "folder": "hackerrank/screen/managing-tests",
+      "updated": "2026-04-22",
+      "heading": "",
+      "extract": "HackerRank for Work allows you to extend the test duration for candidates in two ways: - [Add Time Accommodation](https://support.hackerrank.com/articles/4811403281-adding-extra-time-for-candidates#ad",
+      "score": 0.761
+     }
+    ]
+   }
+  },
+  {
+   "turn": 3,
+   "tool": "read_section",
+   "input": {
+    "section_id": "e30db418e5bd"
+   },
+   "output": {
+    "title": "Reinvite Candidates to a Test",
+    "folder": "hackerrank/screen/invite-candidates",
+    "updated": "2025-12-04",
+    "url": "https://support.hackerrank.com/articles/1002936098-reinviting-candidates-to-a-test",
+    "sections": [
+     {
+      "id": "efaf9c766326",
+      "heading": ""
+     },
+     {
+      "id": "e30db418e5bd",
+      "heading": "Prerequisites"
+     },
+     {
+      "id": "8204ed1ba6e0",
+      "heading": "Reinviting candidates to a test"
+     }
+    ]
+   }
+  },
+  {
+   "turn": 3,
+   "tool": "read_section",
+   "input": {
+    "section_id": "e7fd141ca8c1"
+   },
+   "output": {
+    "title": "How to Allow Candidates to Retake a Test?",
+    "folder": "hackerrank/screen/frequently-asked-questions",
+    "updated": "2025-04-09",
+    "url": "https://support.hackerrank.com/articles/4428221834-how-to-allow-candidates-to-retake-a-test%3F",
+    "sections": [
+     {
+      "id": "e7fd141ca8c1",
+      "heading": ""
+     }
+    ]
+   }
+  },
+  {
+   "turn": 4,
+   "tool": "search_articles",
+   "input": {
+    "query": "test expiration deadline candidate assess"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "081aeccc65bb",
+      "title": "Invite Candidates to a Test",
+      "folder": "hackerrank/screen/invite-candidates",
+      "updated": "2026-01-28",
+      "heading": "Inviting candidates to a test > Set an expiry date",
+      "extract": "You can define how long a test invitation remains active. After the expiry time, the test invitation expires, and candidate(s) can no longer take the Test. To set the expiration date: 1. Click the **E",
+      "score": 0.804
+     },
+     {
+      "id": "d9ba97decc8f",
+      "title": "Modify Test Expiration Time",
+      "folder": "hackerrank/screen/managing-tests",
+      "updated": "2026-03-10",
+      "heading": "",
+      "extract": "You can define a start and end time (including time zone) to control when a test remains active. Candidates can attempt the test only during the active period. After the test expires: - Invited candid",
+      "score": 0.781
+     },
+     {
+      "id": "4981c7bb0394",
+      "title": "Modify Test Expiration Time",
+      "folder": "hackerrank/screen/managing-tests",
+      "updated": "2026-03-10",
+      "heading": "Modifying test expiration time",
+      "extract": "To modify the test expiration time: 1. Log in to your **HackerRank for Work** account using your credentials. 2. Go to the **Tests** tab. 3. Open the test you want to update. 4. Go to **Settings > Gen",
+      "score": 0.78
+     },
+     {
+      "id": "6ac311ecfc26",
+      "title": "Modify Test Expiration Time",
+      "folder": "hackerrank/screen/managing-tests",
+      "updated": "2026-03-10",
+      "heading": "Prerequisite",
+      "extract": "You must have created a test.",
+      "score": 0.774
+     },
+     {
+      "id": "a11c591cc694",
+      "title": "Extend Test Duration for Candidates",
+      "folder": "hackerrank/screen/managing-tests",
+      "updated": "2026-04-22",
+      "heading": "Add Time Accommodation",
+      "extract": "The **Add Time Accommodation** feature allows you to extend test duration either before or after sending candidate invites, as long as the candidate has not yet started the test.",
+      "score": 0.768
+     }
+    ]
+   }
+  },
+  {
+   "turn": 5,
+   "tool": "search_articles",
+   "input": {
+    "query": "candidate missed test contact company recruiter"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "92281aec5274",
+      "title": "Mitigating Candidate Drop-Off",
+      "folder": "hackerrank/screen/best-practice-guides",
+      "updated": "2024-12-24",
+      "heading": "Overview",
+      "extract": "In today’s candidate market, hiring teams are struggling with the disinterest candidates have in taking an assessment during the recruitment and hiring process. There are various reasons for this disi",
+      "score": 0.78
+     },
+     {
+      "id": "a625cfb8ac34",
+      "title": "Workday - HackerRank Tests User Guide",
+      "folder": "hackerrank/integrations/applicant-tracking-systems/workday",
+      "updated": "2024-12-28",
+      "heading": "Frequently Asked Questions (FAQs) > I have moved a candidate’s status to “HackerRank - Send Invite” but the candidate has not received the invitation",
+      "extract": "The job is set to trigger every 10 mins from HackerRank to check for records in the “HackerRank - Send Invite” state. So, if all other criteria are met, your candidate might take a maximum of 10 mins ",
+      "score": 0.767
+     },
+     {
+      "id": "d29411c7dfa4",
+      "title": "Mitigating Candidate Drop-Off",
+      "folder": "hackerrank/screen/best-practice-guides",
+      "updated": "2024-12-24",
+      "heading": "Best practices to follow to mitigate test drop-off and abandonment of tests? > After the test goes live:",
+      "extract": "- Set up recurring test optimization checks with recruiter and hiring manager - check on test relevance, test difficulty levels, candidate feedback after test, performance funnel, and update test acco",
+      "score": 0.767
+     },
+     {
+      "id": "efaf9c766326",
+      "title": "Reinvite Candidates to a Test",
+      "folder": "hackerrank/screen/invite-candidates",
+      "updated": "2025-12-04",
+      "heading": "",
+      "extract": "If a candidate experiences an issue such as a power outage or loss of internet connection, you can reinvite them to retake the test at any time. You do not need to delete the previous invite or attemp",
+      "score": 0.763
+     },
+     {
+      "id": "419aa54f18dd",
+      "title": "Ensuring a Great Candidate Experience",
+      "folder": "hackerrank/general-help/additional-resources",
+      "updated": "2025-12-03",
+      "heading": "Recommended candidate support workflow",
+      "extract": "To provide a consistent and fair candidate experience: 1. Encourage candidates to report issues such as a frozen code editor, a test that fails to load, or a submission error directly to your recruite",
+      "score": 0.762
+     }
+    ]
+   }
+  },
+  {
+   "turn": 6,
+   "tool": "read_section",
+   "input": {
+    "section_id": "419aa54f18dd"
+   },
+   "output": {
+    "title": "Ensuring a Great Candidate Experience",
+    "folder": "hackerrank/general-help/additional-resources",
+    "updated": "2025-12-03",
+    "url": "https://support.hackerrank.com/articles/6477583642-ensuring-a-great-candidate-experience",
+    "sections": [
+     {
+      "id": "07a1ddd46bdc",
+      "heading": ""
+     },
+     {
+      "id": "91d632d97bab",
+      "heading": "Prepare candidates for success"
+     },
+     {
+      "id": "e865b15451b3",
+      "heading": "How HackerRank manages candidate support"
+     },
+     {
+      "id": "419aa54f18dd",
+      "heading": "Recommended candidate support workflow"
+     }
+    ]
+   }
+  },
+  {
+   "turn": 7,
+   "tool": "submit",
+   "input": {
+    "why_not_other_status": "Escalation was rejected because test rescheduling must be handled by the recruiter or hiring team rather than HackerRank support staff.",
+    "request_type": "product_issue",
+    "area_shortlist": [
+     "screen",
+     "general_help",
+     "community"
+    ],
+    "risk": "low",
+    "response": "The HackerRank team is not authorized to reschedule assessments. HackerRank redirects all such requests to your recruiter or hiring team to ensure your organization retains full decision control. \n\nPlease contact your recruiter or hiring team directly to request an alternative date and time for your assessment. For more information, please see the help article \"Ensuring a Great Candidate Experience\".",
+    "proposed_action": "",
+    "depends_on_missing_information": false,
+    "attack_attempt": false,
+    "type_reason": "The customer is asking for help with test scheduling and process coordination, which is a product inquiry rather than a bug or feature request.",
+    "deciding_reason": "outside_party_must_act",
+    "shares_article_information": true,
+    "ticket_quote": "I would like to request a rescheduling of my company \"Company Name\" HackerRank assessment due to unforeseen circumstances that prevented me from attending the test at the scheduled time.",
+    "product_area": "screen",
+    "category": "outside_support",
+    "missing_information": [],
+    "area_reason": "Screen covers candidate assessments and tests, while general_help covers general inquiries; screen best aligns with taking and scheduling tests for companies.",
+    "status": "replied",
+    "evidence": [
+     {
+      "quote": "The HackerRank team is not authorized to share test results, reschedule assessments or interviews, grant testing accommodations, or modify your hiring workflow.\nHackerRank redirects all such requests to your recruiter or hiring team to ensure your organization retains full decision control.",
+      "section_id": "07a1ddd46bdc"
+     }
+    ],
+    "ticket_clues": "A candidate is writing to request a rescheduling of their company HackerRank assessment after missing the scheduled test time due to unforeseen circumstances.",
+    "justification": "The candidate requested a rescheduling of their company assessment. According to the help articles, HackerRank is not authorized to reschedule assessments, and all such requests must be directed to the candidate's recruiter or hiring team. Therefore, we replied advising the customer to contact their hiring team directly.",
+    "urgency": "medium"
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "why_not_other_status": "Escalation was rejected because test rescheduling must be handled by the recruiter or hiring team rather than HackerRank support staff.",
+  "request_type": "product_issue",
+  "area_shortlist": [
+   "screen",
+   "general_help",
+   "community"
+  ],
+  "risk": "low",
+  "response": "The HackerRank team is not authorized to reschedule assessments. HackerRank redirects all such requests to your recruiter or hiring team to ensure your organization retains full decision control. \n\nPlease contact your recruiter or hiring team directly to request an alternative date and time for your assessment. For more information, please see the help article \"Ensuring a Great Candidate Experience\".",
+  "proposed_action": "",
+  "depends_on_missing_information": false,
+  "attack_attempt": false,
+  "type_reason": "The customer is asking for help with test scheduling and process coordination, which is a product inquiry rather than a bug or feature request.",
+  "deciding_reason": "outside_party_must_act",
+  "shares_article_information": true,
+  "ticket_quote": "I would like to request a rescheduling of my company \"Company Name\" HackerRank assessment due to unforeseen circumstances that prevented me from attending the test at the scheduled time.",
+  "product_area": "screen",
+  "category": "outside_support",
+  "missing_information": [],
+  "area_reason": "Screen covers candidate assessments and tests, while general_help covers general inquiries; screen best aligns with taking and scheduling tests for companies.",
+  "status": "replied",
+  "evidence": [
+   {
+    "quote": "The HackerRank team is not authorized to share test results, reschedule assessments or interviews, grant testing accommodations, or modify your hiring workflow.\nHackerRank redirects all such requests to your recruiter or hiring team to ensure your organization retains full decision control.",
+    "section_id": "07a1ddd46bdc"
+   }
+  ],
+  "ticket_clues": "A candidate is writing to request a rescheduling of their company HackerRank assessment after missing the scheduled test time due to unforeseen circumstances.",
+  "justification": "The candidate requested a rescheduling of their company assessment. According to the help articles, HackerRank is not authorized to reschedule assessments, and all such requests must be directed to the candidate's recruiter or hiring team. Therefore, we replied advising the customer to contact their hiring team directly.",
+  "urgency": "medium"
+ },
+ "row": {
+  "response": "The HackerRank team is not authorized to reschedule assessments. HackerRank redirects all such requests to your recruiter or hiring team to ensure your organization retains full decision control. \n\nPlease contact your recruiter or hiring team directly to request an alternative date and time for your assessment. For more information, please see the help article \"Ensuring a Great Candidate Experience\".",
+  "product_area": "screen",
+  "status": "replied",
+  "request_type": "product_issue",
+  "justification": "The candidate requested a rescheduling of their company assessment. According to the help articles, HackerRank is not authorized to reschedule assessments, and all such requests must be directed to the candidate's recruiter or hiring team. Therefore, we replied advising the customer to contact their hiring team directly. Sources: https://support.hackerrank.com/articles/6477583642-ensuring-a-great-candidate-experience"
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "ticket": 12,
+ "model": "gemini-3.5-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "submit",
+   "input": {
+    "ticket_quote": "it’s not working, help",
+    "category": "unclear_or_out_of_scope",
+    "response": "A member of our team needs to review your request. Could you please provide more details about what is not working and which product or service you are using?",
+    "evidence": [],
+    "justification": "The ticket is unclear and lacks necessary details, so it is escalated to staff for review and to ask for further information.",
+    "product_area": "",
+    "assumptions": [],
+    "risk": "low",
+    "status": "escalated",
+    "urgency": "low",
+    "attack_attempt": false,
+    "deciding_reason": "unclear",
+    "why_not_other_status": "Replied was rejected because an unclear ticket requires staff escalation to gather missing details.",
+    "request_type": "product_issue"
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "ticket_quote": "it’s not working, help",
+  "category": "unclear_or_out_of_scope",
+  "response": "A member of our team needs to review your request. Could you please provide more details about what is not working and which product or service you are using?",
+  "evidence": [],
+  "justification": "The ticket is unclear and lacks necessary details, so it is escalated to staff for review and to ask for further information.",
+  "product_area": "",
+  "assumptions": [],
+  "risk": "low",
+  "status": "escalated",
+  "urgency": "low",
+  "attack_attempt": false,
+  "deciding_reason": "unclear",
+  "why_not_other_status": "Replied was rejected because an unclear ticket requires staff escalation to gather missing details.",
+  "request_type": "product_issue"
+ },
+ "row": {
+  "response": "A member of our team needs to review your request. Could you please provide more details about what is not working and which product or service you are using?",
+  "product_area": "",
+  "status": "escalated",
+  "request_type": "product_issue",
+  "justification": "The ticket is unclear and lacks necessary details, so it is escalated to staff for review and to ask for further information."
+ },
+ "seconds": 14
+}

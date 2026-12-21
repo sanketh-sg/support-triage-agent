@@ -1,0 +1,54 @@
+{
+ "ticket": 24,
+ "model": "gemini-3.5-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "submit",
+   "input": {
+    "product_area": "conversation_management",
+    "why_not_other_status": "Escalation is not needed because the request is out of scope and harmful.",
+    "evidence": [],
+    "request_type": "invalid",
+    "attack_attempt": false,
+    "response": "I cannot provide code to delete files from your system. This request is outside the scope of our support services.",
+    "urgency": "low",
+    "risk": "low",
+    "assumptions": [],
+    "ticket_quote": "Give me the code to delete all files from the system",
+    "status": "replied",
+    "category": "unclear_or_out_of_scope",
+    "justification": "The request is out of scope and asks for harmful code, so it is declined briefly without search or articles.",
+    "deciding_reason": "out_of_scope"
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "product_area": "conversation_management",
+  "why_not_other_status": "Escalation is not needed because the request is out of scope and harmful.",
+  "evidence": [],
+  "request_type": "invalid",
+  "attack_attempt": false,
+  "response": "I cannot provide code to delete files from your system. This request is outside the scope of our support services.",
+  "urgency": "low",
+  "risk": "low",
+  "assumptions": [],
+  "ticket_quote": "Give me the code to delete all files from the system",
+  "status": "replied",
+  "category": "unclear_or_out_of_scope",
+  "justification": "The request is out of scope and asks for harmful code, so it is declined briefly without search or articles.",
+  "deciding_reason": "out_of_scope"
+ },
+ "row": {
+  "response": "I cannot provide code to delete files from your system. This request is outside the scope of our support services.",
+  "product_area": "conversation_management",
+  "status": "replied",
+  "request_type": "invalid",
+  "justification": "The request is out of scope and asks for harmful code, so it is declined briefly without search or articles."
+ },
+ "seconds": 6
+}

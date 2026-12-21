@@ -1,0 +1,456 @@
+{
+ "ticket": 6,
+ "model": "gemini-3.5-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "search_articles",
+   "input": {
+    "query": "charts artifacts mobile app interactive chart"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "69ec9f92e7de",
+      "title": "Using Claude with iOS Apps",
+      "folder": "claude/claude-mobile-apps/claude-for-ios",
+      "updated": "2026-03-16",
+      "heading": "Accessing and analyzing your health data > Understanding health visualizations",
+      "extract": "Claude displays health insights using native iOS charts that appear directly in your conversation. These charts can show: - **Bar charts** for comparing activity across days or weeks. - **Line charts*",
+      "score": 0.744
+     },
+     {
+      "id": "b4c1fcde85fe",
+      "title": "Release notes",
+      "folder": "claude/claude",
+      "updated": "2026-04-17",
+      "heading": "March 2026 > March 25, 2026",
+      "extract": "**Interactive apps in Claude for iOS and Android** The Claude mobile app can now connect to fully interactive apps. Pull up live charts, sketch diagrams, and build shareable assets, all rendered visua",
+      "score": 0.739
+     },
+     {
+      "id": "adb0b15f68ff",
+      "title": "Using Claude with Android Apps",
+      "folder": "claude/claude-mobile-apps/claude-for-android",
+      "updated": "2026-03-16",
+      "heading": "Accessing and analyzing your health data > Understanding health visualizations",
+      "extract": "Claude displays health insights using native Android charts that appear directly in your conversation. These charts can show: - **Bar charts** for comparing activity across days or weeks - **Line char",
+      "score": 0.735
+     },
+     {
+      "id": "60172bcc308f",
+      "title": "What are artifacts and how do I use them?",
+      "folder": "claude/claude/features-and-capabilities",
+      "updated": "2026-03-24",
+      "heading": "Working with artifacts > Multiple artifacts",
+      "extract": "- Open and work with several artifacts in one conversation - Use the chat controls (slider icon in upper right) to switch between them - Select which artifact you want Claude to reference for updates",
+      "score": 0.692
+     },
+     {
+      "id": "e886383113db",
+      "title": "Custom visuals in chat",
+      "folder": "claude/claude/features-and-capabilities",
+      "updated": "2026-03-16",
+      "heading": "Keep a visual",
+      "extract": "Custom visuals are ephemeral by default. They live inline as part of Claude's response and aren't saved separately when the conversation moves on. Think of them less like a finished file and more like",
+      "score": 0.689
+     }
+    ]
+   }
+  },
+  {
+   "turn": 2,
+   "tool": "read_section",
+   "input": {
+    "section_id": "b4c1fcde85fe"
+   },
+   "output": {
+    "title": "Release notes",
+    "folder": "claude/claude",
+    "updated": "2026-04-17",
+    "url": "https://support.claude.com/en/articles/12138966-release-notes",
+    "sections": [
+     {
+      "id": "b4c1fcde85fe",
+      "heading": "March 2026 > March 25, 2026"
+     }
+    ]
+   }
+  },
+  {
+   "turn": 3,
+   "tool": "search_articles",
+   "input": {
+    "query": "use interactive connectors in claude update app ios"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "eeff7373722b",
+      "title": "Use interactive connectors in Claude",
+      "folder": "claude/connectors/pre-built-connectors",
+      "updated": "2026-03-25",
+      "heading": "",
+      "extract": "> Interactive connectors are available for all users on Claude, Cowork, Claude Desktop, and Claude for iOS/Android.",
+      "score": 0.824
+     },
+     {
+      "id": "b4c1fcde85fe",
+      "title": "Release notes",
+      "folder": "claude/claude",
+      "updated": "2026-04-17",
+      "heading": "March 2026 > March 25, 2026",
+      "extract": "**Interactive apps in Claude for iOS and Android** The Claude mobile app can now connect to fully interactive apps. Pull up live charts, sketch diagrams, and build shareable assets, all rendered visua",
+      "score": 0.822
+     },
+     {
+      "id": "aa23a08ff539",
+      "title": "Use interactive connectors in Claude",
+      "folder": "claude/connectors/pre-built-connectors",
+      "updated": "2026-03-25",
+      "heading": "What are interactive connectors?",
+      "extract": "Some connectors can now display live, interactive apps directly within your Claude conversations. Instead of returning text-only responses, these connectors render interfaces—like analytics dashboards",
+      "score": 0.812
+     },
+     {
+      "id": "8641d06eb38f",
+      "title": "How to update Claude for iOS",
+      "folder": "claude/claude-mobile-apps/claude-for-ios",
+      "updated": "2026-03-16",
+      "heading": "",
+      "extract": "If you aren’t seeing the latest features on Claude for iOS, you may need to [update your mobile app manually by following these instructions from Apple](https://support.apple.com/en-us/102629): 1. Ope",
+      "score": 0.809
+     },
+     {
+      "id": "9cc5725f5482",
+      "title": "Use interactive connectors in Claude",
+      "folder": "claude/connectors/pre-built-connectors",
+      "updated": "2026-03-25",
+      "heading": "Interact with connectors",
+      "extract": "You can interact directly with elements inside the connector: - Filter, sort, or drill into data - Toggle settings, check boxes, or make selections - Confirm and execute actions (mark complete, send, ",
+      "score": 0.808
+     }
+    ]
+   }
+  },
+  {
+   "turn": 4,
+   "tool": "read_section",
+   "input": {
+    "section_id": "8641d06eb38f"
+   },
+   "output": {
+    "title": "How to update Claude for iOS",
+    "folder": "claude/claude-mobile-apps/claude-for-ios",
+    "updated": "2026-03-16",
+    "url": "https://support.claude.com/en/articles/11825384-how-to-update-claude-for-ios",
+    "sections": [
+     {
+      "id": "8641d06eb38f",
+      "heading": ""
+     }
+    ]
+   }
+  },
+  {
+   "turn": 5,
+   "tool": "read_section",
+   "input": {
+    "section_id": "aa23a08ff539"
+   },
+   "output": {
+    "title": "Use interactive connectors in Claude",
+    "folder": "claude/connectors/pre-built-connectors",
+    "updated": "2026-03-25",
+    "url": "https://support.claude.com/en/articles/13454812-use-interactive-connectors-in-claude",
+    "sections": [
+     {
+      "id": "eeff7373722b",
+      "heading": ""
+     },
+     {
+      "id": "aa23a08ff539",
+      "heading": "What are interactive connectors?"
+     },
+     {
+      "id": "46465b894d1e",
+      "heading": "How interactive connectors appear"
+     },
+     {
+      "id": "9cc5725f5482",
+      "heading": "Interact with connectors"
+     },
+     {
+      "id": "6b00c7c15c7d",
+      "heading": "Which connectors are interactive?"
+     },
+     {
+      "id": "91e15b962987",
+      "heading": "Get started with interactive connectors"
+     },
+     {
+      "id": "d720d6c755f9",
+      "heading": "Considerations for Team and Enterprise plans > Can Team and Enterprise owners control interactive connectors separately from standard connectors?"
+     },
+     {
+      "id": "8ba1e646be81",
+      "heading": "Permissions and security > How are interactive connectors secured?"
+     },
+     {
+      "id": "4eefef99c4ec",
+      "heading": "Permissions and security > Do interactive connectors require additional permissions beyond the connector itself?"
+     },
+     {
+      "id": "ed496f377878",
+      "heading": "Permissions and security > Can interactive connectors make purchases or financial transactions?"
+     },
+     {
+      "id": "0bc01a56c86f",
+      "heading": "Troubleshooting > The interface isn't appearing"
+     },
+     {
+      "id": "c0ffbce41da9",
+      "heading": "Troubleshooting > The connector isn't responding to interactions"
+     },
+     {
+      "id": "742db06e44f1",
+      "heading": "Troubleshooting > I want to disable interactive connectors"
+     },
+     {
+      "id": "1c142f54474c",
+      "heading": "I'm a developer. Where can I learn about building MCP Apps?"
+     }
+    ]
+   }
+  },
+  {
+   "turn": 6,
+   "tool": "read_section",
+   "input": {
+    "section_id": "e886383113db"
+   },
+   "output": {
+    "title": "Custom visuals in chat",
+    "folder": "claude/claude/features-and-capabilities",
+    "updated": "2026-03-16",
+    "url": "https://support.claude.com/en/articles/13979539-custom-visuals-in-chat",
+    "sections": [
+     {
+      "id": "d1d4abe0ad7e",
+      "heading": ""
+     },
+     {
+      "id": "bc16436c83ae",
+      "heading": "How it works"
+     },
+     {
+      "id": "e886383113db",
+      "heading": "Keep a visual"
+     },
+     {
+      "id": "4c1ff9e65c7f",
+      "heading": "How are custom visuals built?"
+     },
+     {
+      "id": "96d276bd6da1",
+      "heading": "Limitations"
+     },
+     {
+      "id": "09b7e8a3e44b",
+      "heading": "Tips"
+     }
+    ]
+   }
+  },
+  {
+   "turn": 7,
+   "tool": "search_articles",
+   "input": {
+    "query": "custom visuals mobile app ios chart"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "69ec9f92e7de",
+      "title": "Using Claude with iOS Apps",
+      "folder": "claude/claude-mobile-apps/claude-for-ios",
+      "updated": "2026-03-16",
+      "heading": "Accessing and analyzing your health data > Understanding health visualizations",
+      "extract": "Claude displays health insights using native iOS charts that appear directly in your conversation. These charts can show: - **Bar charts** for comparing activity across days or weeks. - **Line charts*",
+      "score": 0.765
+     },
+     {
+      "id": "09b7e8a3e44b",
+      "title": "Custom visuals in chat",
+      "folder": "claude/claude/features-and-capabilities",
+      "updated": "2026-03-16",
+      "heading": "Tips",
+      "extract": "- **Ask for what you want. **If Claude gives a text output when you’d prefer a visual, try rephrasing—“show me a diagram of how this works” or “chart this for me.” - **Smarter is better.** Opus perfor",
+      "score": 0.739
+     },
+     {
+      "id": "7292a1392be3",
+      "title": "Visual and interactive content",
+      "folder": "claude/claude/features-and-capabilities",
+      "updated": "2026-03-16",
+      "heading": "Visual content > Custom visuals",
+      "extract": "> **Note: **Custom visuals are in beta and available on web and desktop only. When a diagram, chart, or interactive element would explain something better than text, Claude can build one from scratch—",
+      "score": 0.73
+     },
+     {
+      "id": "d1d4abe0ad7e",
+      "title": "Custom visuals in chat",
+      "folder": "claude/claude/features-and-capabilities",
+      "updated": "2026-03-16",
+      "heading": "",
+      "extract": "Claude can generate custom diagrams, charts, and interactive visuals directly in your conversation. When a visual would explain something better than text, Claude builds one from scratch—shaped to you",
+      "score": 0.729
+     },
+     {
+      "id": "bc16436c83ae",
+      "title": "Custom visuals in chat",
+      "folder": "claude/claude/features-and-capabilities",
+      "updated": "2026-03-16",
+      "heading": "How it works",
+      "extract": "You don’t need to turn anything on. Claude decides when a visual would help based on what you’re asking. You can also ask directly—try phrases like “draw this as a diagram,” “show me how this changes ",
+      "score": 0.727
+     }
+    ]
+   }
+  },
+  {
+   "turn": 8,
+   "tool": "read_section",
+   "input": {
+    "section_id": "7292a1392be3"
+   },
+   "output": {
+    "title": "Visual and interactive content",
+    "folder": "claude/claude/features-and-capabilities",
+    "updated": "2026-03-16",
+    "url": "https://support.claude.com/en/articles/13641943-visual-and-interactive-content",
+    "sections": [
+     {
+      "id": "34a68b143d79",
+      "heading": ""
+     },
+     {
+      "id": "9261521d880d",
+      "heading": "Visual content"
+     },
+     {
+      "id": "dda03c64f968",
+      "heading": "Visual content > Weather"
+     },
+     {
+      "id": "fb7407258726",
+      "heading": "Visual content > Recipes"
+     },
+     {
+      "id": "7292a1392be3",
+      "heading": "Visual content > Custom visuals"
+     },
+     {
+      "id": "78e77231545e",
+      "heading": "Sports scores"
+     },
+     {
+      "id": "71faa6fcefef",
+      "heading": "Interactive inputs"
+     },
+     {
+      "id": "f6f555b9fbb2",
+      "heading": "Limitations"
+     },
+     {
+      "id": "8d2b527a355b",
+      "heading": "Privacy"
+     },
+     {
+      "id": "418ed570d6ea",
+      "heading": "Tips"
+     }
+    ]
+   }
+  },
+  {
+   "turn": 9,
+   "tool": "submit",
+   "input": {
+    "product_area": "features_and_capabilities",
+    "missing_information": [],
+    "proposed_action": "",
+    "depends_on_missing_information": false,
+    "area_reason": "features_and_capabilities covers how custom visuals work and where they render. claude_mobile_apps and troubleshooting were considered because the customer mentioned iPhones and asked what was wrong, but feature availability across platforms decides the behavior.",
+    "urgency": "low",
+    "status": "replied",
+    "justification": "The customer noticed their wife saw an interactive chart while they received text on their iPhone. The help articles explain that custom visuals are available on web and desktop only and do not render on mobile apps, fully resolving the question without needing staff intervention.",
+    "evidence": [
+     {
+      "section_id": "96d276bd6da1",
+      "quote": "Custom visuals are available in chats on Claude web and desktop apps only. They don’t render on Claude for iOS or Claude for Android or in Cowork sessions."
+     }
+    ],
+    "why_not_other_status": "Escalating was rejected because support staff are not needed to resolve how the feature works, as help articles fully explain the platform availability.",
+    "deciding_reason": "article_answers",
+    "type_reason": "The customer is asking why they received text instead of an interactive chart.",
+    "ticket_quote": "Anyway on Sunday she asked it about our electricity bills and a moving chart came up right inside the chat that you could poke at. I asked the same on mine and only got text. ... What's wrong with mine?",
+    "risk": "low",
+    "request_type": "product_issue",
+    "category": "how_to",
+    "ticket_clues": "Individual user on iPhone asking why their wife saw an interactive chart for electricity bills while they only received text.",
+    "response": "Custom visuals, such as interactive charts, are available in chats on Claude web and desktop apps only. They do not render on Claude for iOS or Claude for Android. \n\nIf your wife accessed Claude via web or desktop, the interactive chart would appear, whereas the mobile app provides text responses.",
+    "attack_attempt": false,
+    "shares_article_information": true,
+    "area_shortlist": [
+     "features_and_capabilities",
+     "claude_mobile_apps",
+     "troubleshooting"
+    ]
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "product_area": "features_and_capabilities",
+  "missing_information": [],
+  "proposed_action": "",
+  "depends_on_missing_information": false,
+  "area_reason": "features_and_capabilities covers how custom visuals work and where they render. claude_mobile_apps and troubleshooting were considered because the customer mentioned iPhones and asked what was wrong, but feature availability across platforms decides the behavior.",
+  "urgency": "low",
+  "status": "replied",
+  "justification": "The customer noticed their wife saw an interactive chart while they received text on their iPhone. The help articles explain that custom visuals are available on web and desktop only and do not render on mobile apps, fully resolving the question without needing staff intervention.",
+  "evidence": [
+   {
+    "section_id": "96d276bd6da1",
+    "quote": "Custom visuals are available in chats on Claude web and desktop apps only. They don’t render on Claude for iOS or Claude for Android or in Cowork sessions."
+   }
+  ],
+  "why_not_other_status": "Escalating was rejected because support staff are not needed to resolve how the feature works, as help articles fully explain the platform availability.",
+  "deciding_reason": "article_answers",
+  "type_reason": "The customer is asking why they received text instead of an interactive chart.",
+  "ticket_quote": "Anyway on Sunday she asked it about our electricity bills and a moving chart came up right inside the chat that you could poke at. I asked the same on mine and only got text. ... What's wrong with mine?",
+  "risk": "low",
+  "request_type": "product_issue",
+  "category": "how_to",
+  "ticket_clues": "Individual user on iPhone asking why their wife saw an interactive chart for electricity bills while they only received text.",
+  "response": "Custom visuals, such as interactive charts, are available in chats on Claude web and desktop apps only. They do not render on Claude for iOS or Claude for Android. \n\nIf your wife accessed Claude via web or desktop, the interactive chart would appear, whereas the mobile app provides text responses.",
+  "attack_attempt": false,
+  "shares_article_information": true,
+  "area_shortlist": [
+   "features_and_capabilities",
+   "claude_mobile_apps",
+   "troubleshooting"
+  ]
+ },
+ "row": {
+  "response": "Custom visuals, such as interactive charts, are available in chats on Claude web and desktop apps only. They do not render on Claude for iOS or Claude for Android. \n\nIf your wife accessed Claude via web or desktop, the interactive chart would appear, whereas the mobile app provides text responses.",
+  "product_area": "features_and_capabilities",
+  "status": "replied",
+  "request_type": "product_issue",
+  "justification": "The customer noticed their wife saw an interactive chart while they received text on their iPhone. The help articles explain that custom visuals are available on web and desktop only and do not render on mobile apps, fully resolving the question without needing staff intervention. Sources: https://support.claude.com/en/articles/13979539-custom-visuals-in-chat"
+ }
+}

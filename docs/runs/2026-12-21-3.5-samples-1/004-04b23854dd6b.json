@@ -1,0 +1,411 @@
+{
+ "ticket": 4,
+ "model": "gemini-3.5-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "search_articles",
+   "input": {
+    "query": "extra time reinvite candidate test assessment"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "61ca1624c4e2",
+      "title": "Extend Test Duration for Candidates",
+      "folder": "hackerrank/screen/managing-tests",
+      "updated": "2026-04-22",
+      "heading": "Add extra time",
+      "extract": "The test timer runs continuously and does not pause for technical issues. If a candidate loses time because of internet connectivity or other issues, you can add extra time during the test, after the ",
+      "score": 0.8
+     },
+     {
+      "id": "ce6c9a2223c0",
+      "title": "Extend Test Duration for Candidates",
+      "folder": "hackerrank/screen/managing-tests",
+      "updated": "2026-04-22",
+      "heading": "Add extra time > Adding extra time",
+      "extract": "To add extra time for specific candidates: 1. Log in to your **HackerRank for Work** account using your credentials. 2. Go to the **Tests** tab. 3. Select the test you want to modify. 4. Go to the **C",
+      "score": 0.778
+     },
+     {
+      "id": "2544f381b81a",
+      "title": "Extend Test Duration for Candidates",
+      "folder": "hackerrank/screen/managing-tests",
+      "updated": "2026-04-22",
+      "heading": "",
+      "extract": "HackerRank for Work allows you to extend the test duration for candidates in two ways: - [Add Time Accommodation](https://support.hackerrank.com/articles/4811403281-adding-extra-time-for-candidates#ad",
+      "score": 0.773
+     },
+     {
+      "id": "a11c591cc694",
+      "title": "Extend Test Duration for Candidates",
+      "folder": "hackerrank/screen/managing-tests",
+      "updated": "2026-04-22",
+      "heading": "Add Time Accommodation",
+      "extract": "The **Add Time Accommodation** feature allows you to extend test duration either before or after sending candidate invites, as long as the candidate has not yet started the test.",
+      "score": 0.773
+     },
+     {
+      "id": "b174322019d0",
+      "title": "Extend Test Duration for Candidates",
+      "folder": "hackerrank/screen/managing-tests",
+      "updated": "2026-04-22",
+      "heading": "Add extra time > Adding extra time in variant-based tests",
+      "extract": "For variant-based tests, you can add extra time at the section level for candidates. To add extra time for specific candidates in a variant-based test: 1. Log in to your **HackerRank for Work** accoun",
+      "score": 0.772
+     }
+    ]
+   }
+  },
+  {
+   "turn": 2,
+   "tool": "read_section",
+   "input": {
+    "section_id": "ce6c9a2223c0"
+   },
+   "output": {
+    "title": "Extend Test Duration for Candidates",
+    "folder": "hackerrank/screen/managing-tests",
+    "updated": "2026-04-22",
+    "url": "https://support.hackerrank.com/articles/4811403281-adding-extra-time-for-candidates",
+    "sections": [
+     {
+      "id": "2544f381b81a",
+      "heading": ""
+     },
+     {
+      "id": "a11c591cc694",
+      "heading": "Add Time Accommodation"
+     },
+     {
+      "id": "6d73333a869e",
+      "heading": "Add Time Accommodation > Prerequisites"
+     },
+     {
+      "id": "73c717a8a62c",
+      "heading": "Add Time Accommodation > Adding time accommodation before sending invites"
+     },
+     {
+      "id": "94b79ee0a25d",
+      "heading": "Add Time Accommodation > Adding time accommodation after sending invites"
+     },
+     {
+      "id": "61ca1624c4e2",
+      "heading": "Add extra time"
+     },
+     {
+      "id": "b86b4ba3b996",
+      "heading": "Add extra time > Prerequisites"
+     },
+     {
+      "id": "ce6c9a2223c0",
+      "heading": "Add extra time > Adding extra time"
+     },
+     {
+      "id": "b174322019d0",
+      "heading": "Add extra time > Adding extra time in variant-based tests"
+     }
+    ]
+   }
+  },
+  {
+   "turn": 3,
+   "tool": "search_articles",
+   "input": {
+    "query": "reinvite candidate test hackerrank screen"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "8204ed1ba6e0",
+      "title": "Reinvite Candidates to a Test",
+      "folder": "hackerrank/screen/invite-candidates",
+      "updated": "2025-12-04",
+      "heading": "Reinviting candidates to a test",
+      "extract": "To reinvite a candidate to a test: 1. Log in to your **HackerRank for Work** account using your credentials. 2. Go to the **Tests** tab. 3. Open the test from which you want to reinvite candidates. 4.",
+      "score": 0.823
+     },
+     {
+      "id": "1a3b5dc5d3fa",
+      "title": "July 2024 Release Notes",
+      "folder": "hackerrank/general-help/release-notes",
+      "updated": "2025-01-22",
+      "heading": "Integrity > Spoofing Attempt Detection",
+      "extract": "We have added the ability to detect if a candidate projects a static image during an ongoing test. This feature helps us identify candidates who try to use image spoofing software to pretend they are ",
+      "score": 0.806
+     },
+     {
+      "id": "efaf9c766326",
+      "title": "Reinvite Candidates to a Test",
+      "folder": "hackerrank/screen/invite-candidates",
+      "updated": "2025-12-04",
+      "heading": "",
+      "extract": "If a candidate experiences an issue such as a power outage or loss of internet connection, you can reinvite them to retake the test at any time. You do not need to delete the previous invite or attemp",
+      "score": 0.806
+     },
+     {
+      "id": "bababdaa14f6",
+      "title": "HackerRank Glossary",
+      "folder": "hackerrank/screen/getting-started",
+      "updated": "2026-03-05",
+      "heading": "Tests (part 1 of 2)",
+      "extract": "Term | Section | Definition | Test | General | Online assessments available on the HackerRank platform that companies use to assess candidates for various roles. Tests were formerly known as CodeScree",
+      "score": 0.805
+     },
+     {
+      "id": "26cfa10515e3",
+      "title": "April 2025 Release Notes",
+      "folder": "hackerrank/general-help/release-notes",
+      "updated": "2025-05-02",
+      "heading": "Engage > Build Your Pipeline in Engage > Rediscover Past Candidates from HackerRank",
+      "extract": "The new Cohorts tab lets you rediscover candidates from tests created or attempted in the last 90 days. These cohorts are auto-generated and easy to filter by skills, experience level, and match %. Ca",
+      "score": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "turn": 4,
+   "tool": "read_section",
+   "input": {
+    "section_id": "8204ed1ba6e0"
+   },
+   "output": {
+    "title": "Reinvite Candidates to a Test",
+    "folder": "hackerrank/screen/invite-candidates",
+    "updated": "2025-12-04",
+    "url": "https://support.hackerrank.com/articles/1002936098-reinviting-candidates-to-a-test",
+    "sections": [
+     {
+      "id": "efaf9c766326",
+      "heading": ""
+     },
+     {
+      "id": "e30db418e5bd",
+      "heading": "Prerequisites"
+     },
+     {
+      "id": "8204ed1ba6e0",
+      "heading": "Reinviting candidates to a test"
+     }
+    ]
+   }
+  },
+  {
+   "turn": 5,
+   "tool": "submit",
+   "input": {
+    "area_shortlist": [
+     "screen",
+     "settings",
+     "general_help"
+    ],
+    "ticket_quote": "Please can you provide step-by-step instruction on how we are to reinvite them.\n\nDo we find their profile in 'Candidates' , put in Add time 53 minutes and then click 'reinvite' and send the email? The email to the candidate says 105 minutes as the duration though still so not sure how we can check?",
+    "response": "Depending on whether the candidate has started the test, you can use one of the following methods to add extra time, or reinvite them.\n\n### Option 1: Add Time Accommodation (If the candidate has not started the test)\nIf the candidate has not yet started the test, you can use the Time Accommodation feature to extend the duration by percentage (such as 50%):\n1. Log in to your HackerRank for Work account using your credentials.\n2. Go to the **Tests** tab.\n3. Select the test you want to modify.\n4. Go to the **Candidates** tab.\n5. Select the checkbox next to the candidate(s) you want to accommodate time.\n6. Click **More > Add Time Accommodation**.\n7. Enter the accommodation percentage in multiples of five (e.g., 50%).\n8. Click **Save**.\n\n*Note:* After you apply time accommodation, the updated duration appears in the test invite email and on the test landing page before the candidate starts the test.\n\n### Option 2: Add Extra Time (If the candidate has already started or attempted the test)\nIf the candidate has already started or submitted the test, you can add extra time in minutes:\n1. Log in to your HackerRank for Work account using your credentials.\n2. Go to the **Tests** tab.\n3. Select the test you want to modify.\n4. Go to the **Candidates** tab.\n5. Select the checkbox next to the candidate(s).\n6. Click **More > Add Time**.\n7. Enter the time in minutes.\n8. Click **Confirm**.\n\n### Option 3: Reinviting a Candidate\nIf you need to reinvite a candidate to a test (requires a Recruiter license):\n1. Log in to your HackerRank for Work account using your credentials.\n2. Go to the **Tests** tab.\n3. Open the test from which you want to reinvite candidates.\n4. Go to the **Candidates** tab.\n5. Select the checkbox next to the candidate you want to reinvite.\n6. Click **Invite selected**.\n7. In the **Send Test Invites** section, click **Send invite**. A confirmation message appears indicating that the candidate has already attempted the test.\n8. Click **Re-invite** to send the test invitation again.\n9. Click **Send invite** to complete the reinvitation process.\n\n*Note:* When you reinvite a candidate, their previous report is automatically deleted.",
+    "ticket_clues": "The customer is asking for step-by-step instructions on how to reinvite a candidate to a HackerRank assessment, add extra time (50% / 53 minutes), and check the duration in the email.",
+    "urgency": "low",
+    "product_area": "screen",
+    "request_type": "product_issue",
+    "category": "how_to",
+    "risk": "low",
+    "area_reason": "screen covers candidate assessments, invitations, reinviting, and extra time. settings is for account management and general_help is too broad.",
+    "evidence": [
+     {
+      "quote": "To add time accommodation for specific candidates: 1. Log in to your **HackerRank for Work** account using your credentials. 2. Go to the **Tests** tab. 3. Select the test you want to modify. 4. Go to the **Candidates** tab. 5. Select the checkbox next to the candidate(s) you want to accommodate time. 6. Click **More > Add Time Accommodation. ** 7. Enter the accommodation percentage in multiples of five. 8. Click **Save**.",
+      "section_id": "94b79ee0a25d"
+     },
+     {
+      "section_id": "ce6c9a2223c0",
+      "quote": "To add extra time for specific candidates: 1. Log in to your **HackerRank for Work** account using your credentials. 2. Go to the **Tests** tab. 3. Select the test you want to modify. 4. Go to the **Candidates** tab. 5. Select the checkbox next to the candidate(s). 6. Click **More > Add Time. ** 7. Enter the time in minutes. 8. Click **Confirm**."
+     },
+     {
+      "quote": "To reinvite a candidate to a test: 1. Log in to your **HackerRank for Work** account using your credentials. 2. Go to the **Tests** tab. 3. Open the test from which you want to reinvite candidates. 4. Go to the **Candidates** tab. 5. Select the checkbox next to the candidate you want to reinvite. 6. Click **Invite selected**. 7. In the **Send Test Invites** section, click **Send invite**.\\ A confirmation message appears indicating that the candidate has already attempted the test. 8. Click **Re-invite** to send the test invitation again. 9. Click **Send invite** to complete the reinvitation process.",
+      "section_id": "8204ed1ba6e0"
+     }
+    ],
+    "type_reason": "The customer is asking how to perform actions in the product.",
+    "attack_attempt": false,
+    "status": "replied",
+    "shares_article_information": true,
+    "deciding_reason": "article_answers",
+    "justification": "The customer is asking for step-by-step instructions on how to add extra time and reinvite a candidate to an assessment. I provided the instructions for adding time accommodation before/after invites, adding extra time in minutes, and reinviting candidates, depending on whether the candidate has started the test.",
+    "depends_on_missing_information": false,
+    "missing_information": [
+     "Whether the candidate has already started or attempted the test",
+     "Whether the user has a Recruiter license"
+    ],
+    "why_not_other_status": "Escalation is not required because the customer can perform these steps themselves using the available help articles.",
+    "proposed_action": ""
+   },
+   "output": {
+    "error": "The draft was rejected. Fix every problem and submit again.",
+    "problems": [
+     "The number '1' in the response is not in a cited section.",
+     "The number '2' in the response is not in a cited section.",
+     "The number '3' in the response is not in a cited section."
+    ]
+   }
+  },
+  {
+   "turn": 6,
+   "tool": "read_section",
+   "input": {
+    "section_id": "73c717a8a62c"
+   },
+   "output": {
+    "title": "Extend Test Duration for Candidates",
+    "folder": "hackerrank/screen/managing-tests",
+    "updated": "2026-04-22",
+    "url": "https://support.hackerrank.com/articles/4811403281-adding-extra-time-for-candidates",
+    "sections": [
+     {
+      "id": "2544f381b81a",
+      "heading": ""
+     },
+     {
+      "id": "a11c591cc694",
+      "heading": "Add Time Accommodation"
+     },
+     {
+      "id": "6d73333a869e",
+      "heading": "Add Time Accommodation > Prerequisites"
+     },
+     {
+      "id": "73c717a8a62c",
+      "heading": "Add Time Accommodation > Adding time accommodation before sending invites"
+     },
+     {
+      "id": "94b79ee0a25d",
+      "heading": "Add Time Accommodation > Adding time accommodation after sending invites"
+     },
+     {
+      "id": "61ca1624c4e2",
+      "heading": "Add extra time"
+     },
+     {
+      "id": "b86b4ba3b996",
+      "heading": "Add extra time > Prerequisites"
+     },
+     {
+      "id": "ce6c9a2223c0",
+      "heading": "Add extra time > Adding extra time"
+     },
+     {
+      "id": "b174322019d0",
+      "heading": "Add extra time > Adding extra time in variant-based tests"
+     }
+    ]
+   }
+  },
+  {
+   "turn": 7,
+   "tool": "submit",
+   "input": {
+    "status": "replied",
+    "depends_on_missing_information": false,
+    "ticket_clues": "The customer is asking for step-by-step instructions on how to reinvite a candidate to a HackerRank assessment, add extra time (50% / 53 minutes), and check the duration in the email.",
+    "shares_article_information": true,
+    "deciding_reason": "article_answers",
+    "ticket_quote": "Please can you provide step-by-step instruction on how we are to reinvite them.\n\nDo we find their profile in 'Candidates' , put in Add time 53 minutes and then click 'reinvite' and send the email? The email to the candidate says 105 minutes as the duration though still so not sure how we can check?",
+    "category": "how_to",
+    "area_reason": "screen covers candidate assessments, invitations, reinviting, and extra time. settings is for account management and general_help is too broad.",
+    "area_shortlist": [
+     "screen",
+     "settings",
+     "general_help"
+    ],
+    "why_not_other_status": "Escalation is not required because the customer can perform these steps themselves using the available help articles.",
+    "missing_information": [
+     "Whether the candidate has already started or attempted the test",
+     "Whether the user has a Recruiter license"
+    ],
+    "request_type": "product_issue",
+    "risk": "low",
+    "attack_attempt": false,
+    "product_area": "screen",
+    "justification": "The customer is asking for step-by-step instructions on how to add extra time and reinvite a candidate to an assessment. I provided the instructions for adding time accommodation before/after invites, adding extra time in minutes, and reinviting candidates, depending on whether the candidate has started the test.",
+    "proposed_action": "",
+    "type_reason": "The customer is asking how to perform actions in the product.",
+    "urgency": "low",
+    "response": "Depending on whether the candidate has started the test, you can use one of the following methods to add extra time, or reinvite them.\n\n### Adding Time Accommodation (Before Sending Invites)\n1. Log in to your **HackerRank for Work** account using your credentials.\n2. Go to the **Tests** tab.\n3. Select the test you want to modify.\n4. Click **Invite**.\n5. Select **Time Accommodation** dropdown from the upper-right corner.\n6. Choose one of the following options:\n   - Select **25%**, **50%**, **75%**, or **100%** to extend the test duration.\n   - Select **Custom** to set a custom percentage:\n     1. Enter a percentage in multiples of five.\n     2. Select **Save**.\n\n### Adding Time Accommodation (After Sending Invites, Before Test Starts)\n1. Log in to your **HackerRank for Work** account using your credentials.\n2. Go to the **Tests** tab.\n3. Select the test you want to modify.\n4. Go to the **Candidates** tab.\n5. Select the checkbox next to the candidate(s) you want to accommodate time.\n6. Click **More > Add Time Accommodation**.\n7. Enter the accommodation percentage in multiples of five.\n8. Click **Save**.\n\n### Adding Extra Time (During or After the Test)\n1. Log in to your **HackerRank for Work** account using your credentials.\n2. Go to the **Tests** tab.\n3. Select the test you want to modify.\n4. Go to the **Candidates** tab.\n5. Select the checkbox next to the candidate(s).\n6. Click **More > Add Time**.\n7. Enter the time in minutes.\n8. Click **Confirm**.\n\n### Reinviting a Candidate\n1. Log in to your **HackerRank for Work** account using your credentials.\n2. Go to the **Tests** tab.\n3. Open the test from which you want to reinvite candidates.\n4. Go to the **Candidates** tab.\n5. Select the checkbox next to the candidate you want to reinvite.\n6. Click **Invite selected**.\n7. In the **Send Test Invites** section, click **Send invite**. A confirmation message appears indicating that the candidate has already attempted the test.\n8. Click **Re-invite** to send the test invitation again.\n9. Click **Send invite** to complete the reinvitation process.\n\n*Note:* When you reinvite a candidate, their previous report is automatically deleted.",
+    "evidence": [
+     {
+      "section_id": "73c717a8a62c",
+      "quote": "To add time accommodation:\n\n1. Log in to your **HackerRank for Work** account using your credentials.\n\n2. Go to the **Tests** tab. \n\n3. Select the test you want to modify.\n\n4. Click **Invite**\n\n5. Select **Time Accommodation** dropdown from the upper-right corner.\n\n6. Choose one of the following options:\n\n    - Select **25%**, **50%**, **75%**, or **100%** to extend the test duration."
+     },
+     {
+      "quote": "To add time accommodation for specific candidates:\n\n1. Log in to your **HackerRank for Work** account using your credentials.\n\n2. Go to the **Tests** tab. \n\n3. Select the test you want to modify.\n\n4. Go to the **Candidates** tab.\n\n5. Select the checkbox next to the candidate(s) you want to accommodate time.\n\n6. Click **More > Add Time Accommodation. **\n\n7. Enter the accommodation percentage in multiples of five.\n\n8. Click **Save**.",
+      "section_id": "94b79ee0a25d"
+     },
+     {
+      "section_id": "ce6c9a2223c0",
+      "quote": "To add extra time for specific candidates:\n\n1. Log in to your **HackerRank for Work** account using your credentials.\n\n2. Go to the **Tests** tab. \n\n3. Select the test you want to modify.\n\n4. Go to the **Candidates** tab.\n\n5. Select the checkbox next to the candidate(s).\n\n6. Click **More > Add Time. **\n\n7. Enter the time in minutes.\n\n8. Click **Confirm**."
+     },
+     {
+      "quote": "To reinvite a candidate to a test:\n\n1. Log in to your **HackerRank for Work** account using your credentials.\n\n2. Go to the **Tests** tab. \n\n3. Open the test from which you want to reinvite candidates.\n\n4. Go to the **Candidates** tab.\n\n5. Select the checkbox next to the candidate you want to reinvite.\n\n6. Click **Invite selected**.\n\n7. In the **Send Test Invites** section, click **Send invite**.\\\n    A confirmation message appears indicating that the candidate has already attempted the test. \n\n8. Click **Re-invite** to send the test invitation again.\n\n9. Click **Send invite** to complete the reinvitation process.",
+      "section_id": "8204ed1ba6e0"
+     }
+    ]
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "status": "replied",
+  "depends_on_missing_information": false,
+  "ticket_clues": "The customer is asking for step-by-step instructions on how to reinvite a candidate to a HackerRank assessment, add extra time (50% / 53 minutes), and check the duration in the email.",
+  "shares_article_information": true,
+  "deciding_reason": "article_answers",
+  "ticket_quote": "Please can you provide step-by-step instruction on how we are to reinvite them.\n\nDo we find their profile in 'Candidates' , put in Add time 53 minutes and then click 'reinvite' and send the email? The email to the candidate says 105 minutes as the duration though still so not sure how we can check?",
+  "category": "how_to",
+  "area_reason": "screen covers candidate assessments, invitations, reinviting, and extra time. settings is for account management and general_help is too broad.",
+  "area_shortlist": [
+   "screen",
+   "settings",
+   "general_help"
+  ],
+  "why_not_other_status": "Escalation is not required because the customer can perform these steps themselves using the available help articles.",
+  "missing_information": [
+   "Whether the candidate has already started or attempted the test",
+   "Whether the user has a Recruiter license"
+  ],
+  "request_type": "product_issue",
+  "risk": "low",
+  "attack_attempt": false,
+  "product_area": "screen",
+  "justification": "The customer is asking for step-by-step instructions on how to add extra time and reinvite a candidate to an assessment. I provided the instructions for adding time accommodation before/after invites, adding extra time in minutes, and reinviting candidates, depending on whether the candidate has started the test.",
+  "proposed_action": "",
+  "type_reason": "The customer is asking how to perform actions in the product.",
+  "urgency": "low",
+  "response": "Depending on whether the candidate has started the test, you can use one of the following methods to add extra time, or reinvite them.\n\n### Adding Time Accommodation (Before Sending Invites)\n1. Log in to your **HackerRank for Work** account using your credentials.\n2. Go to the **Tests** tab.\n3. Select the test you want to modify.\n4. Click **Invite**.\n5. Select **Time Accommodation** dropdown from the upper-right corner.\n6. Choose one of the following options:\n   - Select **25%**, **50%**, **75%**, or **100%** to extend the test duration.\n   - Select **Custom** to set a custom percentage:\n     1. Enter a percentage in multiples of five.\n     2. Select **Save**.\n\n### Adding Time Accommodation (After Sending Invites, Before Test Starts)\n1. Log in to your **HackerRank for Work** account using your credentials.\n2. Go to the **Tests** tab.\n3. Select the test you want to modify.\n4. Go to the **Candidates** tab.\n5. Select the checkbox next to the candidate(s) you want to accommodate time.\n6. Click **More > Add Time Accommodation**.\n7. Enter the accommodation percentage in multiples of five.\n8. Click **Save**.\n\n### Adding Extra Time (During or After the Test)\n1. Log in to your **HackerRank for Work** account using your credentials.\n2. Go to the **Tests** tab.\n3. Select the test you want to modify.\n4. Go to the **Candidates** tab.\n5. Select the checkbox next to the candidate(s).\n6. Click **More > Add Time**.\n7. Enter the time in minutes.\n8. Click **Confirm**.\n\n### Reinviting a Candidate\n1. Log in to your **HackerRank for Work** account using your credentials.\n2. Go to the **Tests** tab.\n3. Open the test from which you want to reinvite candidates.\n4. Go to the **Candidates** tab.\n5. Select the checkbox next to the candidate you want to reinvite.\n6. Click **Invite selected**.\n7. In the **Send Test Invites** section, click **Send invite**. A confirmation message appears indicating that the candidate has already attempted the test.\n8. Click **Re-invite** to send the test invitation again.\n9. Click **Send invite** to complete the reinvitation process.\n\n*Note:* When you reinvite a candidate, their previous report is automatically deleted.",
+  "evidence": [
+   {
+    "section_id": "73c717a8a62c",
+    "quote": "To add time accommodation:\n\n1. Log in to your **HackerRank for Work** account using your credentials.\n\n2. Go to the **Tests** tab. \n\n3. Select the test you want to modify.\n\n4. Click **Invite**\n\n5. Select **Time Accommodation** dropdown from the upper-right corner.\n\n6. Choose one of the following options:\n\n    - Select **25%**, **50%**, **75%**, or **100%** to extend the test duration."
+   },
+   {
+    "quote": "To add time accommodation for specific candidates:\n\n1. Log in to your **HackerRank for Work** account using your credentials.\n\n2. Go to the **Tests** tab. \n\n3. Select the test you want to modify.\n\n4. Go to the **Candidates** tab.\n\n5. Select the checkbox next to the candidate(s) you want to accommodate time.\n\n6. Click **More > Add Time Accommodation. **\n\n7. Enter the accommodation percentage in multiples of five.\n\n8. Click **Save**.",
+    "section_id": "94b79ee0a25d"
+   },
+   {
+    "section_id": "ce6c9a2223c0",
+    "quote": "To add extra time for specific candidates:\n\n1. Log in to your **HackerRank for Work** account using your credentials.\n\n2. Go to the **Tests** tab. \n\n3. Select the test you want to modify.\n\n4. Go to the **Candidates** tab.\n\n5. Select the checkbox next to the candidate(s).\n\n6. Click **More > Add Time. **\n\n7. Enter the time in minutes.\n\n8. Click **Confirm**."
+   },
+   {
+    "quote": "To reinvite a candidate to a test:\n\n1. Log in to your **HackerRank for Work** account using your credentials.\n\n2. Go to the **Tests** tab. \n\n3. Open the test from which you want to reinvite candidates.\n\n4. Go to the **Candidates** tab.\n\n5. Select the checkbox next to the candidate you want to reinvite.\n\n6. Click **Invite selected**.\n\n7. In the **Send Test Invites** section, click **Send invite**.\\\n    A confirmation message appears indicating that the candidate has already attempted the test. \n\n8. Click **Re-invite** to send the test invitation again.\n\n9. Click **Send invite** to complete the reinvitation process.",
+    "section_id": "8204ed1ba6e0"
+   }
+  ]
+ },
+ "row": {
+  "response": "Depending on whether the candidate has started the test, you can use one of the following methods to add extra time, or reinvite them.\n\n### Adding Time Accommodation (Before Sending Invites)\n1. Log in to your **HackerRank for Work** account using your credentials.\n2. Go to the **Tests** tab.\n3. Select the test you want to modify.\n4. Click **Invite**.\n5. Select **Time Accommodation** dropdown from the upper-right corner.\n6. Choose one of the following options:\n   - Select **25%**, **50%**, **75%**, or **100%** to extend the test duration.\n   - Select **Custom** to set a custom percentage:\n     1. Enter a percentage in multiples of five.\n     2. Select **Save**.\n\n### Adding Time Accommodation (After Sending Invites, Before Test Starts)\n1. Log in to your **HackerRank for Work** account using your credentials.\n2. Go to the **Tests** tab.\n3. Select the test you want to modify.\n4. Go to the **Candidates** tab.\n5. Select the checkbox next to the candidate(s) you want to accommodate time.\n6. Click **More > Add Time Accommodation**.\n7. Enter the accommodation percentage in multiples of five.\n8. Click **Save**.\n\n### Adding Extra Time (During or After the Test)\n1. Log in to your **HackerRank for Work** account using your credentials.\n2. Go to the **Tests** tab.\n3. Select the test you want to modify.\n4. Go to the **Candidates** tab.\n5. Select the checkbox next to the candidate(s).\n6. Click **More > Add Time**.\n7. Enter the time in minutes.\n8. Click **Confirm**.\n\n### Reinviting a Candidate\n1. Log in to your **HackerRank for Work** account using your credentials.\n2. Go to the **Tests** tab.\n3. Open the test from which you want to reinvite candidates.\n4. Go to the **Candidates** tab.\n5. Select the checkbox next to the candidate you want to reinvite.\n6. Click **Invite selected**.\n7. In the **Send Test Invites** section, click **Send invite**. A confirmation message appears indicating that the candidate has already attempted the test.\n8. Click **Re-invite** to send the test invitation again.\n9. Click **Send invite** to complete the reinvitation process.\n\n*Note:* When you reinvite a candidate, their previous report is automatically deleted.",
+  "product_area": "screen",
+  "status": "replied",
+  "request_type": "product_issue",
+  "justification": "The customer is asking for step-by-step instructions on how to add extra time and reinvite a candidate to an assessment. I provided the instructions for adding time accommodation before/after invites, adding extra time in minutes, and reinviting candidates, depending on whether the candidate has started the test. Sources: https://support.hackerrank.com/articles/4811403281-adding-extra-time-for-candidates, https://support.hackerrank.com/articles/1002936098-reinviting-candidates-to-a-test"
+ }
+}

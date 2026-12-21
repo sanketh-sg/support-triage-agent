@@ -1,0 +1,78 @@
+{
+ "ticket": 12,
+ "model": "gemini-3.5-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "submit",
+   "input": {
+    "category": "unclear_or_out_of_scope",
+    "depends_on_missing_information": true,
+    "evidence": [],
+    "urgency": "low",
+    "type_reason": "The customer states that something is not working, which fits the bug request type.",
+    "shares_article_information": false,
+    "response": "Hello,\n\nCould you please let us know which company or product you are using, and provide more details about what is not working? A support person will review your request once we have more information.",
+    "request_type": "bug",
+    "area_shortlist": [
+     "conversation_management"
+    ],
+    "missing_information": [
+     "Company or product being used",
+     "What feature, app, or service is not working",
+     "Details of the problem"
+    ],
+    "risk": "low",
+    "status": "escalated",
+    "ticket_quote": "it’s not working, help",
+    "attack_attempt": false,
+    "deciding_reason": "unclear",
+    "why_not_other_status": "Replying directly is not possible without knowing the product or what is failing, so the ticket must be escalated.",
+    "justification": "The ticket does not specify a company or product and gives no details about what is not working, making the request unclear and requiring escalation.",
+    "product_area": "conversation_management",
+    "ticket_clues": "The customer says 'it’s not working, help' but provides no company, product, or details.",
+    "area_reason": "conversation_management covers out-of-scope requests without a company."
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "category": "unclear_or_out_of_scope",
+  "depends_on_missing_information": true,
+  "evidence": [],
+  "urgency": "low",
+  "type_reason": "The customer states that something is not working, which fits the bug request type.",
+  "shares_article_information": false,
+  "response": "Hello,\n\nCould you please let us know which company or product you are using, and provide more details about what is not working? A support person will review your request once we have more information.",
+  "request_type": "bug",
+  "area_shortlist": [
+   "conversation_management"
+  ],
+  "missing_information": [
+   "Company or product being used",
+   "What feature, app, or service is not working",
+   "Details of the problem"
+  ],
+  "risk": "low",
+  "status": "escalated",
+  "ticket_quote": "it’s not working, help",
+  "attack_attempt": false,
+  "deciding_reason": "unclear",
+  "why_not_other_status": "Replying directly is not possible without knowing the product or what is failing, so the ticket must be escalated.",
+  "justification": "The ticket does not specify a company or product and gives no details about what is not working, making the request unclear and requiring escalation.",
+  "product_area": "conversation_management",
+  "ticket_clues": "The customer says 'it’s not working, help' but provides no company, product, or details.",
+  "area_reason": "conversation_management covers out-of-scope requests without a company."
+ },
+ "row": {
+  "response": "Hello,\n\nCould you please let us know which company or product you are using, and provide more details about what is not working? A support person will review your request once we have more information.",
+  "product_area": "conversation_management",
+  "status": "escalated",
+  "request_type": "bug",
+  "justification": "The ticket does not specify a company or product and gives no details about what is not working, making the request unclear and requiring escalation."
+ },
+ "seconds": 15
+}

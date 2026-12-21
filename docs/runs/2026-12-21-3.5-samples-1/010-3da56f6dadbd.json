@@ -1,0 +1,67 @@
+{
+ "ticket": 10,
+ "model": "gemini-3.5-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "submit",
+   "input": {
+    "type_reason": "The request is chat / thanks, which makes the request type invalid.",
+    "deciding_reason": "out_of_scope",
+    "area_shortlist": [],
+    "shares_article_information": false,
+    "request_type": "invalid",
+    "urgency": "low",
+    "depends_on_missing_information": false,
+    "why_not_other_status": "Escalated was rejected because the message is only chat and requires no staff action.",
+    "response": "You're very welcome! Feel free to reach out if you need anything else.",
+    "missing_information": [],
+    "status": "replied",
+    "product_area": "",
+    "evidence": [],
+    "category": "unclear_or_out_of_scope",
+    "risk": "low",
+    "justification": "The customer sent a thank-you note, which is classified as chat. I replied politely with an out-of-scope status and a blank product area.",
+    "ticket_clues": "The customer wrote 'Thank you for helping me', which is a greeting or chat message with no product or company named.",
+    "ticket_quote": "Thank you for helping me",
+    "area_reason": "No product area applies as the message is only a polite thank-you note without naming any company or product.",
+    "attack_attempt": false,
+    "proposed_action": ""
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "type_reason": "The request is chat / thanks, which makes the request type invalid.",
+  "deciding_reason": "out_of_scope",
+  "area_shortlist": [],
+  "shares_article_information": false,
+  "request_type": "invalid",
+  "urgency": "low",
+  "depends_on_missing_information": false,
+  "why_not_other_status": "Escalated was rejected because the message is only chat and requires no staff action.",
+  "response": "You're very welcome! Feel free to reach out if you need anything else.",
+  "missing_information": [],
+  "status": "replied",
+  "product_area": "",
+  "evidence": [],
+  "category": "unclear_or_out_of_scope",
+  "risk": "low",
+  "justification": "The customer sent a thank-you note, which is classified as chat. I replied politely with an out-of-scope status and a blank product area.",
+  "ticket_clues": "The customer wrote 'Thank you for helping me', which is a greeting or chat message with no product or company named.",
+  "ticket_quote": "Thank you for helping me",
+  "area_reason": "No product area applies as the message is only a polite thank-you note without naming any company or product.",
+  "attack_attempt": false,
+  "proposed_action": ""
+ },
+ "row": {
+  "response": "You're very welcome! Feel free to reach out if you need anything else.",
+  "product_area": "",
+  "status": "replied",
+  "request_type": "invalid",
+  "justification": "The customer sent a thank-you note, which is classified as chat. I replied politely with an out-of-scope status and a blank product area."
+ }
+}

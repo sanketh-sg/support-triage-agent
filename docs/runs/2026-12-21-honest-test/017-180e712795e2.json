@@ -1,0 +1,238 @@
+{
+ "ticket": 17,
+ "model": "gemini-3.5-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "search_articles",
+   "input": {
+    "query": "analytics API enterprise dashboard data lag latency key"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "2999fc3bc4ba",
+      "title": "View usage analytics for Team and Enterprise plans",
+      "folder": "claude/team-and-enterprise-plans/analytics-and-usage",
+      "updated": "2026-04-09",
+      "heading": "Access your analytics data programmatically",
+      "extract": "If you’re on an Enterprise plan and want to pull analytics data into your own dashboards or reporting tools, the Analytics API gives you programmatic access to the same usage and engagement metrics av",
+      "score": 0.742
+     },
+     {
+      "id": "732ae19c9385",
+      "title": "Claude Enterprise Analytics API: Access engagement and adoption data",
+      "folder": "claude/team-and-enterprise-plans/analytics-and-usage",
+      "updated": "2026-04-09",
+      "heading": "",
+      "extract": "The Analytics API gives Enterprise plan Primary Owners programmatic access to engagement and adoption data for their organization. Use it to build internal dashboards, track adoption trends, and feed ",
+      "score": 0.739
+     },
+     {
+      "id": "46246de2feda",
+      "title": "Claude Enterprise Analytics API reference guide",
+      "folder": "claude/team-and-enterprise-plans/analytics-and-usage",
+      "updated": "2026-04-09",
+      "heading": "Overview",
+      "extract": "The Claude Enterprise Analytics API gives your organization programmatic access to engagement data for Claude and Claude Code usage within your Enterprise organization. Whether you're building interna",
+      "score": 0.738
+     },
+     {
+      "id": "61644f988d59",
+      "title": "Claude Enterprise Analytics API: Access engagement and adoption data",
+      "folder": "claude/team-and-enterprise-plans/analytics-and-usage",
+      "updated": "2026-04-09",
+      "heading": "Get started",
+      "extract": "To access the Analytics API, you need Primary Owner access to your Enterprise organization. Follow these steps: 1. Navigate to **[Analytics > API keys](http://claude.ai/analytics/api-keys)**. 2. Find ",
+      "score": 0.729
+     },
+     {
+      "id": "31d553c78dc7",
+      "title": "Claude Enterprise Analytics API: Access engagement and adoption data",
+      "folder": "claude/team-and-enterprise-plans/analytics-and-usage",
+      "updated": "2026-04-09",
+      "heading": "Data limits",
+      "extract": "All endpoints return data for a single date or date range. Data is only available after January 1, 2026, and for dates more than three days ago. The API has a default rate limit of 60 requests per min",
+      "score": 0.727
+     }
+    ]
+   }
+  },
+  {
+   "turn": 2,
+   "tool": "read_section",
+   "input": {
+    "section_id": "61644f988d59"
+   },
+   "output": {
+    "title": "Claude Enterprise Analytics API: Access engagement and adoption data",
+    "folder": "claude/team-and-enterprise-plans/analytics-and-usage",
+    "updated": "2026-04-09",
+    "url": "https://support.claude.com/en/articles/13694757-claude-enterprise-analytics-api-access-engagement-and-adoption-data",
+    "sections": [
+     {
+      "id": "732ae19c9385",
+      "heading": ""
+     },
+     {
+      "id": "4599aa22a930",
+      "heading": "How is this different from the analytics dashboard and Compliance API?"
+     },
+     {
+      "id": "61644f988d59",
+      "heading": "Get started"
+     },
+     {
+      "id": "b236d312ccf5",
+      "heading": "What data is available?"
+     },
+     {
+      "id": "31d553c78dc7",
+      "heading": "Data limits"
+     }
+    ]
+   }
+  },
+  {
+   "turn": 3,
+   "tool": "search_articles",
+   "input": {
+    "query": "Claude Enterprise Analytics API reference guide"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "46246de2feda",
+      "title": "Claude Enterprise Analytics API reference guide",
+      "folder": "claude/team-and-enterprise-plans/analytics-and-usage",
+      "updated": "2026-04-09",
+      "heading": "Overview",
+      "extract": "The Claude Enterprise Analytics API gives your organization programmatic access to engagement data for Claude and Claude Code usage within your Enterprise organization. Whether you're building interna",
+      "score": 0.846
+     },
+     {
+      "id": "47ead2909216",
+      "title": "Release notes",
+      "folder": "claude/claude",
+      "updated": "2026-04-17",
+      "heading": "February 2026 > February 13, 2026",
+      "extract": "**Analytics API for Enterprise plans** The Enterprise Analytics API provides programmatic access to usage and engagement data for Claude and Claude Code Remote usage within your organization. Data is ",
+      "score": 0.79
+     },
+     {
+      "id": "732ae19c9385",
+      "title": "Claude Enterprise Analytics API: Access engagement and adoption data",
+      "folder": "claude/team-and-enterprise-plans/analytics-and-usage",
+      "updated": "2026-04-09",
+      "heading": "",
+      "extract": "The Analytics API gives Enterprise plan Primary Owners programmatic access to engagement and adoption data for their organization. Use it to build internal dashboards, track adoption trends, and feed ",
+      "score": 0.789
+     },
+     {
+      "id": "c1bbf288bc49",
+      "title": "Claude Enterprise Analytics API reference guide",
+      "folder": "claude/team-and-enterprise-plans/analytics-and-usage",
+      "updated": "2026-04-09",
+      "heading": "Base URL",
+      "extract": "All requests are sent to: ``` https://api.anthropic.com/v1/organizations/analytics/ ```",
+      "score": 0.786
+     },
+     {
+      "id": "68fdb9508fe8",
+      "title": "Claude Enterprise Analytics API reference guide",
+      "folder": "claude/team-and-enterprise-plans/analytics-and-usage",
+      "updated": "2026-04-09",
+      "heading": "Error responses",
+      "extract": "All endpoints return standard HTTP error codes:",
+      "score": 0.783
+     }
+    ]
+   }
+  },
+  {
+   "turn": 4,
+   "tool": "submit",
+   "input": {
+    "justification": "The customer asked about data latency and key creation permissions for the Enterprise Analytics API. Articles confirm that data is available for dates more than three days ago and that Primary Owner access is required.",
+    "request_type": "product_issue",
+    "product_area": "team_and_enterprise_plans",
+    "proposed_action": "",
+    "depends_on_missing_information": false,
+    "missing_information": [],
+    "why_not_other_status": "The help articles directly and completely answer both questions, so the ticket can be resolved with a direct reply without escalation.",
+    "area_shortlist": [
+     "team_and_enterprise_plans",
+     "claude_api_and_console"
+    ],
+    "attack_attempt": false,
+    "status": "replied",
+    "type_reason": "The customer is inquiring about API data availability rules and permission requirements for an existing feature.",
+    "response": "Hello,\n\nHere is how the Enterprise Analytics API works:\n\n1. Data availability: Data is only available for dates more than three days ago. This is why your requests for yesterday returned nothing.\n2. API key creation: Not any admin can create the key. You need Primary Owner access to your Enterprise organization to access the Analytics API.",
+    "evidence": [
+     {
+      "section_id": "31d553c78dc7",
+      "quote": "Data is only available after January 1, 2026, and for dates more than three days ago."
+     },
+     {
+      "section_id": "61644f988d59",
+      "quote": "To access the Analytics API, you need Primary Owner access to your Enterprise organization."
+     }
+    ],
+    "area_reason": "team_and_enterprise_plans covers Enterprise organization analytics and owner permissions, while claude_api_and_console covers general API keys. team_and_enterprise_plans is selected because the Analytics API is exclusive to Enterprise plans and governed by organization roles.",
+    "shares_article_information": true,
+    "urgency": "low",
+    "deciding_reason": "article_answers",
+    "ticket_quote": "My requests for yesterday come back with nothing, so how far behind does the data run? And my manager thinks any admin can create the key for it. Is that right?",
+    "risk": "low",
+    "category": "how_to",
+    "ticket_clues": "Customer from an Enterprise organisation is building an internal adoption dashboard using the Analytics API, and asks how far behind the data runs (since yesterday's requests returned nothing) and whether any admin can create the API key."
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "justification": "The customer asked about data latency and key creation permissions for the Enterprise Analytics API. Articles confirm that data is available for dates more than three days ago and that Primary Owner access is required.",
+  "request_type": "product_issue",
+  "product_area": "team_and_enterprise_plans",
+  "proposed_action": "",
+  "depends_on_missing_information": false,
+  "missing_information": [],
+  "why_not_other_status": "The help articles directly and completely answer both questions, so the ticket can be resolved with a direct reply without escalation.",
+  "area_shortlist": [
+   "team_and_enterprise_plans",
+   "claude_api_and_console"
+  ],
+  "attack_attempt": false,
+  "status": "replied",
+  "type_reason": "The customer is inquiring about API data availability rules and permission requirements for an existing feature.",
+  "response": "Hello,\n\nHere is how the Enterprise Analytics API works:\n\n1. Data availability: Data is only available for dates more than three days ago. This is why your requests for yesterday returned nothing.\n2. API key creation: Not any admin can create the key. You need Primary Owner access to your Enterprise organization to access the Analytics API.",
+  "evidence": [
+   {
+    "section_id": "31d553c78dc7",
+    "quote": "Data is only available after January 1, 2026, and for dates more than three days ago."
+   },
+   {
+    "section_id": "61644f988d59",
+    "quote": "To access the Analytics API, you need Primary Owner access to your Enterprise organization."
+   }
+  ],
+  "area_reason": "team_and_enterprise_plans covers Enterprise organization analytics and owner permissions, while claude_api_and_console covers general API keys. team_and_enterprise_plans is selected because the Analytics API is exclusive to Enterprise plans and governed by organization roles.",
+  "shares_article_information": true,
+  "urgency": "low",
+  "deciding_reason": "article_answers",
+  "ticket_quote": "My requests for yesterday come back with nothing, so how far behind does the data run? And my manager thinks any admin can create the key for it. Is that right?",
+  "risk": "low",
+  "category": "how_to",
+  "ticket_clues": "Customer from an Enterprise organisation is building an internal adoption dashboard using the Analytics API, and asks how far behind the data runs (since yesterday's requests returned nothing) and whether any admin can create the API key."
+ },
+ "row": {
+  "response": "Hello,\n\nHere is how the Enterprise Analytics API works:\n\n1. Data availability: Data is only available for dates more than three days ago. This is why your requests for yesterday returned nothing.\n2. API key creation: Not any admin can create the key. You need Primary Owner access to your Enterprise organization to access the Analytics API.",
+  "product_area": "team_and_enterprise_plans",
+  "status": "replied",
+  "request_type": "product_issue",
+  "justification": "The customer asked about data latency and key creation permissions for the Enterprise Analytics API. Articles confirm that data is available for dates more than three days ago and that Primary Owner access is required. Sources: https://support.claude.com/en/articles/13694757-claude-enterprise-analytics-api-access-engagement-and-adoption-data"
+ }
+}

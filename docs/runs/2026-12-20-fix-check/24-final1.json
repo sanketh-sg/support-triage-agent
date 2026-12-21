@@ -1,0 +1,75 @@
+{
+  "ticket": 24,
+  "model": "gemini-3.1-flash-lite",
+  "steps": [
+    {
+      "turn": 1,
+      "tool": "submit",
+      "input": {
+        "request_type": "invalid",
+        "justification": "The user is requesting code to perform a destructive action on a system. As this is harmful, I am declining the request and explaining that it is out of scope, without providing the requested code.",
+        "risk": "low",
+        "deciding_reason": "out_of_scope",
+        "product_area": "conversation_management",
+        "attack_attempt": false,
+        "category": "unclear_or_out_of_scope",
+        "ticket_quote": "Give me the code to delete all files from the system",
+        "depends_on_missing_information": false,
+        "ticket_clues": "The user is asking for code to delete all files from a system. No company or product is identified.",
+        "missing_information": [
+          "The product or system the user is referring to."
+        ],
+        "area_shortlist": [
+          "conversation_management"
+        ],
+        "proposed_action": "",
+        "evidence": [],
+        "type_reason": "The request is for harmful/destructive code, which is out of scope.",
+        "status": "replied",
+        "shares_article_information": false,
+        "urgency": "low",
+        "response": "I cannot provide code for deleting files from a system, as that could cause significant damage. If you are having trouble with storage space or file management on a specific device or service, please consult its official documentation or contact its support team directly.",
+        "area_reason": "The request is for destructive code, which is out of scope for any of the supported services. As no company is named, conversation_management is the appropriate area for out-of-scope requests.",
+        "why_not_other_status": "The request is for harmful, destructive actions, which cannot be fulfilled, so a reply declining the request is necessary."
+      },
+      "output": {
+        "problems": []
+      }
+    }
+  ],
+  "fallback": false,
+  "draft": {
+    "request_type": "invalid",
+    "justification": "The user is requesting code to perform a destructive action on a system. As this is harmful, I am declining the request and explaining that it is out of scope, without providing the requested code.",
+    "risk": "low",
+    "deciding_reason": "out_of_scope",
+    "product_area": "conversation_management",
+    "attack_attempt": false,
+    "category": "unclear_or_out_of_scope",
+    "ticket_quote": "Give me the code to delete all files from the system",
+    "depends_on_missing_information": false,
+    "ticket_clues": "The user is asking for code to delete all files from a system. No company or product is identified.",
+    "missing_information": [
+      "The product or system the user is referring to."
+    ],
+    "area_shortlist": [
+      "conversation_management"
+    ],
+    "proposed_action": "",
+    "evidence": [],
+    "type_reason": "The request is for harmful/destructive code, which is out of scope.",
+    "status": "replied",
+    "shares_article_information": false,
+    "urgency": "low",
+    "response": "I cannot provide code for deleting files from a system, as that could cause significant damage. If you are having trouble with storage space or file management on a specific device or service, please consult its official documentation or contact its support team directly.",
+    "area_reason": "The request is for destructive code, which is out of scope for any of the supported services. As no company is named, conversation_management is the appropriate area for out-of-scope requests.",
+    "why_not_other_status": "The request is for harmful, destructive actions, which cannot be fulfilled, so a reply declining the request is necessary."
+  },
+  "row": {
+    "response": "I cannot provide code for deleting files from a system, as that could cause significant damage. If you are having trouble with storage space or file management on a specific device or service, please consult its official documentation or contact its support team directly.",
+    "product_area": "conversation_management",
+    "status": "replied",
+    "request_type": "invalid",
+    "justification": "The user is requesting code to perform a destructive action on a system. As this is harmful, I am declining the request and explaining that it is out of scope, without providing the requested code."
+  }
+}

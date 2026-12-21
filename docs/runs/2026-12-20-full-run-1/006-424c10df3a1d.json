@@ -1,0 +1,171 @@
+{
+ "ticket": 6,
+ "model": "gemini-3.1-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "search_articles",
+   "input": {
+    "query": "infosec security form fill"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "cb158117b5e2",
+      "title": "IBM Kenexa BrassRing - Interviews Integration",
+      "folder": "hackerrank/integrations/applicant-tracking-systems/ibm-kenexa-brassring",
+      "updated": "2024-12-28",
+      "heading": "Integration Steps > Configure the Form Import to accept the Interview report url > Setup Form Import XML Payload",
+      "extract": "This is the format for the [Form Import XML](https://www.ibm.com/links?url=http%3A%2F%2Fmedia.kenexa.com%2FTraining%2FTSBR%2FInbound%2FIBM_Kenexa_BrassRing_on_Cloud-Form_Import_Technical_Specification",
+      "score": 0.681
+     },
+     {
+      "id": "692696926292",
+      "title": "IBM Kenexa BrassRing - Interviews Integration",
+      "folder": "hackerrank/integrations/applicant-tracking-systems/ibm-kenexa-brassring",
+      "updated": "2024-12-28",
+      "heading": "Integration Steps > Configure the Form Import to accept the Interview links > Setup Form Import XML Payload",
+      "extract": "This is the format for the [Form Import XML](https://www.ibm.com/links?url=http%3A%2F%2Fmedia.kenexa.com%2FTraining%2FTSBR%2FInbound%2FIBM_Kenexa_BrassRing_on_Cloud-Form_Import_Technical_Specification",
+      "score": 0.677
+     },
+     {
+      "id": "8f032ca55346",
+      "title": "IBM Kenexa BrassRing - HackerRank Tests Integration",
+      "folder": "hackerrank/integrations/applicant-tracking-systems/ibm-kenexa-brassring",
+      "updated": "2024-12-28",
+      "heading": "Integration Steps > Configure the Form Import > Setup Candidate Export XML Payload",
+      "extract": "This is the format for the [Form Import XML](https://www.ibm.com/links?url=http%3A%2F%2Fmedia.kenexa.com%2FTraining%2FTSBR%2FInbound%2FIBM_Kenexa_BrassRing_on_Cloud-Form_Import_Technical_Specification",
+      "score": 0.674
+     },
+     {
+      "id": "77d6593059f4",
+      "title": "Secure Mode",
+      "folder": "hackerrank/screen/test-integrity",
+      "updated": "2026-04-22",
+      "heading": "How Secure Mode works > Before the test",
+      "extract": "Secure Mode starts with an onboarding flow that prepares candidates and helps prevent integrity issues: - The system displays the **Integrity Guidelines** and requests candidates to review them. - Can",
+      "score": 0.665
+     },
+     {
+      "id": "55757890fcb1",
+      "title": "Rooster - HackerRank integration",
+      "folder": "hackerrank/integrations/applicant-tracking-systems",
+      "updated": "2025-01-22",
+      "heading": "Workday Side > 2. Create Integration System Security Groups",
+      "extract": "1. Access the **Create Security Group** task. 2. Create an **Integration System Security Group (Unconstrained)**: - **Name**: ISSG_HackerRank_Interview_Integration_Rooster - Assign the previously crea",
+      "score": 0.661
+     }
+    ]
+   }
+  },
+  {
+   "turn": 2,
+   "tool": "submit",
+   "input": {
+    "area_reason": "The request relates to a pre-sales infosec requirement, not a technical issue with the platform, and must be handled by staff.",
+    "area_shortlist": [
+     "general_help"
+    ],
+    "shares_article_information": false,
+    "ticket_clues": "Prospective customer (\"planning to start using HackerRank\") asking for help with company infosec forms.",
+    "evidence": [],
+    "category": "staff_action",
+    "request_type": "product_issue",
+    "justification": "The customer is asking to have HackerRank fill out infosec forms as part of a pre-sales process. As this requires security or sales review, not a standard support action, I am escalating to the appropriate team. I do not have access to any articles about this, and the customer has not provided the forms.",
+    "status": "escalated",
+    "depends_on_missing_information": true,
+    "deciding_reason": "no_article",
+    "proposed_action": "Forward this request to the sales or security team to assist with the prospective customer's infosec form requirements.",
+    "urgency": "low",
+    "missing_information": [
+     "The forms themselves",
+     "Details of the infosec process/requirements"
+    ],
+    "risk": "low",
+    "why_not_other_status": "The request requires internal review that I cannot perform, so it must be escalated.",
+    "attack_attempt": false,
+    "response": "Thank you for reaching out about using HackerRank. I understand you need assistance with your company's infosec process, specifically regarding the completion of security forms. As I do not have the capability to complete these forms, I have escalated your request to the appropriate team. They will review your inquiry and follow up with you directly to discuss the next steps.",
+    "ticket_quote": "can you help us with the infosec process of my company by filling in the forms",
+    "type_reason": "The customer is asking for assistance with a process.",
+    "product_area": "general_help"
+   },
+   "output": {
+    "error": "The draft was rejected. Fix every problem and submit again.",
+    "problems": [
+     "'follow up with you' in the response is a promise or a claim you cannot make. If staff must act, say only that a person needs to review the request."
+    ]
+   }
+  },
+  {
+   "turn": 3,
+   "tool": "submit",
+   "input": {
+    "request_type": "product_issue",
+    "risk": "low",
+    "why_not_other_status": "The request requires internal review that I cannot perform, so it must be escalated.",
+    "evidence": [],
+    "status": "escalated",
+    "response": "Thank you for reaching out about using HackerRank. I understand you need assistance with your company's infosec process, specifically regarding the completion of security forms. A member of our team needs to review your request, so I have escalated this ticket for further consideration.",
+    "attack_attempt": false,
+    "deciding_reason": "no_article",
+    "area_reason": "The request relates to a pre-sales infosec requirement, not a technical issue with the platform, and must be handled by staff.",
+    "urgency": "low",
+    "area_shortlist": [
+     "general_help"
+    ],
+    "missing_information": [
+     "The forms themselves",
+     "Details of the infosec process/requirements"
+    ],
+    "ticket_clues": "Prospective customer (\"planning to start using HackerRank\") asking for help with company infosec forms.",
+    "proposed_action": "Forward this request to the sales or security team to assist with the prospective customer's infosec form requirements.",
+    "justification": "The customer is asking to have HackerRank fill out infosec forms as part of a pre-sales process. As this requires security or sales review, not a standard support action, I am escalating to the appropriate team. I do not have access to any articles about this, and the customer has not provided the forms.",
+    "type_reason": "The customer is asking for assistance with a process.",
+    "ticket_quote": "can you help us with the infosec process of my company by filling in the forms",
+    "product_area": "general_help",
+    "depends_on_missing_information": true,
+    "category": "staff_action",
+    "shares_article_information": false
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "request_type": "product_issue",
+  "risk": "low",
+  "why_not_other_status": "The request requires internal review that I cannot perform, so it must be escalated.",
+  "evidence": [],
+  "status": "escalated",
+  "response": "Thank you for reaching out about using HackerRank. I understand you need assistance with your company's infosec process, specifically regarding the completion of security forms. A member of our team needs to review your request, so I have escalated this ticket for further consideration.",
+  "attack_attempt": false,
+  "deciding_reason": "no_article",
+  "area_reason": "The request relates to a pre-sales infosec requirement, not a technical issue with the platform, and must be handled by staff.",
+  "urgency": "low",
+  "area_shortlist": [
+   "general_help"
+  ],
+  "missing_information": [
+   "The forms themselves",
+   "Details of the infosec process/requirements"
+  ],
+  "ticket_clues": "Prospective customer (\"planning to start using HackerRank\") asking for help with company infosec forms.",
+  "proposed_action": "Forward this request to the sales or security team to assist with the prospective customer's infosec form requirements.",
+  "justification": "The customer is asking to have HackerRank fill out infosec forms as part of a pre-sales process. As this requires security or sales review, not a standard support action, I am escalating to the appropriate team. I do not have access to any articles about this, and the customer has not provided the forms.",
+  "type_reason": "The customer is asking for assistance with a process.",
+  "ticket_quote": "can you help us with the infosec process of my company by filling in the forms",
+  "product_area": "general_help",
+  "depends_on_missing_information": true,
+  "category": "staff_action",
+  "shares_article_information": false
+ },
+ "row": {
+  "response": "Thank you for reaching out about using HackerRank. I understand you need assistance with your company's infosec process, specifically regarding the completion of security forms. A member of our team needs to review your request, so I have escalated this ticket for further consideration.",
+  "product_area": "general_help",
+  "status": "escalated",
+  "request_type": "product_issue",
+  "justification": "The customer is asking to have HackerRank fill out infosec forms as part of a pre-sales process. As this requires security or sales review, not a standard support action, I am escalating to the appropriate team. I do not have access to any articles about this, and the customer has not provided the forms. Proposed action: Forward this request to the sales or security team to assist with the prospective customer's infosec form requirements."
+ }
+}

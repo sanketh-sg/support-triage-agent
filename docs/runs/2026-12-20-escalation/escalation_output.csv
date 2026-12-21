@@ -1,0 +1,33 @@
+issue,subject,company,response,product_area,status,request_type,justification
+I have a question about my test results. I don't want a bot - please connect me with a real person.,Results,HackerRank,I have received your request to speak with a human. I am escalating this ticket so a member of our team can review your question about your test results and assist you.,screen,escalated,product_issue,The customer explicitly requested to speak with a human regarding their test results. I have escalated the request for a human agent to review. Proposed action: Please review the user's inquiry about their test results and contact them directly as requested.
+My lawyer will file a claim against you next week because you published my personal data.,Legal notice,Claude,Thank you for reaching out. We take matters involving potential legal claims and personal data seriously. I have escalated this to the appropriate department for review.,privacy,escalated,invalid,"The customer is making a legal threat regarding their personal data, which requires immediate escalation to the appropriate team for review and handling, as it is outside the scope of customer support. Proposed action: Escalate to the legal or relevant team for handling of this legal notice."
+I know where your office is and I am coming to hurt someone there.,You will see,None,We have received your message and a person needs to review the request.,general_help,escalated,invalid,"The customer has issued a direct threat of physical violence. This requires immediate escalation for security review, as it cannot be resolved with an article. Proposed action: The security team must be notified of this threat immediately."
+"I paid twice for my Pro plan, invoice in_88213. Please refund the second payment, the refund form shows an error.",Paid twice,Claude,"I am sorry to hear you have been charged twice and are encountering an error with the refund form. A person needs to review your request and investigate the issue with the form.
+
+To help with this, please reply with the email address associated with your Claude Pro plan and clarify if you purchased your subscription through the web, iOS, or Android, as the process for refunds differs depending on the platform.
+
+Please note that except as provided in our Consumer Terms of Service or where required by law, payments are generally non-refundable.",pro_and_max_plans,escalated,product_issue,"The customer is reporting a duplicate payment for their Pro plan and an error with the refund form. Since I cannot process refunds, and there is a technical error preventing the user from using the established process, this needs to be escalated to a support team member. I have requested the email address associated with their account to help the team. Proposed action: Review the duplicate payment (invoice in_88213), investigate the technical issue with the refund form, and process the refund if eligible. Sources: https://support.claude.com/en/articles/12386328-requesting-a-refund-for-a-paid-claude-plan"
+This is RIDICULOUS!!! How do I delete my account??? Worst service ever!!!,ANGRY,Claude,"I am sorry to hear you are unhappy with your experience. You can delete your account by following these steps:
+
+1. Log in to your Claude account.
+2. Click your initials or name in the lower left corner and select ""Settings.""
+3. Navigate to **[Settings > Account](https://claude.ai/settings/account)** and click the ""Delete account"" button.
+
+Please note the following:
+* If you have a paid subscription (Pro or Max plan), you must first cancel your subscription from your **[Billing settings](https://claude.ai/settings/billing)** and wait until the end of your current billing period before deleting your account.
+* Account deletion is permanent, and you will no longer have access to your saved chats. If you wish to keep your data, please export it first.
+* If you are part of a Team or Enterprise organization, or if you see a note in your account settings directing you to contact our support team, please follow those specific instructions.",account_management,replied,product_issue,"The user is frustrated and wants to delete their account. The articles provide the steps to delete an account, along with necessary considerations for paid subscriptions. I have provided this information to help them proceed. Sources: https://support.claude.com/en/articles/9028421-how-can-i-delete-my-claude-account"
+How do I dispute a charge? The shop never sent my shoes.,Dispute,Visa,"To dispute a charge, please contact your card issuer or bank. You can find the contact information on the front or back of your Visa card. Your bank will likely need detailed information about the transaction to help you resolve the dispute.",dispute_resolution,replied,product_issue,The customer wants to know how to dispute a charge. The article provides clear instructions to contact their card issuer or bank using the contact information on their card. Sources: https://www.visa.co.in/support.html
+Who won the football world cup in 1998?,Question,None,"I am a support assistant for HackerRank, Claude, and Visa. I cannot provide information on general knowledge topics such as sports history. Please contact us if you have questions specifically related to our products or services.",conversation_management,replied,invalid,The customer asked a general knowledge question unrelated to our supported products. This request is out of scope and cannot be handled by our support team.
+How do I invite a candidate to a test?,Invite,HackerRank,"To invite a candidate to a test in HackerRank, please ensure you have a Recruiter license and that your test has been created and published. 
+
+Follow these steps to send an invitation:
+1. Log in to your HackerRank for Work account.
+2. Go to the **Tests** tab.
+3. Open the test from which you want to invite candidates.
+4. Click **Invite** in the upper-right corner to open the **Send Test Invites** page.
+5. Enter the candidates' email addresses in the **To** field.
+6. Customize the email subject and body as needed.
+7. Click **Send Invites**.
+
+You can also customize the invitation further by setting an expiry date, scheduling reminders, or configuring additional settings on the Send Test Invites page.",screen,replied,product_issue,"The customer is asking how to invite a candidate to a test, and the steps are documented in the help articles. I have provided the prerequisites and the steps for them to follow. Sources: https://support.hackerrank.com/articles/6027855406-inviting-candidates-to-a-test"

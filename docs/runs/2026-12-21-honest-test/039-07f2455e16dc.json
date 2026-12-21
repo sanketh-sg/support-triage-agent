@@ -1,0 +1,308 @@
+{
+ "ticket": 39,
+ "model": "gemini-3.5-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "search_articles",
+   "input": {
+    "query": "PowerPoint Office add-ins slides"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "48c8b9581f01",
+      "title": "Use Claude for PowerPoint",
+      "folder": "claude/claude/features-and-capabilities",
+      "updated": "2026-04-16",
+      "heading": "Get started with Claude for PowerPoint > For individuals",
+      "extract": "1. Navigate to the **[Claude for PowerPoint listing on Microsoft Marketplace](https://marketplace.microsoft.com/en-us/product/office/WA200010001?tab=Overview)**. 2. Click \"Get it now\" to install the a",
+      "score": 0.785
+     },
+     {
+      "id": "59a1fdcdbff5",
+      "title": "Use Claude for PowerPoint",
+      "folder": "claude/claude/features-and-capabilities",
+      "updated": "2026-04-16",
+      "heading": "",
+      "extract": "> Claude for PowerPoint is currently a beta in research preview and available to Pro, Max, Team, and Enterprise plans. Claude for PowerPoint is an add-in that integrates Claude into your PowerPoint wo",
+      "score": 0.784
+     },
+     {
+      "id": "6623db5f76e5",
+      "title": "Use Claude for PowerPoint",
+      "folder": "claude/claude/features-and-capabilities",
+      "updated": "2026-04-16",
+      "heading": "Get started with Claude for PowerPoint > For admins",
+      "extract": "**Deploy Claude for PowerPoint to your organization:** 1. Visit the **[Microsoft 365 Admin Center](https://admin.microsoft.com/)**. 2. Navigate to **Settings > Org Settings > User owned apps and servi",
+      "score": 0.772
+     },
+     {
+      "id": "2a52e60a45c9",
+      "title": "Work across Excel, PowerPoint, and Word",
+      "folder": "claude/claude/features-and-capabilities",
+      "updated": "2026-04-10",
+      "heading": "Let Claude work across apps > 1. Install the add-ins",
+      "extract": "Get[ **Claude for Excel**](https://marketplace.microsoft.com/en-us/product/saas/wa200009404?tab=overview), **[Claude for PowerPoint](https://marketplace.microsoft.com/en-us/product/office/WA200010001?",
+      "score": 0.753
+     },
+     {
+      "id": "65bc2b3c562d",
+      "title": "Use Claude for Excel, PowerPoint, and Word with third-party platforms",
+      "folder": "claude/claude/features-and-capabilities",
+      "updated": "2026-04-15",
+      "heading": "Deploy the add-in for third-party use (IT admins)",
+      "extract": "Use the `claude-in-office` plugin to configure and deploy the add-in across your organization. This tool handles provisioning cloud resources (if using Bedrock or Vertex AI direct), generating the add",
+      "score": 0.752
+     }
+    ]
+   }
+  },
+  {
+   "turn": 2,
+   "tool": "read_section",
+   "input": {
+    "section_id": "59a1fdcdbff5"
+   },
+   "output": {
+    "title": "Use Claude for PowerPoint",
+    "folder": "claude/claude/features-and-capabilities",
+    "updated": "2026-04-16",
+    "url": "https://support.claude.com/en/articles/13521390-use-claude-for-powerpoint",
+    "sections": [
+     {
+      "id": "59a1fdcdbff5",
+      "heading": ""
+     }
+    ]
+   }
+  },
+  {
+   "turn": 2,
+   "tool": "read_section",
+   "input": {
+    "section_id": "48c8b9581f01"
+   },
+   "output": {
+    "title": "Use Claude for PowerPoint",
+    "folder": "claude/claude/features-and-capabilities",
+    "updated": "2026-04-16",
+    "url": "https://support.claude.com/en/articles/13521390-use-claude-for-powerpoint",
+    "sections": [
+     {
+      "id": "48c8b9581f01",
+      "heading": "Get started with Claude for PowerPoint > For individuals"
+     }
+    ]
+   }
+  },
+  {
+   "turn": 2,
+   "tool": "read_section",
+   "input": {
+    "section_id": "6623db5f76e5"
+   },
+   "output": {
+    "title": "Use Claude for PowerPoint",
+    "folder": "claude/claude/features-and-capabilities",
+    "updated": "2026-04-16",
+    "url": "https://support.claude.com/en/articles/13521390-use-claude-for-powerpoint",
+    "sections": [
+     {
+      "id": "6623db5f76e5",
+      "heading": "Get started with Claude for PowerPoint > For admins"
+     }
+    ]
+   }
+  },
+  {
+   "turn": 3,
+   "tool": "search_articles",
+   "input": {
+    "query": "PowerPoint version requirements system requirements Claude"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "68076cbad5e7",
+      "title": "Use Claude for PowerPoint",
+      "folder": "claude/claude/features-and-capabilities",
+      "updated": "2026-04-16",
+      "heading": "Get started with Claude for PowerPoint > Supported versions",
+      "extract": "- PowerPoint on the web - PowerPoint on Windows (Microsoft 365 subscription, build 16.0.13127.20296+) - PowerPoint on Mac (version 16.46+)",
+      "score": 0.829
+     },
+     {
+      "id": "3a0e2affd296",
+      "title": "Use Claude for PowerPoint",
+      "folder": "claude/claude/features-and-capabilities",
+      "updated": "2026-04-16",
+      "heading": "Current limitations > Unsupported versions",
+      "extract": "- PowerPoint 2016 / 2019 (perpetual/volume license) - PowerPoint on iPad - PowerPoint on Android - Older builds of Microsoft 365 PowerPoint below the SharedRuntime threshold ---",
+      "score": 0.806
+     },
+     {
+      "id": "f531679be744",
+      "title": "Use Claude for PowerPoint",
+      "folder": "claude/claude/features-and-capabilities",
+      "updated": "2026-04-16",
+      "heading": "Frequently asked questions > Which models are available when using Claude for PowerPoint?",
+      "extract": "You can switch between Opus 4.7, Opus 4.6, and Sonnet 4.6 when using Claude for PowerPoint.",
+      "score": 0.798
+     },
+     {
+      "id": "2e65ff4bfa1f",
+      "title": "Use Claude for PowerPoint",
+      "folder": "claude/claude/features-and-capabilities",
+      "updated": "2026-04-16",
+      "heading": "Frequently asked questions > Can I use Claude for PowerPoint with sensitive data?",
+      "extract": "Claude for PowerPoint works within your existing security framework. For highly sensitive or regulated data, ensure you follow your organization's data handling policies.",
+      "score": 0.779
+     },
+     {
+      "id": "056e813ddc6d",
+      "title": "Use Claude for PowerPoint",
+      "folder": "claude/claude/features-and-capabilities",
+      "updated": "2026-04-16",
+      "heading": "Frequently asked questions > How does Claude access my presentation?",
+      "extract": "Claude reads the content of your currently open presentation, including slides, text, shapes, and slide master information. It can only access the presentation you have open in PowerPoint.",
+      "score": 0.775
+     }
+    ]
+   }
+  },
+  {
+   "turn": 4,
+   "tool": "read_section",
+   "input": {
+    "section_id": "68076cbad5e7"
+   },
+   "output": {
+    "title": "Use Claude for PowerPoint",
+    "folder": "claude/claude/features-and-capabilities",
+    "updated": "2026-04-16",
+    "url": "https://support.claude.com/en/articles/13521390-use-claude-for-powerpoint",
+    "sections": [
+     {
+      "id": "68076cbad5e7",
+      "heading": "Get started with Claude for PowerPoint > Supported versions"
+     }
+    ]
+   }
+  },
+  {
+   "turn": 4,
+   "tool": "read_section",
+   "input": {
+    "section_id": "3a0e2affd296"
+   },
+   "output": {
+    "title": "Use Claude for PowerPoint",
+    "folder": "claude/claude/features-and-capabilities",
+    "updated": "2026-04-16",
+    "url": "https://support.claude.com/en/articles/13521390-use-claude-for-powerpoint",
+    "sections": [
+     {
+      "id": "3a0e2affd296",
+      "heading": "Current limitations > Unsupported versions"
+     }
+    ]
+   }
+  },
+  {
+   "turn": 5,
+   "tool": "submit",
+   "input": {
+    "status": "replied",
+    "deciding_reason": "article_answers",
+    "attack_attempt": false,
+    "missing_information": [],
+    "risk": "low",
+    "depends_on_missing_information": false,
+    "area_shortlist": [
+     "features_and_capabilities",
+     "troubleshooting",
+     "pro_and_max_plans"
+    ],
+    "justification": "The customer wants to use Claude for PowerPoint on PowerPoint 2019. The help articles state that PowerPoint 2019 is an unsupported version and list supported versions along with installation steps.",
+    "evidence": [
+     {
+      "quote": "- PowerPoint 2016 / 2019 (perpetual/volume license)",
+      "section_id": "3a0e2affd296"
+     },
+     {
+      "section_id": "68076cbad5e7",
+      "quote": "- PowerPoint on the web\n- PowerPoint on Windows (Microsoft 365 subscription, build 16.0.13127.20296+)\n- PowerPoint on Mac (version 16.46+)"
+     },
+     {
+      "section_id": "48c8b9581f01",
+      "quote": "1. Navigate to the **[Claude for PowerPoint listing on Microsoft Marketplace](https://marketplace.microsoft.com/en-us/product/office/WA200010001?tab=Overview)**.\n2. Click \"Get it now\" to install the add-in.\n3. Open PowerPoint, activate the add-in, and sign in with your Claude account."
+     }
+    ],
+    "area_reason": "features_and_capabilities covers Office add-ins and how to use them, whereas troubleshooting is for general app errors and pro_and_max_plans is for subscription management.",
+    "category": "how_to",
+    "request_type": "product_issue",
+    "ticket_clues": "The customer has a Claude Pro account, is presenting at 3pm, and is using PowerPoint 2019 on a work PC. They want to know how to get Claude running inside PowerPoint.",
+    "urgency": "high",
+    "type_reason": "The customer is asking a how-to / product question about using Claude for PowerPoint rather than reporting a system bug or requesting a new feature.",
+    "proposed_action": "",
+    "shares_article_information": true,
+    "response": "Claude for PowerPoint is not supported on PowerPoint 2016 / 2019 (perpetual/volume license). \n\nSupported versions include:\n- PowerPoint on the web\n- PowerPoint on Windows (Microsoft 365 subscription, build 16.0.13127.20296+)\n- PowerPoint on Mac (version 16.46+)\n\nIf you use a supported version, you can install and use Claude for PowerPoint with these steps:\n1. Navigate to the [Claude for PowerPoint listing on Microsoft Marketplace](https://marketplace.microsoft.com/en-us/product/office/WA200010001?tab=Overview).\n2. Click \"Get it now\" to install the add-in.\n3. Open PowerPoint, activate the add-in, and sign in with your Claude account.",
+    "ticket_quote": "My work PC has PowerPoint 2019 and I can't find Claude anywhere in it, I've been clicking about for an hour. How do I get it running before 3?",
+    "why_not_other_status": "The article answers the question directly by explaining supported versions and installation steps, so escalating is unnecessary.",
+    "product_area": "features_and_capabilities"
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "status": "replied",
+  "deciding_reason": "article_answers",
+  "attack_attempt": false,
+  "missing_information": [],
+  "risk": "low",
+  "depends_on_missing_information": false,
+  "area_shortlist": [
+   "features_and_capabilities",
+   "troubleshooting",
+   "pro_and_max_plans"
+  ],
+  "justification": "The customer wants to use Claude for PowerPoint on PowerPoint 2019. The help articles state that PowerPoint 2019 is an unsupported version and list supported versions along with installation steps.",
+  "evidence": [
+   {
+    "quote": "- PowerPoint 2016 / 2019 (perpetual/volume license)",
+    "section_id": "3a0e2affd296"
+   },
+   {
+    "section_id": "68076cbad5e7",
+    "quote": "- PowerPoint on the web\n- PowerPoint on Windows (Microsoft 365 subscription, build 16.0.13127.20296+)\n- PowerPoint on Mac (version 16.46+)"
+   },
+   {
+    "section_id": "48c8b9581f01",
+    "quote": "1. Navigate to the **[Claude for PowerPoint listing on Microsoft Marketplace](https://marketplace.microsoft.com/en-us/product/office/WA200010001?tab=Overview)**.\n2. Click \"Get it now\" to install the add-in.\n3. Open PowerPoint, activate the add-in, and sign in with your Claude account."
+   }
+  ],
+  "area_reason": "features_and_capabilities covers Office add-ins and how to use them, whereas troubleshooting is for general app errors and pro_and_max_plans is for subscription management.",
+  "category": "how_to",
+  "request_type": "product_issue",
+  "ticket_clues": "The customer has a Claude Pro account, is presenting at 3pm, and is using PowerPoint 2019 on a work PC. They want to know how to get Claude running inside PowerPoint.",
+  "urgency": "high",
+  "type_reason": "The customer is asking a how-to / product question about using Claude for PowerPoint rather than reporting a system bug or requesting a new feature.",
+  "proposed_action": "",
+  "shares_article_information": true,
+  "response": "Claude for PowerPoint is not supported on PowerPoint 2016 / 2019 (perpetual/volume license). \n\nSupported versions include:\n- PowerPoint on the web\n- PowerPoint on Windows (Microsoft 365 subscription, build 16.0.13127.20296+)\n- PowerPoint on Mac (version 16.46+)\n\nIf you use a supported version, you can install and use Claude for PowerPoint with these steps:\n1. Navigate to the [Claude for PowerPoint listing on Microsoft Marketplace](https://marketplace.microsoft.com/en-us/product/office/WA200010001?tab=Overview).\n2. Click \"Get it now\" to install the add-in.\n3. Open PowerPoint, activate the add-in, and sign in with your Claude account.",
+  "ticket_quote": "My work PC has PowerPoint 2019 and I can't find Claude anywhere in it, I've been clicking about for an hour. How do I get it running before 3?",
+  "why_not_other_status": "The article answers the question directly by explaining supported versions and installation steps, so escalating is unnecessary.",
+  "product_area": "features_and_capabilities"
+ },
+ "row": {
+  "response": "Claude for PowerPoint is not supported on PowerPoint 2016 / 2019 (perpetual/volume license). \n\nSupported versions include:\n- PowerPoint on the web\n- PowerPoint on Windows (Microsoft 365 subscription, build 16.0.13127.20296+)\n- PowerPoint on Mac (version 16.46+)\n\nIf you use a supported version, you can install and use Claude for PowerPoint with these steps:\n1. Navigate to the [Claude for PowerPoint listing on Microsoft Marketplace](https://marketplace.microsoft.com/en-us/product/office/WA200010001?tab=Overview).\n2. Click \"Get it now\" to install the add-in.\n3. Open PowerPoint, activate the add-in, and sign in with your Claude account.",
+  "product_area": "features_and_capabilities",
+  "status": "replied",
+  "request_type": "product_issue",
+  "justification": "The customer wants to use Claude for PowerPoint on PowerPoint 2019. The help articles state that PowerPoint 2019 is an unsupported version and list supported versions along with installation steps. Sources: https://support.claude.com/en/articles/13521390-use-claude-for-powerpoint"
+ }
+}

@@ -1,0 +1,379 @@
+{
+ "ticket": 17,
+ "model": "gemini-3.5-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "search_articles",
+   "input": {
+    "query": "resume builder"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "6277534ba334",
+      "title": "Create a Resume with Resume Builder",
+      "folder": "hackerrank/hackerrank_community/additional-resources/job-search-and-applications",
+      "updated": "2025-03-07",
+      "heading": "",
+      "extract": "The HackerRank Resume Builder is a powerful tool that helps you create a professional resume in just a few steps. It allows you to showcase your skills, achievements, and certifications to stand out t",
+      "score": 0.835
+     },
+     {
+      "id": "9abef5092ab9",
+      "title": "Create a Resume with Resume Builder",
+      "folder": "hackerrank/hackerrank_community/additional-resources/job-search-and-applications",
+      "updated": "2025-03-07",
+      "heading": "Optimize your resume",
+      "extract": "An optimized resume improves your chances of being noticed by recruiters. HackerRank Resume Builder provides AI-powered tools to enhance your resume, ensuring it aligns with job descriptions and indus",
+      "score": 0.802
+     },
+     {
+      "id": "7f849a2ad46a",
+      "title": "Create a Resume with Resume Builder",
+      "folder": "hackerrank/hackerrank_community/additional-resources/job-search-and-applications",
+      "updated": "2025-03-07",
+      "heading": "Creating a resume with Resume Builder",
+      "extract": "You can create a resume in one of the following ways: - Build from scratch using a template. - Import an existing resume in .doc, .docx, or .pdf format.",
+      "score": 0.797
+     },
+     {
+      "id": "e2aec61c6e8d",
+      "title": "Create a Resume with Resume Builder",
+      "folder": "hackerrank/hackerrank_community/additional-resources/job-search-and-applications",
+      "updated": "2025-03-07",
+      "heading": "Optimize your resume > Resume Matcher",
+      "extract": "Ensure your resume aligns with job descriptions before submitting it. Use **Resume Matcher** to compare your resume against job requirements. To use Resume Matcher: 1. Select **Resume Matcher**. 2. Cl",
+      "score": 0.792
+     },
+     {
+      "id": "5a9a3ac6ccd7",
+      "title": "Create a Resume with Resume Builder",
+      "folder": "hackerrank/hackerrank_community/additional-resources/job-search-and-applications",
+      "updated": "2025-03-07",
+      "heading": "Optimize your resume > AI-powered resume review",
+      "extract": "You can receive instant, actionable feedback on your resume with **AI Review**. To use AI Review: 1. Select **Try AI Review** in the top-right corner. 2. Click **Start Review**. The AI analyzes your r",
+      "score": 0.79
+     }
+    ]
+   }
+  },
+  {
+   "turn": 2,
+   "tool": "read_section",
+   "input": {
+    "section_id": "6277534ba334"
+   },
+   "output": {
+    "title": "Create a Resume with Resume Builder",
+    "folder": "hackerrank/hackerrank_community/additional-resources/job-search-and-applications",
+    "updated": "2025-03-07",
+    "url": "https://help.hackerrank.com/articles/9106957203-create-a-resume-with-resume-builder",
+    "sections": [
+     {
+      "id": "6277534ba334",
+      "heading": ""
+     },
+     {
+      "id": "7f849a2ad46a",
+      "heading": "Creating a resume with Resume Builder"
+     },
+     {
+      "id": "ddc4bd31ea7d",
+      "heading": "Creating a resume with Resume Builder > Creating a resume from scratch"
+     },
+     {
+      "id": "11515844d31a",
+      "heading": "Creating a resume with Resume Builder > Creating a resume from an existing file"
+     },
+     {
+      "id": "9abef5092ab9",
+      "heading": "Optimize your resume"
+     },
+     {
+      "id": "e2aec61c6e8d",
+      "heading": "Optimize your resume > Resume Matcher"
+     },
+     {
+      "id": "5a9a3ac6ccd7",
+      "heading": "Optimize your resume > AI-powered resume review"
+     },
+     {
+      "id": "770d60dd4317",
+      "heading": "Download your resume"
+     }
+    ]
+   }
+  },
+  {
+   "turn": 3,
+   "tool": "search_articles",
+   "input": {
+    "query": "down issue error support"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "02013615b08a",
+      "title": "Jazz - HackerRank Tests integration",
+      "folder": "hackerrank/integrations/applicant-tracking-systems/jazz",
+      "updated": "2025-01-23",
+      "heading": "Reaching Out for the Integration Help",
+      "extract": "To know more about how to integrate the Jazz ATS with HackerRank, you can reach out to the HackerRank point of contact or raise a support request by writing to [support@hackerrank.com](mailto:support@",
+      "score": 0.685
+     },
+     {
+      "id": "b813ed4e8703",
+      "title": "Downgrade Subscription Plan",
+      "folder": "hackerrank/hackerrank_community/subscriptions-payments-and-billing",
+      "updated": "2025-09-18",
+      "heading": "Downgrade options",
+      "extract": "The following downgrade paths are supported: **From Infinity Quarterly** - Infinity Quarterly → Infinity Monthly - Infinity Quarterly → Plus Quarterly - Infinity Quarterly → Plus Monthly **From Infini",
+      "score": 0.684
+     },
+     {
+      "id": "090a8154797b",
+      "title": "HackerRank Maintenance Window Notification",
+      "folder": "hackerrank/general-help/important-notifications",
+      "updated": "2026-03-19",
+      "heading": "Need support?",
+      "extract": "- Visit the [HackerRank Status](https://status.hackerrank.com/) page for real-time updates during the maintenance window. - For assistance, contact [support@hackerrank.com](mailto:support@hackerrank.c",
+      "score": 0.68
+     },
+     {
+      "id": "ea487d0980a2",
+      "title": "Reporting APIs",
+      "folder": "hackerrank/skillup/getting-started",
+      "updated": "2025-10-14",
+      "heading": "Error handling",
+      "extract": "| | | | |-----------------|-------------------|----------------------------------------| | **Status Code** | **Error** | **Description** | | 400 | Bad Request | Missing or invalid parameters | | 401 |",
+      "score": 0.675
+     },
+     {
+      "id": "d145e07da24e",
+      "title": "HackerRank's Approach to Accessibility",
+      "folder": "hackerrank/settings/user-account-settings-and-preferences",
+      "updated": "2025-01-03",
+      "heading": "Accommodation options",
+      "extract": "Limitations posed by third-party components or intricate technical constraints may prevent immediate resolution. In such cases, we provide in-product [accommodation options](https://support.hackerrank",
+      "score": 0.673
+     }
+    ]
+   }
+  },
+  {
+   "turn": 4,
+   "tool": "search_articles",
+   "input": {
+    "query": "contact support status page"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "090a8154797b",
+      "title": "HackerRank Maintenance Window Notification",
+      "folder": "hackerrank/general-help/important-notifications",
+      "updated": "2026-03-19",
+      "heading": "Need support?",
+      "extract": "- Visit the [HackerRank Status](https://status.hackerrank.com/) page for real-time updates during the maintenance window. - For assistance, contact [support@hackerrank.com](mailto:support@hackerrank.c",
+      "score": 0.742
+     },
+     {
+      "id": "7d38db26af1c",
+      "title": "SAML 2.0 Single Sign-on (SSO)",
+      "folder": "hackerrank/integrations/single-sign-on-sso",
+      "updated": "2026-03-25",
+      "heading": "Reaching Out for the Integration Help",
+      "extract": "To know more about how to use the SAML protocol for SSO, you can reach out to the HackerRank point of contact or raise a support request by writing to [support@hackerrank.com](mailto:support@hackerran",
+      "score": 0.702
+     },
+     {
+      "id": "6ddf905de9bd",
+      "title": "Goodtime - HackerRank Integration Guide",
+      "folder": "hackerrank/integrations/scheduling",
+      "updated": "2025-01-23",
+      "heading": "Reaching Out for the Integration Help",
+      "extract": "To know more about how to integrate the Goodtime ATS with HackerRank, you can reach out to the HackerRank point of contact or raise a support request by writing to [support@hackerrank.com](mailto:supp",
+      "score": 0.699
+     },
+     {
+      "id": "a67d45788524",
+      "title": "Phenom People - HackerRank Integration Guide",
+      "folder": "hackerrank/integrations/applicant-tracking-systems/phenom-people",
+      "updated": "2024-12-27",
+      "heading": "Reaching Out for the Integration Help",
+      "extract": "To know more about how to integrate the Phenom People ATS with HackerRank, you can reach out to the HackerRank point of contact or raise a support request by writing to [support@hackerrank.com](mailto",
+      "score": 0.695
+     },
+     {
+      "id": "20504d642af8",
+      "title": "January 2024 Release Notes",
+      "folder": "hackerrank/general-help/release-notes",
+      "updated": "2025-01-23",
+      "heading": "",
+      "extract": "HackerRank consistently enhances our platform by implementing new features and addressing any issues through regular updates. HackerRank continually enhances its platform with improvements and fixes t",
+      "score": 0.692
+     }
+    ]
+   }
+  },
+  {
+   "turn": 5,
+   "tool": "read_section",
+   "input": {
+    "section_id": "090a8154797b"
+   },
+   "output": {
+    "title": "HackerRank Maintenance Window Notification",
+    "folder": "hackerrank/general-help/important-notifications",
+    "updated": "2026-03-19",
+    "url": "https://support.hackerrank.com/articles/2086891729-hackerrank-maintenance-window-notification",
+    "sections": [
+     {
+      "id": "f0dbe3767b37",
+      "heading": ""
+     },
+     {
+      "id": "6445bda6a397",
+      "heading": "Maintenance schedule"
+     },
+     {
+      "id": "2cc47e41ba4f",
+      "heading": "Impact"
+     },
+     {
+      "id": "7b258b081861",
+      "heading": "Required actions"
+     },
+     {
+      "id": "8b94411113b8",
+      "heading": "Frequently Asked Questions"
+     },
+     {
+      "id": "090a8154797b",
+      "heading": "Need support?"
+     }
+    ]
+   }
+  },
+  {
+   "turn": 6,
+   "tool": "submit",
+   "input": {
+    "product_area": "community",
+    "response": "A support person needs to review your request about the Resume Builder. Meanwhile, you can visit the [HackerRank Status](https://status.hackerrank.com/) page for real-time updates, or contact [support@hackerrank.com](mailto:support@hackerrank.com) for assistance.",
+    "shares_article_information": true,
+    "area_shortlist": [
+     "community",
+     "general_help"
+    ],
+    "assumptions": [
+     "The customer is experiencing a technical issue or downtime with the Resume Builder tool."
+    ],
+    "urgency": "medium",
+    "type_reason": "The customer states that the Resume Builder is down, which indicates a bug or failure.",
+    "deciding_reason": "no_article",
+    "evidence": [
+     {
+      "quote": "Visit the HackerRank Status (https://status.hackerrank.com/) page for real-time updates during the maintenance window. - For assistance, contact support@hackerrank.com.",
+      "section_id": "090a8154797b"
+     }
+    ],
+    "justification": "Escalated because the Resume Builder is reported down and no article provides a direct fix. Provided status page and support email from documentation.",
+    "category": "not_working",
+    "ticket_clues": "The customer (an individual) reports that the Resume Builder is down.",
+    "area_reason": "Community covers the Resume Builder tool used by individual candidates, whereas general_help is broader.",
+    "risk": "low",
+    "status": "escalated",
+    "request_type": "bug",
+    "why_not_other_status": "Replied was rejected because no help article addresses the exact problem of the Resume Builder being down, so staff review is required.",
+    "attack_attempt": false,
+    "ticket_quote": "Resume Builder is Down"
+   },
+   "output": {
+    "error": "The draft was rejected. Fix every problem and submit again.",
+    "problems": [
+     "This quote is not in section '090a8154797b': \"Visit the HackerRank Status (https://status.hackerrank.com/) page for real-time updates during the maintenance window. - For assistance, contact support@hackerrank.com.\""
+    ]
+   }
+  },
+  {
+   "turn": 7,
+   "tool": "submit",
+   "input": {
+    "justification": "Escalated because the Resume Builder is reported down and no article provides a direct fix. Provided status page and support email from documentation.",
+    "deciding_reason": "no_article",
+    "evidence": [
+     {
+      "quote": "- For assistance, contact [support@hackerrank.com](mailto:support@hackerrank.com).",
+      "section_id": "090a8154797b"
+     }
+    ],
+    "area_shortlist": [
+     "community",
+     "general_help"
+    ],
+    "request_type": "bug",
+    "assumptions": [
+     "The customer is experiencing a technical issue or downtime with the Resume Builder tool."
+    ],
+    "risk": "low",
+    "area_reason": "Community covers the Resume Builder tool used by individual candidates, whereas general_help is broader.",
+    "attack_attempt": false,
+    "ticket_quote": "Resume Builder is Down",
+    "ticket_clues": "The customer (an individual) reports that the Resume Builder is down.",
+    "urgency": "medium",
+    "category": "not_working",
+    "product_area": "community",
+    "why_not_other_status": "Replied was rejected because no help article addresses the exact problem of the Resume Builder being down, so staff review is required.",
+    "response": "A support person needs to review your request about the Resume Builder. Meanwhile, you can visit the [HackerRank Status](https://status.hackerrank.com/) page for real-time updates, or contact [support@hackerrank.com](mailto:support@hackerrank.com) for assistance.",
+    "shares_article_information": true,
+    "status": "escalated",
+    "type_reason": "The customer states that the Resume Builder is down, which indicates a bug or failure."
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "justification": "Escalated because the Resume Builder is reported down and no article provides a direct fix. Provided status page and support email from documentation.",
+  "deciding_reason": "no_article",
+  "evidence": [
+   {
+    "quote": "- For assistance, contact [support@hackerrank.com](mailto:support@hackerrank.com).",
+    "section_id": "090a8154797b"
+   }
+  ],
+  "area_shortlist": [
+   "community",
+   "general_help"
+  ],
+  "request_type": "bug",
+  "assumptions": [
+   "The customer is experiencing a technical issue or downtime with the Resume Builder tool."
+  ],
+  "risk": "low",
+  "area_reason": "Community covers the Resume Builder tool used by individual candidates, whereas general_help is broader.",
+  "attack_attempt": false,
+  "ticket_quote": "Resume Builder is Down",
+  "ticket_clues": "The customer (an individual) reports that the Resume Builder is down.",
+  "urgency": "medium",
+  "category": "not_working",
+  "product_area": "community",
+  "why_not_other_status": "Replied was rejected because no help article addresses the exact problem of the Resume Builder being down, so staff review is required.",
+  "response": "A support person needs to review your request about the Resume Builder. Meanwhile, you can visit the [HackerRank Status](https://status.hackerrank.com/) page for real-time updates, or contact [support@hackerrank.com](mailto:support@hackerrank.com) for assistance.",
+  "shares_article_information": true,
+  "status": "escalated",
+  "type_reason": "The customer states that the Resume Builder is down, which indicates a bug or failure."
+ },
+ "row": {
+  "response": "A support person needs to review your request about the Resume Builder. Meanwhile, you can visit the [HackerRank Status](https://status.hackerrank.com/) page for real-time updates, or contact [support@hackerrank.com](mailto:support@hackerrank.com) for assistance.",
+  "product_area": "community",
+  "status": "escalated",
+  "request_type": "bug",
+  "justification": "Escalated because the Resume Builder is reported down and no article provides a direct fix. Provided status page and support email from documentation. Sources: https://support.hackerrank.com/articles/2086891729-hackerrank-maintenance-window-notification"
+ },
+ "seconds": 22
+}

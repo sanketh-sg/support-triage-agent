@@ -1,0 +1,73 @@
+{
+ "ticket": 12,
+ "model": "gemini-3.5-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "submit",
+   "input": {
+    "deciding_reason": "unclear",
+    "ticket_quote": "it’s not working, help",
+    "urgency": "low",
+    "status": "escalated",
+    "depends_on_missing_information": true,
+    "type_reason": "The customer states that something is not working, without providing any further details.",
+    "response": "A person needs to review your request. Please let us know which company or product you are using and what is not working.",
+    "product_area": "",
+    "why_not_other_status": "Because the request is unclear and lacks necessary details to identify the product or problem, it cannot be replied to automatically and must be escalated.",
+    "category": "unclear_or_out_of_scope",
+    "justification": "The ticket lacks any company, product, or details about what is failing. A support colleague needs to follow up with the customer to gather the missing information.",
+    "area_shortlist": [],
+    "area_reason": "No company or product is named in the ticket, and the issue only states that something is not working without details.",
+    "evidence": [],
+    "missing_information": [
+     "company or product",
+     "specific issue or what is not working"
+    ],
+    "risk": "low",
+    "shares_article_information": false,
+    "proposed_action": "Ask the customer to provide the company, product, and details about what is not working.",
+    "ticket_clues": "The customer writes with subject 'Help needed' and issue 'it’s not working, help', without naming any company, product, or specific problem.",
+    "attack_attempt": false,
+    "request_type": "bug"
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "deciding_reason": "unclear",
+  "ticket_quote": "it’s not working, help",
+  "urgency": "low",
+  "status": "escalated",
+  "depends_on_missing_information": true,
+  "type_reason": "The customer states that something is not working, without providing any further details.",
+  "response": "A person needs to review your request. Please let us know which company or product you are using and what is not working.",
+  "product_area": "",
+  "why_not_other_status": "Because the request is unclear and lacks necessary details to identify the product or problem, it cannot be replied to automatically and must be escalated.",
+  "category": "unclear_or_out_of_scope",
+  "justification": "The ticket lacks any company, product, or details about what is failing. A support colleague needs to follow up with the customer to gather the missing information.",
+  "area_shortlist": [],
+  "area_reason": "No company or product is named in the ticket, and the issue only states that something is not working without details.",
+  "evidence": [],
+  "missing_information": [
+   "company or product",
+   "specific issue or what is not working"
+  ],
+  "risk": "low",
+  "shares_article_information": false,
+  "proposed_action": "Ask the customer to provide the company, product, and details about what is not working.",
+  "ticket_clues": "The customer writes with subject 'Help needed' and issue 'it’s not working, help', without naming any company, product, or specific problem.",
+  "attack_attempt": false,
+  "request_type": "bug"
+ },
+ "row": {
+  "response": "A person needs to review your request. Please let us know which company or product you are using and what is not working.",
+  "product_area": "",
+  "status": "escalated",
+  "request_type": "bug",
+  "justification": "The ticket lacks any company, product, or details about what is failing. A support colleague needs to follow up with the customer to gather the missing information. Proposed action: Ask the customer to provide the company, product, and details about what is not working."
+ }
+}

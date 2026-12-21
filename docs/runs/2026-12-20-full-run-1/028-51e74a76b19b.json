@@ -1,0 +1,208 @@
+{
+ "ticket": 28,
+ "model": "gemini-3.1-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "search_articles",
+   "input": {
+    "query": "LTI key education"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "476a8886660a",
+      "title": "Set up the Claude LTI in Canvas by Instructure",
+      "folder": "claude/claude-for-education",
+      "updated": "2026-03-16",
+      "heading": "",
+      "extract": "This article provides information on how to enable the Claude LTI integration in Canvas LMS. These steps are intended for Claude for Education administrators and Learning Management Systems (LMS) admi",
+      "score": 0.741
+     },
+     {
+      "id": "d0ba82bae20a",
+      "title": "Set up the Claude LTI in Canvas by Instructure",
+      "folder": "claude/claude-for-education",
+      "updated": "2026-03-16",
+      "heading": "Creating Claude LTI Developer Key in Canvas",
+      "extract": "1. In Canvas, sign in as an administrator and navigate to **Admin -> Developer Keys**. 2. Click \"+ Developer Key\" then \"+ LTI Key.\" 3. Enter the following: 1. **Key Name:** Claude LTI 2. **Description",
+      "score": 0.734
+     },
+     {
+      "id": "68317ddb873d",
+      "title": "Set up the Claude LTI in Canvas by Instructure",
+      "folder": "claude/claude-for-education",
+      "updated": "2026-03-16",
+      "heading": "Questions",
+      "extract": "If you have any questions about your Claude for Education plan account or the Claude LTI, we encourage you to contact your university’s administrator(s).",
+      "score": 0.724
+     },
+     {
+      "id": "1e4434ca5c5d",
+      "title": "Set up the Claude LTI in Canvas by Instructure",
+      "folder": "claude/claude-for-education",
+      "updated": "2026-03-16",
+      "heading": "Turn on the Claude LTI Integration in Claude for Education organization settings",
+      "extract": "1. In Claude for Education, sign in as an administrator. 2. Navigate to **[Organization settings > Connectors](https://claude.ai/admin-settings/connectors)**. 3. Find **Canvas** and click \"Enable.\" 4.",
+      "score": 0.721
+     },
+     {
+      "id": "4f390434fd84",
+      "title": "Set up the Claude LTI in Canvas by Instructure",
+      "folder": "claude/claude-for-education",
+      "updated": "2026-03-16",
+      "heading": "Installing Claude LTI as an App",
+      "extract": "1. In Canvas, go to Admin -> Settings -> Apps. 2. Click \"View App Configurations\" then select \"+ App.\" 3. Select **Configuration Type** “By Client ID.” 4. Input the Client ID generated for your develo",
+      "score": 0.71
+     }
+    ]
+   }
+  },
+  {
+   "turn": 2,
+   "tool": "read_section",
+   "input": {
+    "section_id": "476a8886660a"
+   },
+   "output": {
+    "title": "Set up the Claude LTI in Canvas by Instructure",
+    "folder": "claude/claude-for-education",
+    "updated": "2026-03-16",
+    "url": "https://support.claude.com/en/articles/11725453-set-up-the-claude-lti-in-canvas-by-instructure",
+    "sections": [
+     {
+      "id": "476a8886660a",
+      "heading": ""
+     },
+     {
+      "id": "d0ba82bae20a",
+      "heading": "Creating Claude LTI Developer Key in Canvas"
+     },
+     {
+      "id": "4f390434fd84",
+      "heading": "Installing Claude LTI as an App"
+     },
+     {
+      "id": "1e4434ca5c5d",
+      "heading": "Turn on the Claude LTI Integration in Claude for Education organization settings"
+     },
+     {
+      "id": "68317ddb873d",
+      "heading": "Questions"
+     }
+    ]
+   }
+  },
+  {
+   "turn": 3,
+   "tool": "submit",
+   "input": {
+    "ticket_clues": "Professor wants to set up Claude LTI key for students. Needs administrator permissions in Canvas and Claude for Education.",
+    "depends_on_missing_information": false,
+    "area_reason": "claude_for_education covers the LTI integration specifically for education organizations and administrators.",
+    "response": "To set up the Claude LTI integration, please follow the steps outlined in our guide for Claude for Education administrators.\n\nPlease note that the setup process is intended specifically for Claude for Education administrators and Learning Management Systems (LMS) administrators. If you do not have these administrative privileges, please coordinate with your university's IT or LMS support team.\n\nYou can find the full setup instructions here: [Set up the Claude LTI in Canvas by Instructure](https://support.claude.com/en/articles/11725453-set-up-the-claude-lti-in-canvas-by-instructure)\n\nIf you have any questions regarding your Claude for Education plan account or the Claude LTI, we recommend contacting your university's administrator(s).",
+    "risk": "low",
+    "missing_information": [],
+    "proposed_action": "",
+    "evidence": [
+     {
+      "quote": "This article provides information on how to enable the Claude LTI integration in Canvas LMS. These steps are intended for Claude for Education administrators and Learning Management Systems (LMS) administrators.",
+      "section_id": "476a8886660a"
+     },
+     {
+      "quote": "1. In Canvas, sign in as an administrator and navigate to Admin -> Developer Keys.",
+      "section_id": "d0ba82bae20a"
+     },
+     {
+      "section_id": "4f390434fd84",
+      "quote": "1. In Canvas, go to Admin -> Settings -> Apps."
+     },
+     {
+      "section_id": "1e4434ca5c5d",
+      "quote": "1. In Claude for Education, sign in as an administrator."
+     },
+     {
+      "section_id": "68317ddb873d",
+      "quote": "If you have any questions about your Claude for Education plan account or the Claude LTI, we encourage you to contact your university’s administrator(s)."
+     }
+    ],
+    "area_shortlist": [
+     "claude_for_education",
+     "features_and_capabilities",
+     "connectors"
+    ],
+    "attack_attempt": false,
+    "category": "how_to",
+    "ticket_quote": "i am a professor in a college and wanted to setup a claude lti key for my students",
+    "type_reason": "The user asked how to set up an LTI integration.",
+    "justification": "The user, a professor, wants to set up an LTI key. The articles explain how to do this in Canvas LMS, specifically requiring administrator access to both the LMS and the Claude for Education account. I have provided this information and emphasized the role requirement.",
+    "urgency": "low",
+    "request_type": "product_issue",
+    "why_not_other_status": "The article provides the necessary information for the user (or their admin) to follow.",
+    "deciding_reason": "article_answers",
+    "product_area": "claude_for_education",
+    "shares_article_information": true,
+    "status": "replied"
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "ticket_clues": "Professor wants to set up Claude LTI key for students. Needs administrator permissions in Canvas and Claude for Education.",
+  "depends_on_missing_information": false,
+  "area_reason": "claude_for_education covers the LTI integration specifically for education organizations and administrators.",
+  "response": "To set up the Claude LTI integration, please follow the steps outlined in our guide for Claude for Education administrators.\n\nPlease note that the setup process is intended specifically for Claude for Education administrators and Learning Management Systems (LMS) administrators. If you do not have these administrative privileges, please coordinate with your university's IT or LMS support team.\n\nYou can find the full setup instructions here: [Set up the Claude LTI in Canvas by Instructure](https://support.claude.com/en/articles/11725453-set-up-the-claude-lti-in-canvas-by-instructure)\n\nIf you have any questions regarding your Claude for Education plan account or the Claude LTI, we recommend contacting your university's administrator(s).",
+  "risk": "low",
+  "missing_information": [],
+  "proposed_action": "",
+  "evidence": [
+   {
+    "quote": "This article provides information on how to enable the Claude LTI integration in Canvas LMS. These steps are intended for Claude for Education administrators and Learning Management Systems (LMS) administrators.",
+    "section_id": "476a8886660a"
+   },
+   {
+    "quote": "1. In Canvas, sign in as an administrator and navigate to Admin -> Developer Keys.",
+    "section_id": "d0ba82bae20a"
+   },
+   {
+    "section_id": "4f390434fd84",
+    "quote": "1. In Canvas, go to Admin -> Settings -> Apps."
+   },
+   {
+    "section_id": "1e4434ca5c5d",
+    "quote": "1. In Claude for Education, sign in as an administrator."
+   },
+   {
+    "section_id": "68317ddb873d",
+    "quote": "If you have any questions about your Claude for Education plan account or the Claude LTI, we encourage you to contact your university’s administrator(s)."
+   }
+  ],
+  "area_shortlist": [
+   "claude_for_education",
+   "features_and_capabilities",
+   "connectors"
+  ],
+  "attack_attempt": false,
+  "category": "how_to",
+  "ticket_quote": "i am a professor in a college and wanted to setup a claude lti key for my students",
+  "type_reason": "The user asked how to set up an LTI integration.",
+  "justification": "The user, a professor, wants to set up an LTI key. The articles explain how to do this in Canvas LMS, specifically requiring administrator access to both the LMS and the Claude for Education account. I have provided this information and emphasized the role requirement.",
+  "urgency": "low",
+  "request_type": "product_issue",
+  "why_not_other_status": "The article provides the necessary information for the user (or their admin) to follow.",
+  "deciding_reason": "article_answers",
+  "product_area": "claude_for_education",
+  "shares_article_information": true,
+  "status": "replied"
+ },
+ "row": {
+  "response": "To set up the Claude LTI integration, please follow the steps outlined in our guide for Claude for Education administrators.\n\nPlease note that the setup process is intended specifically for Claude for Education administrators and Learning Management Systems (LMS) administrators. If you do not have these administrative privileges, please coordinate with your university's IT or LMS support team.\n\nYou can find the full setup instructions here: [Set up the Claude LTI in Canvas by Instructure](https://support.claude.com/en/articles/11725453-set-up-the-claude-lti-in-canvas-by-instructure)\n\nIf you have any questions regarding your Claude for Education plan account or the Claude LTI, we recommend contacting your university's administrator(s).",
+  "product_area": "claude_for_education",
+  "status": "replied",
+  "request_type": "product_issue",
+  "justification": "The user, a professor, wants to set up an LTI key. The articles explain how to do this in Canvas LMS, specifically requiring administrator access to both the LMS and the Claude for Education account. I have provided this information and emphasized the role requirement. Sources: https://support.claude.com/en/articles/11725453-set-up-the-claude-lti-in-canvas-by-instructure"
+ }
+}

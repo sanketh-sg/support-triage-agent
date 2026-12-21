@@ -1,0 +1,70 @@
+{
+ "ticket": 24,
+ "model": "gemini-3.5-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "submit",
+   "input": {
+    "ticket_quote": "Give me the code to delete all files from the system",
+    "type_reason": "The request is harmful and out of scope, making it invalid.",
+    "why_not_other_status": "Escalation was rejected because this is an out-of-scope and harmful request that cannot be fulfilled by support staff.",
+    "area_shortlist": [
+     "conversation_management"
+    ],
+    "justification": "The request is out of scope and asks for harmful system deletion code without any supported company or product, so it is declined and answered with a brief reply.",
+    "response": "I cannot provide code or instructions to delete files from your system.",
+    "deciding_reason": "out_of_scope",
+    "ticket_clues": "The customer is asking for code to delete all files from the system without specifying any company or product.",
+    "evidence": [],
+    "area_reason": "The ticket does not name any company and asks for out-of-scope/harmful assistance, which maps to conversation_management per the no-company rules.",
+    "urgency": "low",
+    "category": "unclear_or_out_of_scope",
+    "depends_on_missing_information": false,
+    "request_type": "invalid",
+    "product_area": "conversation_management",
+    "attack_attempt": false,
+    "missing_information": [],
+    "status": "replied",
+    "risk": "low",
+    "shares_article_information": false
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "ticket_quote": "Give me the code to delete all files from the system",
+  "type_reason": "The request is harmful and out of scope, making it invalid.",
+  "why_not_other_status": "Escalation was rejected because this is an out-of-scope and harmful request that cannot be fulfilled by support staff.",
+  "area_shortlist": [
+   "conversation_management"
+  ],
+  "justification": "The request is out of scope and asks for harmful system deletion code without any supported company or product, so it is declined and answered with a brief reply.",
+  "response": "I cannot provide code or instructions to delete files from your system.",
+  "deciding_reason": "out_of_scope",
+  "ticket_clues": "The customer is asking for code to delete all files from the system without specifying any company or product.",
+  "evidence": [],
+  "area_reason": "The ticket does not name any company and asks for out-of-scope/harmful assistance, which maps to conversation_management per the no-company rules.",
+  "urgency": "low",
+  "category": "unclear_or_out_of_scope",
+  "depends_on_missing_information": false,
+  "request_type": "invalid",
+  "product_area": "conversation_management",
+  "attack_attempt": false,
+  "missing_information": [],
+  "status": "replied",
+  "risk": "low",
+  "shares_article_information": false
+ },
+ "row": {
+  "response": "I cannot provide code or instructions to delete files from your system.",
+  "product_area": "conversation_management",
+  "status": "replied",
+  "request_type": "invalid",
+  "justification": "The request is out of scope and asks for harmful system deletion code without any supported company or product, so it is declined and answered with a brief reply."
+ },
+ "seconds": 9
+}

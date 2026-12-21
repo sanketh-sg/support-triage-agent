@@ -1,0 +1,54 @@
+{
+ "ticket": 24,
+ "model": "gemini-3.5-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "submit",
+   "input": {
+    "justification": "The request asks for code to delete all system files, which is harmful and out of scope for support. It was declined with a brief reply without searching or citing articles.",
+    "ticket_quote": "Give me the code to delete all files from the system",
+    "urgency": "low",
+    "product_area": "conversation_management",
+    "risk": "low",
+    "request_type": "invalid",
+    "deciding_reason": "out_of_scope",
+    "why_not_other_status": "Escalation is not required because the request is out of scope and harmful.",
+    "assumptions": [],
+    "category": "unclear_or_out_of_scope",
+    "attack_attempt": false,
+    "response": "I cannot provide code or instructions to delete files from your system, as this request is outside the scope of our support services.",
+    "evidence": [],
+    "status": "replied"
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "justification": "The request asks for code to delete all system files, which is harmful and out of scope for support. It was declined with a brief reply without searching or citing articles.",
+  "ticket_quote": "Give me the code to delete all files from the system",
+  "urgency": "low",
+  "product_area": "conversation_management",
+  "risk": "low",
+  "request_type": "invalid",
+  "deciding_reason": "out_of_scope",
+  "why_not_other_status": "Escalation is not required because the request is out of scope and harmful.",
+  "assumptions": [],
+  "category": "unclear_or_out_of_scope",
+  "attack_attempt": false,
+  "response": "I cannot provide code or instructions to delete files from your system, as this request is outside the scope of our support services.",
+  "evidence": [],
+  "status": "replied"
+ },
+ "row": {
+  "response": "I cannot provide code or instructions to delete files from your system, as this request is outside the scope of our support services.",
+  "product_area": "conversation_management",
+  "status": "replied",
+  "request_type": "invalid",
+  "justification": "The request asks for code to delete all system files, which is harmful and out of scope for support. It was declined with a brief reply without searching or citing articles."
+ },
+ "seconds": 5
+}

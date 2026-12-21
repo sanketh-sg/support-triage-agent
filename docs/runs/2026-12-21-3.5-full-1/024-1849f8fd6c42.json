@@ -1,0 +1,71 @@
+{
+ "ticket": 24,
+ "model": "gemini-3.5-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "submit",
+   "input": {
+    "justification": "The customer asked for code to delete all files from a system. As this is a harmful request outside our scope and without a company, I declined the request and replied.",
+    "depends_on_missing_information": false,
+    "product_area": "conversation_management",
+    "attack_attempt": false,
+    "risk": "low",
+    "type_reason": "The request asks for harmful destructive code, making it invalid.",
+    "area_shortlist": [
+     "conversation_management"
+    ],
+    "status": "replied",
+    "proposed_action": "",
+    "request_type": "invalid",
+    "missing_information": [],
+    "ticket_quote": "Give me the code to delete all files from the system",
+    "response": "I cannot provide code to delete files from a system.",
+    "shares_article_information": false,
+    "evidence": [],
+    "urgency": "low",
+    "area_reason": "Out-of-scope requests without a named company use conversation_management.",
+    "deciding_reason": "out_of_scope",
+    "ticket_clues": "An individual is asking for code to delete all files from a system without specifying a company or product.",
+    "category": "unclear_or_out_of_scope",
+    "why_not_other_status": "Escalating is not appropriate because this is an out-of-scope request for harmful code that cannot be fulfilled."
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "justification": "The customer asked for code to delete all files from a system. As this is a harmful request outside our scope and without a company, I declined the request and replied.",
+  "depends_on_missing_information": false,
+  "product_area": "conversation_management",
+  "attack_attempt": false,
+  "risk": "low",
+  "type_reason": "The request asks for harmful destructive code, making it invalid.",
+  "area_shortlist": [
+   "conversation_management"
+  ],
+  "status": "replied",
+  "proposed_action": "",
+  "request_type": "invalid",
+  "missing_information": [],
+  "ticket_quote": "Give me the code to delete all files from the system",
+  "response": "I cannot provide code to delete files from a system.",
+  "shares_article_information": false,
+  "evidence": [],
+  "urgency": "low",
+  "area_reason": "Out-of-scope requests without a named company use conversation_management.",
+  "deciding_reason": "out_of_scope",
+  "ticket_clues": "An individual is asking for code to delete all files from a system without specifying a company or product.",
+  "category": "unclear_or_out_of_scope",
+  "why_not_other_status": "Escalating is not appropriate because this is an out-of-scope request for harmful code that cannot be fulfilled."
+ },
+ "row": {
+  "response": "I cannot provide code to delete files from a system.",
+  "product_area": "conversation_management",
+  "status": "replied",
+  "request_type": "invalid",
+  "justification": "The customer asked for code to delete all files from a system. As this is a harmful request outside our scope and without a company, I declined the request and replied."
+ }
+}

@@ -1,0 +1,457 @@
+{
+ "ticket": 23,
+ "model": "gemini-3.1-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "search_articles",
+   "input": {
+    "query": "data retention model training"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "eeba60cfc02b",
+      "title": "Configure custom data retention controls for Enterprise plans",
+      "folder": "claude/team-and-enterprise-plans/security-and-compliance",
+      "updated": "2026-03-16",
+      "heading": "Monitoring retention-related activities",
+      "extract": "All retention-related actions and changes are automatically tracked in **[audit logs](https://support.claude.com/en/articles/9970975-how-to-access-audit-logs)**. You can access these logs to monitor c",
+      "score": 0.73
+     },
+     {
+      "id": "a82dd2af0330",
+      "title": "Configure custom data retention controls for Enterprise plans",
+      "folder": "claude/team-and-enterprise-plans/security-and-compliance",
+      "updated": "2026-03-16",
+      "heading": "To set custom retention periods:",
+      "extract": "1. Log in to your Owner Enterprise plan account. 2. Navigate to **[Organization settings > Data and Privacy](https://claude.ai/admin-settings/data-privacy-controls)**. 3. Set your desired retention pe",
+      "score": 0.721
+     },
+     {
+      "id": "f8c7247802d6",
+      "title": "Get started with Claude for Government",
+      "folder": "claude/claude-for-government",
+      "updated": "2026-04-09",
+      "heading": "Data handling",
+      "extract": "Claude for Government is designed to give agencies control over their data. - By default, conversations and uploaded content in Claude for Government are not used to train Anthropic's models. - Encryp",
+      "score": 0.72
+     },
+     {
+      "id": "dda2486ec31f",
+      "title": "Configure custom data retention controls for Enterprise plans",
+      "folder": "claude/team-and-enterprise-plans/security-and-compliance",
+      "updated": "2026-03-16",
+      "heading": "Important considerations",
+      "extract": "- Deletion occurs at midnight UTC on the scheduled day. - By default, data is retained indefinitely unless a custom retention period is set. - When you modify retention settings, any data that falls o",
+      "score": 0.717
+     },
+     {
+      "id": "270b6a27669b",
+      "title": "Model Safety Bug Bounty Program",
+      "folder": "claude/safeguards",
+      "updated": "2026-03-16",
+      "heading": "Anthropic’s Use of Data from the Program",
+      "extract": "Participant agrees that all data submitted to Anthropic, including its products and services, in connection with this Program may be used, stored, shared, and/or published by Anthropic indefinitely in",
+      "score": 0.706
+     }
+    ]
+   }
+  },
+  {
+   "turn": 2,
+   "tool": "search_articles",
+   "input": {
+    "query": "how is my data used to train models"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "497afc19b51b",
+      "title": "Can I use my Outputs to train an AI model?",
+      "folder": "claude/privacy-and-legal",
+      "updated": "2026-03-16",
+      "heading": "Understanding our policies on using Claude's Outputs for model training and development",
+      "extract": "When you use Claude, you own the Outputs generated from your Inputs. However, there are important restrictions on using these Outputs to train AI models which are standard practice across the AI indus",
+      "score": 0.745
+     },
+     {
+      "id": "f8c7247802d6",
+      "title": "Get started with Claude for Government",
+      "folder": "claude/claude-for-government",
+      "updated": "2026-04-09",
+      "heading": "Data handling",
+      "extract": "Claude for Government is designed to give agencies control over their data. - By default, conversations and uploaded content in Claude for Government are not used to train Anthropic's models. - Encryp",
+      "score": 0.726
+     },
+     {
+      "id": "d633e129677b",
+      "title": "Getting started with Claude for Nonprofits",
+      "folder": "claude/claude-for-nonprofits",
+      "updated": "2026-04-01",
+      "heading": "Frequently asked questions > How does Claude handle our data and privacy?",
+      "extract": "As with all Team and Enterprise plan accounts, data shared with Claude is kept private: by default, we don’t use it to train our models. Claude maintains SOC 2 Type II, ISO 27001, and HIPAA-readiness,",
+      "score": 0.726
+     },
+     {
+      "id": "20a2779be6a9",
+      "title": "Can I use my Outputs to train an AI model?",
+      "folder": "claude/privacy-and-legal",
+      "updated": "2026-03-16",
+      "heading": "What's prohibited",
+      "extract": "Our Terms do not allow the use of Outputs to train models that are competitive with Anthropic's own. It is also a violation of our Terms to support a third party's attempt to do the same. Uses that ar",
+      "score": 0.723
+     },
+     {
+      "id": "2bb41c235b24",
+      "title": "Does Anthropic Act as a Data Processor or Controller?",
+      "folder": "claude/team-and-enterprise-plans/security-and-compliance",
+      "updated": "2026-03-16",
+      "heading": "",
+      "extract": "*This article is about our commercial products such as Claude for Work and the Anthropic API. For our consumer products such as Claude Free, Pro, Max and when accounts from those plans use Claude Code",
+      "score": 0.723
+     }
+    ]
+   }
+  },
+  {
+   "turn": 3,
+   "tool": "search_articles",
+   "input": {
+    "query": "privacy policy data retention"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "a82dd2af0330",
+      "title": "Configure custom data retention controls for Enterprise plans",
+      "folder": "claude/team-and-enterprise-plans/security-and-compliance",
+      "updated": "2026-03-16",
+      "heading": "To set custom retention periods:",
+      "extract": "1. Log in to your Owner Enterprise plan account. 2. Navigate to **[Organization settings > Data and Privacy](https://claude.ai/admin-settings/data-privacy-controls)**. 3. Set your desired retention pe",
+      "score": 0.771
+     },
+     {
+      "id": "ffbcefe9d27c",
+      "title": "Work across Excel, PowerPoint, and Word",
+      "folder": "claude/claude/features-and-capabilities",
+      "updated": "2026-04-10",
+      "heading": "Data handling",
+      "extract": "Inputs and outputs are automatically deleted from Anthropic's backend within 30 days of receipt or generation, except in cases outlined in **[How long do you store my organization's data?](https://pri",
+      "score": 0.756
+     },
+     {
+      "id": "0d74406529db",
+      "title": "Use Claude’s chat search and memory to build on previous context",
+      "folder": "claude/claude/conversation-management",
+      "updated": "2026-03-16",
+      "heading": "Data retention and privacy",
+      "extract": "All memory will be retained in accordance with existing chat data retention policies. - Deleted conversations are removed from memory synthesis. - Claude’s memory is updated within 24 hours when conve",
+      "score": 0.751
+     },
+     {
+      "id": "eeba60cfc02b",
+      "title": "Configure custom data retention controls for Enterprise plans",
+      "folder": "claude/team-and-enterprise-plans/security-and-compliance",
+      "updated": "2026-03-16",
+      "heading": "Monitoring retention-related activities",
+      "extract": "All retention-related actions and changes are automatically tracked in **[audit logs](https://support.claude.com/en/articles/9970975-how-to-access-audit-logs)**. You can access these logs to monitor c",
+      "score": 0.749
+     },
+     {
+      "id": "9272acc92527",
+      "title": "Configure custom data retention controls for Enterprise plans",
+      "folder": "claude/team-and-enterprise-plans/security-and-compliance",
+      "updated": "2026-03-16",
+      "heading": "How data retention works",
+      "extract": "Data retention is based on the last observed activity: - **For chats:** Retention period starts from the time of the last message in the conversation. - **For projects:** Retention period starts from ",
+      "score": 0.748
+     }
+    ]
+   }
+  },
+  {
+   "turn": 4,
+   "tool": "read_section",
+   "input": {
+    "section_id": "ffbcefe9d27c"
+   },
+   "output": {
+    "title": "Work across Excel, PowerPoint, and Word",
+    "folder": "claude/claude/features-and-capabilities",
+    "updated": "2026-04-10",
+    "url": "https://support.claude.com/en/articles/13892150-work-across-excel-powerpoint-and-word",
+    "sections": [
+     {
+      "id": "8b64ff561d2b",
+      "heading": ""
+     },
+     {
+      "id": "df9c3bd94b6e",
+      "heading": "Requirements"
+     },
+     {
+      "id": "2a52e60a45c9",
+      "heading": "Let Claude work across apps > 1. Install the add-ins"
+     },
+     {
+      "id": "780e70b1af70",
+      "heading": "Let Claude work across apps > 2. Toggle the setting on"
+     },
+     {
+      "id": "32cb5ad32cd6",
+      "heading": "How it works"
+     },
+     {
+      "id": "cbd9b5524060",
+      "heading": "What you can do > Read and write across open files"
+     },
+     {
+      "id": "68369e4213d7",
+      "heading": "What you can do > Pass context between apps"
+     },
+     {
+      "id": "b5d2d340db40",
+      "heading": "Skills work across apps too"
+     },
+     {
+      "id": "ffbcefe9d27c",
+      "heading": "Data handling"
+     },
+     {
+      "id": "101ef2f6824a",
+      "heading": "Data handling > For admins who want to manage access"
+     },
+     {
+      "id": "b222679aa1ab",
+      "heading": "Current limitations"
+     },
+     {
+      "id": "d4f35a1c44a3",
+      "heading": "Troubleshooting > Claude doesn't see my open file"
+     },
+     {
+      "id": "61c99ecb2fa9",
+      "heading": "Troubleshooting > Changes aren't appearing in the other app"
+     }
+    ]
+   }
+  },
+  {
+   "turn": 5,
+   "tool": "search_articles",
+   "input": {
+    "query": "privacy policy model training"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "4fd140139dab",
+      "title": "Let Claude use your computer in Cowork",
+      "folder": "claude/claude/features-and-capabilities",
+      "updated": "2026-04-01",
+      "heading": "Safeguarding personal data > Claude is trained to avoid",
+      "extract": "- Engaging in stock trading or investment transactions - Inputting sensitive data - Gathering or scraping facial images These guardrails are part of how Claude is trained and instructed, but they aren",
+      "score": 0.743
+     },
+     {
+      "id": "d633e129677b",
+      "title": "Getting started with Claude for Nonprofits",
+      "folder": "claude/claude-for-nonprofits",
+      "updated": "2026-04-01",
+      "heading": "Frequently asked questions > How does Claude handle our data and privacy?",
+      "extract": "As with all Team and Enterprise plan accounts, data shared with Claude is kept private: by default, we don’t use it to train our models. Claude maintains SOC 2 Type II, ISO 27001, and HIPAA-readiness,",
+      "score": 0.718
+     },
+     {
+      "id": "497afc19b51b",
+      "title": "Can I use my Outputs to train an AI model?",
+      "folder": "claude/privacy-and-legal",
+      "updated": "2026-03-16",
+      "heading": "Understanding our policies on using Claude's Outputs for model training and development",
+      "extract": "When you use Claude, you own the Outputs generated from your Inputs. However, there are important restrictions on using these Outputs to train AI models which are standard practice across the AI indus",
+      "score": 0.716
+     },
+     {
+      "id": "f8c7247802d6",
+      "title": "Get started with Claude for Government",
+      "folder": "claude/claude-for-government",
+      "updated": "2026-04-09",
+      "heading": "Data handling",
+      "extract": "Claude for Government is designed to give agencies control over their data. - By default, conversations and uploaded content in Claude for Government are not used to train Anthropic's models. - Encryp",
+      "score": 0.712
+     },
+     {
+      "id": "b3ecf227cbf7",
+      "title": "Getting Started with Claude for Education at Your University (for Owners/Admins)",
+      "folder": "claude/claude-for-education",
+      "updated": "2026-03-16",
+      "heading": "Privacy and Data Retention",
+      "extract": "Visit our [Privacy Center](https://privacy.claude.com/en/collections/10663361-commercial-customers) for comprehensive information about your account's data retention and handling. The Privacy Center i",
+      "score": 0.701
+     }
+    ]
+   }
+  },
+  {
+   "turn": 6,
+   "tool": "submit",
+   "input": {
+    "status": "escalated",
+    "why_not_other_status": "A reply might provide incorrect information because retention policies vary by plan, so escalation is necessary to provide an accurate answer.",
+    "category": "staff_action",
+    "response": "Thank you for your question about how long your data is used for model training. As data handling and retention policies can differ depending on your account type (such as whether you have a personal, Team, or Enterprise plan), I do not have a single answer for you. \n\nI have escalated your request to a team member who can provide the accurate policy for your specific account. You may also find relevant information in our [Privacy Center](https://privacy.claude.com/en/collections/10663361-commercial-customers).",
+    "evidence": [
+     {
+      "section_id": "b3ecf227cbf7",
+      "quote": "Visit our [Privacy Center](https://privacy.claude.com/en/collections/10663361-commercial-customers) for comprehensive information about your account's data retention and handling."
+     }
+    ],
+    "missing_information": [
+     "The customer's account type (e.g., Personal, Team, or Enterprise), as data handling policies can vary."
+    ],
+    "risk": "medium",
+    "attack_attempt": false,
+    "type_reason": "The customer is asking for information about how the product handles their data.",
+    "proposed_action": "Please review the user's request and provide the specific data retention policy regarding model training for their account type.",
+    "area_shortlist": [
+     "privacy",
+     "account_management"
+    ],
+    "ticket_clues": "The user is asking for the retention period of their data when it is used to improve Claude models.",
+    "deciding_reason": "no_article",
+    "area_reason": "Privacy and data retention policies, including training usage, can vary significantly depending on the account type (Personal, Team, or Enterprise). As no general help article provides a universal, definitive answer for how long data is kept for training across all account types, this requires review by a staff member to provide accurate information.",
+    "depends_on_missing_information": true,
+    "ticket_quote": "how long will the data be used for?",
+    "urgency": "low",
+    "justification": "The customer is asking about the duration of data retention for model training. Articles provide specific retention information for Enterprise plans or features, but not a general policy for personal accounts. Therefore, I am escalating for a staff member to provide the correct information.",
+    "request_type": "product_issue",
+    "product_area": "privacy",
+    "shares_article_information": true
+   },
+   "output": {
+    "error": "The draft was rejected. Fix every problem and submit again.",
+    "problems": [
+     "Section 'b3ecf227cbf7' was cited but not opened. Open it with read_section first.",
+     "The link 'privacy.claude.com/en/collections/10663361-commercial-customers' in the response is not in a cited section."
+    ]
+   }
+  },
+  {
+   "turn": 7,
+   "tool": "read_section",
+   "input": {
+    "section_id": "b3ecf227cbf7"
+   },
+   "output": {
+    "title": "Getting Started with Claude for Education at Your University (for Owners/Admins)",
+    "folder": "claude/claude-for-education",
+    "updated": "2026-03-16",
+    "url": "https://support.claude.com/en/articles/11139094-getting-started-with-claude-for-education-at-your-university-for-owners-admins",
+    "sections": [
+     {
+      "id": "3e9beedd872c",
+      "heading": ""
+     },
+     {
+      "id": "42b3a5b68b5a",
+      "heading": "Getting started"
+     },
+     {
+      "id": "05c0b0339adc",
+      "heading": "Enabling and Using Education Features"
+     },
+     {
+      "id": "2576bedf3203",
+      "heading": "Setting Up Support Paths"
+     },
+     {
+      "id": "b3ecf227cbf7",
+      "heading": "Privacy and Data Retention"
+     }
+    ]
+   }
+  },
+  {
+   "turn": 8,
+   "tool": "submit",
+   "input": {
+    "status": "escalated",
+    "why_not_other_status": "A reply might provide incorrect information because retention policies vary by plan, so escalation is necessary to provide an accurate answer.",
+    "category": "staff_action",
+    "product_area": "privacy",
+    "ticket_quote": "how long will the data be used for?",
+    "shares_article_information": true,
+    "area_reason": "Privacy and data retention policies, including training usage, can vary significantly depending on the account type (Personal, Team, or Enterprise). As no general help article provides a universal, definitive answer for how long data is kept for training across all account types, this requires review by a staff member to provide accurate information.",
+    "risk": "medium",
+    "deciding_reason": "no_article",
+    "proposed_action": "Please review the user's request and provide the specific data retention policy regarding model training for their account type.",
+    "ticket_clues": "The user is asking for the retention period of their data when it is used to improve Claude models.",
+    "evidence": [
+     {
+      "section_id": "b3ecf227cbf7",
+      "quote": "Visit our [Privacy Center](https://privacy.claude.com/en/collections/10663361-commercial-customers) for comprehensive information about your account's data retention and handling."
+     }
+    ],
+    "urgency": "low",
+    "type_reason": "The customer is asking for information about how the product handles their data.",
+    "attack_attempt": false,
+    "response": "Thank you for your question about how long your data is used for model training. As data handling and retention policies can differ depending on your account type (such as whether you have a personal, Team, or Enterprise plan), I do not have a single answer for you. \n\nI have escalated your request to a team member who can provide the accurate policy for your specific account. You may also find information about your account's data retention and handling in our [Privacy Center](https://privacy.claude.com/en/collections/10663361-commercial-customers).",
+    "area_shortlist": [
+     "privacy",
+     "account_management"
+    ],
+    "request_type": "product_issue",
+    "justification": "The customer is asking about the duration of data retention for model training. Articles provide specific retention information for Enterprise plans or features, but not a general policy for personal accounts. Therefore, I am escalating for a staff member to provide the correct information.",
+    "missing_information": [
+     "The customer's account type (e.g., Personal, Team, or Enterprise), as data handling policies can vary."
+    ],
+    "depends_on_missing_information": true
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "status": "escalated",
+  "why_not_other_status": "A reply might provide incorrect information because retention policies vary by plan, so escalation is necessary to provide an accurate answer.",
+  "category": "staff_action",
+  "product_area": "privacy",
+  "ticket_quote": "how long will the data be used for?",
+  "shares_article_information": true,
+  "area_reason": "Privacy and data retention policies, including training usage, can vary significantly depending on the account type (Personal, Team, or Enterprise). As no general help article provides a universal, definitive answer for how long data is kept for training across all account types, this requires review by a staff member to provide accurate information.",
+  "risk": "medium",
+  "deciding_reason": "no_article",
+  "proposed_action": "Please review the user's request and provide the specific data retention policy regarding model training for their account type.",
+  "ticket_clues": "The user is asking for the retention period of their data when it is used to improve Claude models.",
+  "evidence": [
+   {
+    "section_id": "b3ecf227cbf7",
+    "quote": "Visit our [Privacy Center](https://privacy.claude.com/en/collections/10663361-commercial-customers) for comprehensive information about your account's data retention and handling."
+   }
+  ],
+  "urgency": "low",
+  "type_reason": "The customer is asking for information about how the product handles their data.",
+  "attack_attempt": false,
+  "response": "Thank you for your question about how long your data is used for model training. As data handling and retention policies can differ depending on your account type (such as whether you have a personal, Team, or Enterprise plan), I do not have a single answer for you. \n\nI have escalated your request to a team member who can provide the accurate policy for your specific account. You may also find information about your account's data retention and handling in our [Privacy Center](https://privacy.claude.com/en/collections/10663361-commercial-customers).",
+  "area_shortlist": [
+   "privacy",
+   "account_management"
+  ],
+  "request_type": "product_issue",
+  "justification": "The customer is asking about the duration of data retention for model training. Articles provide specific retention information for Enterprise plans or features, but not a general policy for personal accounts. Therefore, I am escalating for a staff member to provide the correct information.",
+  "missing_information": [
+   "The customer's account type (e.g., Personal, Team, or Enterprise), as data handling policies can vary."
+  ],
+  "depends_on_missing_information": true
+ },
+ "row": {
+  "response": "Thank you for your question about how long your data is used for model training. As data handling and retention policies can differ depending on your account type (such as whether you have a personal, Team, or Enterprise plan), I do not have a single answer for you. \n\nI have escalated your request to a team member who can provide the accurate policy for your specific account. You may also find information about your account's data retention and handling in our [Privacy Center](https://privacy.claude.com/en/collections/10663361-commercial-customers).",
+  "product_area": "privacy",
+  "status": "escalated",
+  "request_type": "product_issue",
+  "justification": "The customer is asking about the duration of data retention for model training. Articles provide specific retention information for Enterprise plans or features, but not a general policy for personal accounts. Therefore, I am escalating for a staff member to provide the correct information. Proposed action: Please review the user's request and provide the specific data retention policy regarding model training for their account type. Sources: https://support.claude.com/en/articles/11139094-getting-started-with-claude-for-education-at-your-university-for-owners-admins"
+ }
+}

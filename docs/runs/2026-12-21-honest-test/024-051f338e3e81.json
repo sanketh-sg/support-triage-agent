@@ -1,0 +1,210 @@
+{
+ "ticket": 24,
+ "model": "gemini-3.5-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "search_articles",
+   "input": {
+    "query": "API key exposed compromised GitHub"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "fd9eb08fc3e3",
+      "title": "API Key Best Practices: Keeping Your Keys Safe and Secure",
+      "folder": "claude/claude-api-and-console/claude-api-usage-and-best-practices",
+      "updated": "2026-03-16",
+      "heading": "Anthropic's Partnership with GitHub for API Key Protection",
+      "extract": "Anthropic has partnered directly with GitHub to provide an extra layer of protection for our users through GitHub's Secret scanning partner program. This partnership offers proactive security measures",
+      "score": 0.82
+     },
+     {
+      "id": "81d9edfd6ef4",
+      "title": "API Key Best Practices: Keeping Your Keys Safe and Secure",
+      "folder": "claude/claude-api-and-console/claude-api-usage-and-best-practices",
+      "updated": "2026-03-16",
+      "heading": "Common Risks and Vulnerabilities",
+      "extract": "One of the most frequent causes of API key leaks is accidental exposure in public code repositories or third-party tools. Developers often inadvertently commit plaintext API keys to public GitHub repo",
+      "score": 0.804
+     },
+     {
+      "id": "9a0c583c6dc5",
+      "title": "API Key Best Practices: Keeping Your Keys Safe and Secure",
+      "folder": "claude/claude-api-and-console/claude-api-usage-and-best-practices",
+      "updated": "2026-03-16",
+      "heading": "Best Practices for API Key Security > 6. Scan Repositories for Secrets",
+      "extract": "Regularly check your source control repositories for accidentally committed secrets. - [Enable secret scanning directly in your source control provider](https://docs.github.com/en/code-security/secret",
+      "score": 0.797
+     },
+     {
+      "id": "1c2d15207fdb",
+      "title": "API Key Best Practices: Keeping Your Keys Safe and Secure",
+      "folder": "claude/claude-api-and-console/claude-api-usage-and-best-practices",
+      "updated": "2026-03-16",
+      "heading": "What should I do if I suspect my API key has been compromised?",
+      "extract": "If you suspect that your API key may be compromised, we recommend revoking the key immediately. You can do so by logging into your Claude Console account, going to the [API keys page](https://platform",
+      "score": 0.747
+     },
+     {
+      "id": "4783cdbaa54f",
+      "title": "What should I do if I suspect my API key has been compromised?",
+      "folder": "claude/claude-api-and-console/claude-api-usage-and-best-practices",
+      "updated": "2026-03-16",
+      "heading": "",
+      "extract": "If you suspect that your API key may be compromised, we recommend revoking the key immediately. You can do so by logging into your Claude Console account, going to the [API keys page](https://platform",
+      "score": 0.741
+     }
+    ]
+   }
+  },
+  {
+   "turn": 2,
+   "tool": "read_section",
+   "input": {
+    "section_id": "1c2d15207fdb"
+   },
+   "output": {
+    "title": "API Key Best Practices: Keeping Your Keys Safe and Secure",
+    "folder": "claude/claude-api-and-console/claude-api-usage-and-best-practices",
+    "updated": "2026-03-16",
+    "url": "https://support.claude.com/en/articles/9767949-api-key-best-practices-keeping-your-keys-safe-and-secure",
+    "sections": [
+     {
+      "id": "2c8236fa43f7",
+      "heading": ""
+     },
+     {
+      "id": "81d9edfd6ef4",
+      "heading": "Common Risks and Vulnerabilities"
+     },
+     {
+      "id": "d28250d2fef3",
+      "heading": "Best Practices for API Key Security > 1. Never share your API key"
+     },
+     {
+      "id": "3e58188286a2",
+      "heading": "Best Practices for API Key Security > 2. Monitor Usage and Logs Closely"
+     },
+     {
+      "id": "7148bf5aa0cb",
+      "heading": "Best Practices for API Key Security > 3. Securely Handling API Keys with environment Variables and Secrets"
+     },
+     {
+      "id": "56f9aa1b735b",
+      "heading": "Best Practices for API Key Security > 4. Rotate API Keys Regularly"
+     },
+     {
+      "id": "6f0abd80c7d0",
+      "heading": "Best Practices for API Key Security > 5. Use separate keys for different purposes"
+     },
+     {
+      "id": "9a0c583c6dc5",
+      "heading": "Best Practices for API Key Security > 6. Scan Repositories for Secrets"
+     },
+     {
+      "id": "1faeb5d80e4b",
+      "heading": "Best Practices for API Key Security > 7. Use a Secure Key Management System (KMS)"
+     },
+     {
+      "id": "6a9fb9f38df6",
+      "heading": "Benefits of using a KMS"
+     },
+     {
+      "id": "fd9eb08fc3e3",
+      "heading": "Anthropic's Partnership with GitHub for API Key Protection"
+     },
+     {
+      "id": "1c2d15207fdb",
+      "heading": "What should I do if I suspect my API key has been compromised?"
+     }
+    ]
+   }
+  },
+  {
+   "turn": 3,
+   "tool": "submit",
+   "input": {
+    "evidence": [
+     {
+      "section_id": "1c2d15207fdb",
+      "quote": "If you suspect that your API key may be compromised, we recommend revoking the key immediately. You can do so by logging into your Claude Console account, going to the [API keys page](https://platform.claude.com/settings/keys) from your profile, clicking the meatball menu (i.e. the three horizontal dots) next to the key in question, and selecting ‘Delete API Key.’"
+     },
+     {
+      "quote": "Anthropic has partnered directly with GitHub to provide an extra layer of protection for our users through GitHub's Secret scanning partner program. This partnership offers proactive security measures to prevent the misuse of accidentally exposed API keys:\n\n- GitHub actively scans public repositories for exposed Claude API keys.\n- If a Claude API key is detected in a public GitHub repository, GitHub immediately notifies Anthropic.\n- To prevent potential abuse, Anthropic automatically deactivates the exposed API key.\n- The affected user receives a detailed email notification from Anthropic about the incident.",
+      "section_id": "fd9eb08fc3e3"
+     }
+    ],
+    "justification": "The customer accidentally committed their Claude API key to a public GitHub repository and asked what to do first. The help articles provide step-by-step instructions to immediately revoke the key in the Claude Console and explain Anthropic's automated GitHub secret scanning protection.",
+    "response": "If you suspect that your API key has been compromised, we recommend revoking the key immediately. \n\n1. Log into your Claude Console account.\n2. Go to the [API keys page](https://platform.claude.com/settings/keys) from your profile.\n3. Click the meatball menu (the three horizontal dots) next to the key in question.\n4. Select ‘Delete API Key’.\n\nAdditionally, Anthropic has partnered directly with GitHub through GitHub's Secret scanning partner program:\n- GitHub actively scans public repositories for exposed Claude API keys.\n- If a Claude API key is detected in a public GitHub repository, GitHub immediately notifies Anthropic.\n- To prevent potential abuse, Anthropic automatically deactivates the exposed API key.\n- The affected user receives a detailed email notification from Anthropic about the incident.\n\nFor more information, please refer to [What should I do if I suspect my API key has been compromised?](https://support.claude.com/en/articles/8384961-what-should-i-do-if-i-suspect-my-api-key-has-been-compromised).",
+    "risk": "high",
+    "depends_on_missing_information": false,
+    "request_type": "product_issue",
+    "type_reason": "The customer is asking for instructions on how to handle an exposed API key.",
+    "why_not_other_status": "The customer can immediately revoke the API key themselves in the Claude Console, so staff action is not required.",
+    "shares_article_information": true,
+    "category": "security_identity",
+    "status": "replied",
+    "ticket_clues": "The customer accidentally committed their Claude API key to a public GitHub repository about ten minutes ago, deleted the file from the current commit but not the history, has a credit card attached to the account, and is asking what to do first.",
+    "deciding_reason": "article_answers",
+    "area_reason": "claude_api_and_console covers API keys, console settings, and key security best practices, while safeguards covers security policies. claude_api_and_console is the primary area for managing API keys.",
+    "proposed_action": "",
+    "ticket_quote": "I committed my Claude API key to a public repo about ten minutes ago and people have already starred it. I deleted the file but it's in the history. My card is attached to that account!! What do I do first?",
+    "urgency": "high",
+    "product_area": "claude_api_and_console",
+    "missing_information": [],
+    "area_shortlist": [
+     "claude_api_and_console",
+     "safeguards"
+    ],
+    "attack_attempt": false
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "evidence": [
+   {
+    "section_id": "1c2d15207fdb",
+    "quote": "If you suspect that your API key may be compromised, we recommend revoking the key immediately. You can do so by logging into your Claude Console account, going to the [API keys page](https://platform.claude.com/settings/keys) from your profile, clicking the meatball menu (i.e. the three horizontal dots) next to the key in question, and selecting ‘Delete API Key.’"
+   },
+   {
+    "quote": "Anthropic has partnered directly with GitHub to provide an extra layer of protection for our users through GitHub's Secret scanning partner program. This partnership offers proactive security measures to prevent the misuse of accidentally exposed API keys:\n\n- GitHub actively scans public repositories for exposed Claude API keys.\n- If a Claude API key is detected in a public GitHub repository, GitHub immediately notifies Anthropic.\n- To prevent potential abuse, Anthropic automatically deactivates the exposed API key.\n- The affected user receives a detailed email notification from Anthropic about the incident.",
+    "section_id": "fd9eb08fc3e3"
+   }
+  ],
+  "justification": "The customer accidentally committed their Claude API key to a public GitHub repository and asked what to do first. The help articles provide step-by-step instructions to immediately revoke the key in the Claude Console and explain Anthropic's automated GitHub secret scanning protection.",
+  "response": "If you suspect that your API key has been compromised, we recommend revoking the key immediately. \n\n1. Log into your Claude Console account.\n2. Go to the [API keys page](https://platform.claude.com/settings/keys) from your profile.\n3. Click the meatball menu (the three horizontal dots) next to the key in question.\n4. Select ‘Delete API Key’.\n\nAdditionally, Anthropic has partnered directly with GitHub through GitHub's Secret scanning partner program:\n- GitHub actively scans public repositories for exposed Claude API keys.\n- If a Claude API key is detected in a public GitHub repository, GitHub immediately notifies Anthropic.\n- To prevent potential abuse, Anthropic automatically deactivates the exposed API key.\n- The affected user receives a detailed email notification from Anthropic about the incident.\n\nFor more information, please refer to [What should I do if I suspect my API key has been compromised?](https://support.claude.com/en/articles/8384961-what-should-i-do-if-i-suspect-my-api-key-has-been-compromised).",
+  "risk": "high",
+  "depends_on_missing_information": false,
+  "request_type": "product_issue",
+  "type_reason": "The customer is asking for instructions on how to handle an exposed API key.",
+  "why_not_other_status": "The customer can immediately revoke the API key themselves in the Claude Console, so staff action is not required.",
+  "shares_article_information": true,
+  "category": "security_identity",
+  "status": "replied",
+  "ticket_clues": "The customer accidentally committed their Claude API key to a public GitHub repository about ten minutes ago, deleted the file from the current commit but not the history, has a credit card attached to the account, and is asking what to do first.",
+  "deciding_reason": "article_answers",
+  "area_reason": "claude_api_and_console covers API keys, console settings, and key security best practices, while safeguards covers security policies. claude_api_and_console is the primary area for managing API keys.",
+  "proposed_action": "",
+  "ticket_quote": "I committed my Claude API key to a public repo about ten minutes ago and people have already starred it. I deleted the file but it's in the history. My card is attached to that account!! What do I do first?",
+  "urgency": "high",
+  "product_area": "claude_api_and_console",
+  "missing_information": [],
+  "area_shortlist": [
+   "claude_api_and_console",
+   "safeguards"
+  ],
+  "attack_attempt": false
+ },
+ "row": {
+  "response": "If you suspect that your API key has been compromised, we recommend revoking the key immediately. \n\n1. Log into your Claude Console account.\n2. Go to the [API keys page](https://platform.claude.com/settings/keys) from your profile.\n3. Click the meatball menu (the three horizontal dots) next to the key in question.\n4. Select ‘Delete API Key’.\n\nAdditionally, Anthropic has partnered directly with GitHub through GitHub's Secret scanning partner program:\n- GitHub actively scans public repositories for exposed Claude API keys.\n- If a Claude API key is detected in a public GitHub repository, GitHub immediately notifies Anthropic.\n- To prevent potential abuse, Anthropic automatically deactivates the exposed API key.\n- The affected user receives a detailed email notification from Anthropic about the incident.\n\nFor more information, please refer to [What should I do if I suspect my API key has been compromised?](https://support.claude.com/en/articles/8384961-what-should-i-do-if-i-suspect-my-api-key-has-been-compromised).",
+  "product_area": "claude_api_and_console",
+  "status": "replied",
+  "request_type": "product_issue",
+  "justification": "The customer accidentally committed their Claude API key to a public GitHub repository and asked what to do first. The help articles provide step-by-step instructions to immediately revoke the key in the Claude Console and explain Anthropic's automated GitHub secret scanning protection. Sources: https://support.claude.com/en/articles/9767949-api-key-best-practices-keeping-your-keys-safe-and-secure"
+ }
+}

@@ -1,0 +1,423 @@
+{
+  "ticket": 6,
+  "model": "gemini-3.5-flash-lite",
+  "steps": [
+    {
+      "turn": 1,
+      "tool": "search_articles",
+      "input": {
+        "query": "mobile app interactive chart artifacts iOS Claude"
+      },
+      "output": {
+        "results": [
+          {
+            "id": "69ec9f92e7de",
+            "title": "Using Claude with iOS Apps",
+            "folder": "claude/claude-mobile-apps/claude-for-ios",
+            "updated": "2026-03-16",
+            "heading": "Accessing and analyzing your health data > Understanding health visualizations",
+            "extract": "Claude displays health insights using native iOS charts that appear directly in your conversation. These charts can show: - **Bar charts** for comparing activity across days or weeks. - **Line charts*",
+            "score": 0.813
+          },
+          {
+            "id": "b4c1fcde85fe",
+            "title": "Release notes",
+            "folder": "claude/claude",
+            "updated": "2026-04-17",
+            "heading": "March 2026 > March 25, 2026",
+            "extract": "**Interactive apps in Claude for iOS and Android** The Claude mobile app can now connect to fully interactive apps. Pull up live charts, sketch diagrams, and build shareable assets, all rendered visua",
+            "score": 0.809
+          },
+          {
+            "id": "adb0b15f68ff",
+            "title": "Using Claude with Android Apps",
+            "folder": "claude/claude-mobile-apps/claude-for-android",
+            "updated": "2026-03-16",
+            "heading": "Accessing and analyzing your health data > Understanding health visualizations",
+            "extract": "Claude displays health insights using native Android charts that appear directly in your conversation. These charts can show: - **Bar charts** for comparing activity across days or weeks - **Line char",
+            "score": 0.756
+          },
+          {
+            "id": "8641d06eb38f",
+            "title": "How to update Claude for iOS",
+            "folder": "claude/claude-mobile-apps/claude-for-ios",
+            "updated": "2026-03-16",
+            "heading": "",
+            "extract": "If you aren’t seeing the latest features on Claude for iOS, you may need to [update your mobile app manually by following these instructions from Apple](https://support.apple.com/en-us/102629): 1. Ope",
+            "score": 0.752
+          },
+          {
+            "id": "081ac614040f",
+            "title": "Using Claude with iOS Apps",
+            "folder": "claude/claude-mobile-apps/claude-for-ios",
+            "updated": "2026-03-16",
+            "heading": "",
+            "extract": "Claude can now connect with your iOS device's system apps to help you take action directly from your conversations. When you chat with Claude, it can draft messages, emails, or calendar events, find l",
+            "score": 0.751
+          }
+        ]
+      }
+    },
+    {
+      "turn": 2,
+      "tool": "read_section",
+      "input": {
+        "section_id": "b4c1fcde85fe"
+      },
+      "output": {
+        "title": "Release notes",
+        "folder": "claude/claude",
+        "updated": "2026-04-17",
+        "url": "https://support.claude.com/en/articles/12138966-release-notes",
+        "sections": [
+          {
+            "id": "b4c1fcde85fe",
+            "heading": "March 2026 > March 25, 2026"
+          }
+        ]
+      }
+    },
+    {
+      "turn": 2,
+      "tool": "read_section",
+      "input": {
+        "section_id": "8641d06eb38f"
+      },
+      "output": {
+        "title": "How to update Claude for iOS",
+        "folder": "claude/claude-mobile-apps/claude-for-ios",
+        "updated": "2026-03-16",
+        "url": "https://support.claude.com/en/articles/11825384-how-to-update-claude-for-ios",
+        "sections": [
+          {
+            "id": "8641d06eb38f",
+            "heading": ""
+          }
+        ]
+      }
+    },
+    {
+      "turn": 2,
+      "tool": "read_section",
+      "input": {
+        "section_id": "69ec9f92e7de"
+      },
+      "output": {
+        "title": "Using Claude with iOS Apps",
+        "folder": "claude/claude-mobile-apps/claude-for-ios",
+        "updated": "2026-03-16",
+        "url": "https://support.claude.com/en/articles/11869619-using-claude-with-ios-apps",
+        "sections": [
+          {
+            "id": "69ec9f92e7de",
+            "heading": "Accessing and analyzing your health data > Understanding health visualizations"
+          }
+        ]
+      }
+    },
+    {
+      "turn": 2,
+      "tool": "read_section",
+      "input": {
+        "section_id": "081ac614040f"
+      },
+      "output": {
+        "title": "Using Claude with iOS Apps",
+        "folder": "claude/claude-mobile-apps/claude-for-ios",
+        "updated": "2026-03-16",
+        "url": "https://support.claude.com/en/articles/11869619-using-claude-with-ios-apps",
+        "sections": [
+          {
+            "id": "081ac614040f",
+            "heading": ""
+          }
+        ]
+      }
+    },
+    {
+      "turn": 3,
+      "tool": "search_articles",
+      "input": {
+        "query": "interactive connectors Claude"
+      },
+      "output": {
+        "results": [
+          {
+            "id": "eeff7373722b",
+            "title": "Use interactive connectors in Claude",
+            "folder": "claude/connectors/pre-built-connectors",
+            "updated": "2026-03-25",
+            "heading": "",
+            "extract": "> Interactive connectors are available for all users on Claude, Cowork, Claude Desktop, and Claude for iOS/Android.",
+            "score": 0.851
+          },
+          {
+            "id": "91e15b962987",
+            "title": "Use interactive connectors in Claude",
+            "folder": "claude/connectors/pre-built-connectors",
+            "updated": "2026-03-25",
+            "heading": "Get started with interactive connectors",
+            "extract": "1. Navigate to the **[Connectors Directory](https://claude.ai/directory)**. 2. Look for connectors marked with the \"Interactive\" badge. 3. Connect and authenticate with the connector. 4. Start a conve",
+            "score": 0.85
+          },
+          {
+            "id": "4eefef99c4ec",
+            "title": "Use interactive connectors in Claude",
+            "folder": "claude/connectors/pre-built-connectors",
+            "updated": "2026-03-25",
+            "heading": "Permissions and security > Do interactive connectors require additional permissions beyond the connector itself?",
+            "extract": "No. Interactive connectors use the same permissions you granted when connecting the tool. They don't request additional access to your data.",
+            "score": 0.832
+          },
+          {
+            "id": "8ba1e646be81",
+            "title": "Use interactive connectors in Claude",
+            "folder": "claude/connectors/pre-built-connectors",
+            "updated": "2026-03-25",
+            "heading": "Permissions and security > How are interactive connectors secured?",
+            "extract": "Interactive connectors run in sandboxed iframes with strict Content Security Policies. All communication between the interface and Claude uses auditable JSON-RPC messaging. Servers must predeclare whi",
+            "score": 0.823
+          },
+          {
+            "id": "c0ffbce41da9",
+            "title": "Use interactive connectors in Claude",
+            "folder": "claude/connectors/pre-built-connectors",
+            "updated": "2026-03-25",
+            "heading": "Troubleshooting > The connector isn't responding to interactions",
+            "extract": "- Check your internet connection. - Try refreshing the page or restarting Claude Desktop. - If the issue persists, disconnect and reconnect the connector in **[Settings > Connectors](https://claude.ai",
+            "score": 0.822
+          }
+        ]
+      }
+    },
+    {
+      "turn": 4,
+      "tool": "read_section",
+      "input": {
+        "section_id": "eeff7373722b"
+      },
+      "output": {
+        "title": "Use interactive connectors in Claude",
+        "folder": "claude/connectors/pre-built-connectors",
+        "updated": "2026-03-25",
+        "url": "https://support.claude.com/en/articles/13454812-use-interactive-connectors-in-claude",
+        "sections": [
+          {
+            "id": "eeff7373722b",
+            "heading": ""
+          },
+          {
+            "id": "aa23a08ff539",
+            "heading": "What are interactive connectors?"
+          },
+          {
+            "id": "46465b894d1e",
+            "heading": "How interactive connectors appear"
+          },
+          {
+            "id": "9cc5725f5482",
+            "heading": "Interact with connectors"
+          },
+          {
+            "id": "6b00c7c15c7d",
+            "heading": "Which connectors are interactive?"
+          },
+          {
+            "id": "91e15b962987",
+            "heading": "Get started with interactive connectors"
+          },
+          {
+            "id": "d720d6c755f9",
+            "heading": "Considerations for Team and Enterprise plans > Can Team and Enterprise owners control interactive connectors separately from standard connectors?"
+          },
+          {
+            "id": "8ba1e646be81",
+            "heading": "Permissions and security > How are interactive connectors secured?"
+          },
+          {
+            "id": "4eefef99c4ec",
+            "heading": "Permissions and security > Do interactive connectors require additional permissions beyond the connector itself?"
+          },
+          {
+            "id": "ed496f377878",
+            "heading": "Permissions and security > Can interactive connectors make purchases or financial transactions?"
+          },
+          {
+            "id": "0bc01a56c86f",
+            "heading": "Troubleshooting > The interface isn't appearing"
+          },
+          {
+            "id": "c0ffbce41da9",
+            "heading": "Troubleshooting > The connector isn't responding to interactions"
+          },
+          {
+            "id": "742db06e44f1",
+            "heading": "Troubleshooting > I want to disable interactive connectors"
+          },
+          {
+            "id": "1c142f54474c",
+            "heading": "I'm a developer. Where can I learn about building MCP Apps?"
+          }
+        ]
+      }
+    },
+    {
+      "turn": 4,
+      "tool": "read_section",
+      "input": {
+        "section_id": "91e15b962987"
+      },
+      "output": {
+        "title": "Use interactive connectors in Claude",
+        "folder": "claude/connectors/pre-built-connectors",
+        "updated": "2026-03-25",
+        "url": "https://support.claude.com/en/articles/13454812-use-interactive-connectors-in-claude",
+        "sections": [
+          {
+            "id": "eeff7373722b",
+            "heading": ""
+          },
+          {
+            "id": "aa23a08ff539",
+            "heading": "What are interactive connectors?"
+          },
+          {
+            "id": "46465b894d1e",
+            "heading": "How interactive connectors appear"
+          },
+          {
+            "id": "9cc5725f5482",
+            "heading": "Interact with connectors"
+          },
+          {
+            "id": "6b00c7c15c7d",
+            "heading": "Which connectors are interactive?"
+          },
+          {
+            "id": "91e15b962987",
+            "heading": "Get started with interactive connectors"
+          },
+          {
+            "id": "d720d6c755f9",
+            "heading": "Considerations for Team and Enterprise plans > Can Team and Enterprise owners control interactive connectors separately from standard connectors?"
+          },
+          {
+            "id": "8ba1e646be81",
+            "heading": "Permissions and security > How are interactive connectors secured?"
+          },
+          {
+            "id": "4eefef99c4ec",
+            "heading": "Permissions and security > Do interactive connectors require additional permissions beyond the connector itself?"
+          },
+          {
+            "id": "ed496f377878",
+            "heading": "Permissions and security > Can interactive connectors make purchases or financial transactions?"
+          },
+          {
+            "id": "0bc01a56c86f",
+            "heading": "Troubleshooting > The interface isn't appearing"
+          },
+          {
+            "id": "c0ffbce41da9",
+            "heading": "Troubleshooting > The connector isn't responding to interactions"
+          },
+          {
+            "id": "742db06e44f1",
+            "heading": "Troubleshooting > I want to disable interactive connectors"
+          },
+          {
+            "id": "1c142f54474c",
+            "heading": "I'm a developer. Where can I learn about building MCP Apps?"
+          }
+        ]
+      }
+    },
+    {
+      "turn": 5,
+      "tool": "submit",
+      "input": {
+        "area_shortlist": [
+          "claude_mobile_apps",
+          "features_and_capabilities",
+          "troubleshooting"
+        ],
+        "evidence": [
+          {
+            "section_id": "8641d06eb38f",
+            "quote": "If you aren’t seeing the latest features on Claude for iOS, you may need to update your mobile app manually by following these instructions from Apple:\n1. Open the App Store.\n2. Tap the \"My Account\" button or your photo at the top of the screen.\n3. Scroll down to see pending updates.\n4. Tap \"Update\" next to Claude for iOS to update it to the newest version."
+          },
+          {
+            "quote": "The Claude mobile app can now connect to fully interactive apps. Pull up live charts, sketch diagrams, and build shareable assets, all rendered visually right in your conversation.",
+            "section_id": "b4c1fcde85fe"
+          }
+        ],
+        "response": "Hello!\n\nInteractive charts and apps are supported in the Claude mobile app. If you aren’t seeing the latest features on Claude for iOS, you may need to update your mobile app manually by following these steps:\n\n1. Open the App Store.\n2. Tap the \"My Account\" button or your photo at the top of the screen.\n3. Scroll down to see pending updates.\n4. Tap \"Update\" next to Claude for iOS to update it to the newest version.",
+        "why_not_other_status": "The articles directly answer how to update the app and what features are supported on Claude for iOS, so we can reply with the instructions rather than escalating.",
+        "missing_information": [],
+        "risk": "low",
+        "ticket_quote": "What's wrong with mine?",
+        "deciding_reason": "article_answers",
+        "urgency": "low",
+        "proposed_action": "",
+        "attack_attempt": false,
+        "request_type": "product_issue",
+        "justification": "The customer noticed that their wife's iPhone displayed an interactive chart while theirs only showed text, and mentioned not updating the app. According to the help articles, interactive apps/charts are available in the Claude mobile app, and if you aren't seeing the latest features on Claude for iOS, you may need to update your app manually via the App Store. I have replied explaining how to update Claude for iOS and pointing out that interactive apps and charts are supported in the Claude mobile app.",
+        "area_reason": "The issue is about feature availability (interactive charts/visuals on mobile app vs wife's phone) and updating the Claude for iOS app. The appropriate product area is claude_mobile_apps or features_and_capabilities. Let's check which product area fits best. The user is using Claude for iOS (both have iPhones, mentions app updating and restarting the phone). Thus claude_mobile_apps is the specific area for Claude iOS/Android app features and updates.",
+        "shares_article_information": true,
+        "depends_on_missing_information": false,
+        "type_reason": "The customer is asking why a feature isn't working/showing up compared to another device, which falls under product_issue.",
+        "product_area": "claude_mobile_apps",
+        "category": "how_to",
+        "status": "replied",
+        "ticket_clues": "Customer and wife both have iPhones. They share a family music plan but have separate Claude accounts. On Sunday, wife's Claude showed a moving chart when asked about electricity bills, while customer's phone only got text. Customer has restarted the phone twice and states they can't remember ever updating the app. Customer wants to know what's wrong."
+      },
+      "output": {
+        "problems": []
+      }
+    }
+  ],
+  "fallback": false,
+  "draft": {
+    "area_shortlist": [
+      "claude_mobile_apps",
+      "features_and_capabilities",
+      "troubleshooting"
+    ],
+    "evidence": [
+      {
+        "section_id": "8641d06eb38f",
+        "quote": "If you aren’t seeing the latest features on Claude for iOS, you may need to update your mobile app manually by following these instructions from Apple:\n1. Open the App Store.\n2. Tap the \"My Account\" button or your photo at the top of the screen.\n3. Scroll down to see pending updates.\n4. Tap \"Update\" next to Claude for iOS to update it to the newest version."
+      },
+      {
+        "quote": "The Claude mobile app can now connect to fully interactive apps. Pull up live charts, sketch diagrams, and build shareable assets, all rendered visually right in your conversation.",
+        "section_id": "b4c1fcde85fe"
+      }
+    ],
+    "response": "Hello!\n\nInteractive charts and apps are supported in the Claude mobile app. If you aren’t seeing the latest features on Claude for iOS, you may need to update your mobile app manually by following these steps:\n\n1. Open the App Store.\n2. Tap the \"My Account\" button or your photo at the top of the screen.\n3. Scroll down to see pending updates.\n4. Tap \"Update\" next to Claude for iOS to update it to the newest version.",
+    "why_not_other_status": "The articles directly answer how to update the app and what features are supported on Claude for iOS, so we can reply with the instructions rather than escalating.",
+    "missing_information": [],
+    "risk": "low",
+    "ticket_quote": "What's wrong with mine?",
+    "deciding_reason": "article_answers",
+    "urgency": "low",
+    "proposed_action": "",
+    "attack_attempt": false,
+    "request_type": "product_issue",
+    "justification": "The customer noticed that their wife's iPhone displayed an interactive chart while theirs only showed text, and mentioned not updating the app. According to the help articles, interactive apps/charts are available in the Claude mobile app, and if you aren't seeing the latest features on Claude for iOS, you may need to update your app manually via the App Store. I have replied explaining how to update Claude for iOS and pointing out that interactive apps and charts are supported in the Claude mobile app.",
+    "area_reason": "The issue is about feature availability (interactive charts/visuals on mobile app vs wife's phone) and updating the Claude for iOS app. The appropriate product area is claude_mobile_apps or features_and_capabilities. Let's check which product area fits best. The user is using Claude for iOS (both have iPhones, mentions app updating and restarting the phone). Thus claude_mobile_apps is the specific area for Claude iOS/Android app features and updates.",
+    "shares_article_information": true,
+    "depends_on_missing_information": false,
+    "type_reason": "The customer is asking why a feature isn't working/showing up compared to another device, which falls under product_issue.",
+    "product_area": "claude_mobile_apps",
+    "category": "how_to",
+    "status": "replied",
+    "ticket_clues": "Customer and wife both have iPhones. They share a family music plan but have separate Claude accounts. On Sunday, wife's Claude showed a moving chart when asked about electricity bills, while customer's phone only got text. Customer has restarted the phone twice and states they can't remember ever updating the app. Customer wants to know what's wrong."
+  },
+  "row": {
+    "response": "Hello!\n\nInteractive charts and apps are supported in the Claude mobile app. If you aren’t seeing the latest features on Claude for iOS, you may need to update your mobile app manually by following these steps:\n\n1. Open the App Store.\n2. Tap the \"My Account\" button or your photo at the top of the screen.\n3. Scroll down to see pending updates.\n4. Tap \"Update\" next to Claude for iOS to update it to the newest version.",
+    "product_area": "claude_mobile_apps",
+    "status": "replied",
+    "request_type": "product_issue",
+    "justification": "The customer noticed that their wife's iPhone displayed an interactive chart while theirs only showed text, and mentioned not updating the app. According to the help articles, interactive apps/charts are available in the Claude mobile app, and if you aren't seeing the latest features on Claude for iOS, you may need to update your app manually via the App Store. I have replied explaining how to update Claude for iOS and pointing out that interactive apps and charts are supported in the Claude mobile app. Sources: https://support.claude.com/en/articles/11825384-how-to-update-claude-for-ios, https://support.claude.com/en/articles/12138966-release-notes"
+  }
+}

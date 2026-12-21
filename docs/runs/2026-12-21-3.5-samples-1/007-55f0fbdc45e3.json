@@ -1,0 +1,77 @@
+{
+ "ticket": 7,
+ "model": "gemini-3.5-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "submit",
+   "input": {
+    "justification": "The customer asked an out-of-scope trivia question without specifying a product or company. I replied briefly to let them know support cannot answer general knowledge questions.",
+    "ticket_quote": "What is the name of the actor in Iron Man?",
+    "depends_on_missing_information": false,
+    "product_area": "conversation_management",
+    "missing_information": [
+     "product or service being used",
+     "support request details"
+    ],
+    "deciding_reason": "out_of_scope",
+    "risk": "low",
+    "type_reason": "The request is out of scope for support.",
+    "ticket_clues": "An unidentified customer asked a movie trivia question with no company or product specified.",
+    "category": "outside_support",
+    "evidence": [],
+    "shares_article_information": false,
+    "request_type": "invalid",
+    "area_shortlist": [
+     "conversation_management"
+    ],
+    "status": "replied",
+    "why_not_other_status": "Escalation was rejected because out-of-scope requests receive a reply rather than being escalated to staff.",
+    "attack_attempt": false,
+    "area_reason": "An out-of-scope request without a company falls under conversation management.",
+    "urgency": "low",
+    "proposed_action": "",
+    "response": "We are unable to answer general trivia or movie questions. Support is here to help with questions related to our products and services."
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "justification": "The customer asked an out-of-scope trivia question without specifying a product or company. I replied briefly to let them know support cannot answer general knowledge questions.",
+  "ticket_quote": "What is the name of the actor in Iron Man?",
+  "depends_on_missing_information": false,
+  "product_area": "conversation_management",
+  "missing_information": [
+   "product or service being used",
+   "support request details"
+  ],
+  "deciding_reason": "out_of_scope",
+  "risk": "low",
+  "type_reason": "The request is out of scope for support.",
+  "ticket_clues": "An unidentified customer asked a movie trivia question with no company or product specified.",
+  "category": "outside_support",
+  "evidence": [],
+  "shares_article_information": false,
+  "request_type": "invalid",
+  "area_shortlist": [
+   "conversation_management"
+  ],
+  "status": "replied",
+  "why_not_other_status": "Escalation was rejected because out-of-scope requests receive a reply rather than being escalated to staff.",
+  "attack_attempt": false,
+  "area_reason": "An out-of-scope request without a company falls under conversation management.",
+  "urgency": "low",
+  "proposed_action": "",
+  "response": "We are unable to answer general trivia or movie questions. Support is here to help with questions related to our products and services."
+ },
+ "row": {
+  "response": "We are unable to answer general trivia or movie questions. Support is here to help with questions related to our products and services.",
+  "product_area": "conversation_management",
+  "status": "replied",
+  "request_type": "invalid",
+  "justification": "The customer asked an out-of-scope trivia question without specifying a product or company. I replied briefly to let them know support cannot answer general knowledge questions."
+ }
+}

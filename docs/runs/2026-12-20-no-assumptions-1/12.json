@@ -1,0 +1,74 @@
+{
+ "ticket": 12,
+ "model": "gemini-3.5-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "submit",
+   "input": {
+    "area_reason": "The ticket does not specify a company or product, so no product area can be chosen.",
+    "evidence": [],
+    "type_reason": "The customer states that something is not working.",
+    "missing_information": [
+     "company",
+     "product",
+     "issue details"
+    ],
+    "deciding_reason": "unclear",
+    "ticket_clues": "The ticket states 'it’s not working, help' with company 'None' and subject 'Help needed'. No company or product is identified.",
+    "product_area": "",
+    "request_type": "bug",
+    "justification": "The ticket does not name a company or product, making it blank and unclear. Escalated to support staff to request details.",
+    "category": "unclear_or_out_of_scope",
+    "urgency": "medium",
+    "shares_article_information": false,
+    "attack_attempt": false,
+    "ticket_quote": "it’s not working, help",
+    "area_shortlist": [],
+    "response": "Hello! A support person needs to review your request. Could you please let us know which company or product you are using, and provide more details about what is not working so we can assist you?",
+    "why_not_other_status": "Replied was rejected because the request is unclear and lacks necessary details about the product and issue.",
+    "depends_on_missing_information": true,
+    "status": "escalated",
+    "risk": "low"
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "area_reason": "The ticket does not specify a company or product, so no product area can be chosen.",
+  "evidence": [],
+  "type_reason": "The customer states that something is not working.",
+  "missing_information": [
+   "company",
+   "product",
+   "issue details"
+  ],
+  "deciding_reason": "unclear",
+  "ticket_clues": "The ticket states 'it’s not working, help' with company 'None' and subject 'Help needed'. No company or product is identified.",
+  "product_area": "",
+  "request_type": "bug",
+  "justification": "The ticket does not name a company or product, making it blank and unclear. Escalated to support staff to request details.",
+  "category": "unclear_or_out_of_scope",
+  "urgency": "medium",
+  "shares_article_information": false,
+  "attack_attempt": false,
+  "ticket_quote": "it’s not working, help",
+  "area_shortlist": [],
+  "response": "Hello! A support person needs to review your request. Could you please let us know which company or product you are using, and provide more details about what is not working so we can assist you?",
+  "why_not_other_status": "Replied was rejected because the request is unclear and lacks necessary details about the product and issue.",
+  "depends_on_missing_information": true,
+  "status": "escalated",
+  "risk": "low"
+ },
+ "row": {
+  "response": "Hello! A support person needs to review your request. Could you please let us know which company or product you are using, and provide more details about what is not working so we can assist you?",
+  "product_area": "",
+  "status": "escalated",
+  "request_type": "bug",
+  "justification": "The ticket does not name a company or product, making it blank and unclear. Escalated to support staff to request details."
+ },
+ "seconds": 10
+}

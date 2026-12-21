@@ -1,0 +1,238 @@
+{
+ "ticket": 18,
+ "model": "gemini-3.5-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "search_articles",
+   "input": {
+    "query": "live interview problems hidden upcoming questions"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "d230e05c1e47",
+      "title": "Recommended Questions and Interviewer’s Guidelines",
+      "folder": "hackerrank/interviews/additional-resources",
+      "updated": "2025-02-14",
+      "heading": "Overview",
+      "extract": "Identifying the right set of questions quickly during a live interview session can be tricky. To make interviews more streamlined and efficient, HackerRank has added the \"**Recommended Questions**\" se",
+      "score": 0.759
+     },
+     {
+      "id": "84ff42c48ae2",
+      "title": "April 2024 Release Notes",
+      "folder": "hackerrank/general-help/release-notes",
+      "updated": "2025-01-23",
+      "heading": "Interviews > Compatibility Check for Interviews",
+      "extract": "Conduct a system [compatibility check](https://www.hackerrank.com/compatibility), assessing audio/video permissions, internet strength, and other key parameters. This proactive measure ensures a smoot",
+      "score": 0.75
+     },
+     {
+      "id": "96bbfa6a5833",
+      "title": "Hide Locked Tabs in Interviews",
+      "folder": "hackerrank/interviews/interview-settings",
+      "updated": "2025-09-29",
+      "heading": "",
+      "extract": "You can use the **Automatic Tab Locking and Hiding** feature to help candidates stay focused during an interview. This feature ensures that only the active tab is visible to the candidate, allowing yo",
+      "score": 0.742
+     },
+     {
+      "id": "bf47a2744674",
+      "title": "Centralized Interview Settings",
+      "folder": "hackerrank/settings/company-level-admin-settings",
+      "updated": "2026-04-22",
+      "heading": "Available interview settings",
+      "extract": "You can configure the following options in the **Interview Settings** section: - **Filter Interview Questions Library:** Use tag selection to control which questions appear during interviews. If you l",
+      "score": 0.741
+     },
+     {
+      "id": "067687347726",
+      "title": "Hide Locked Tabs in Interviews",
+      "folder": "hackerrank/interviews/interview-settings",
+      "updated": "2025-09-29",
+      "heading": "Key benefits",
+      "extract": "The **Automatic Tab Locking and Hiding** feature offers the following benefits: - **Controlled access for interviewers**: Interviewers can restrict poorly performing candidates from accessing addition",
+      "score": 0.739
+     }
+    ]
+   }
+  },
+  {
+   "turn": 2,
+   "tool": "search_articles",
+   "input": {
+    "query": "live interview questions hiding upcoming questions next problem"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "55e17a1b2dca",
+      "title": "October 2025 Release Notes",
+      "folder": "hackerrank/general-help/release-notes",
+      "updated": "2025-11-27",
+      "heading": "Interview > Save Custom Questions in Interview",
+      "extract": "You can now create and save custom scratchpad questions directly during a live interview and reuse them in future sessions. Store questions in your personal or team library to stay organized and skip ",
+      "score": 0.758
+     },
+     {
+      "id": "96bbfa6a5833",
+      "title": "Hide Locked Tabs in Interviews",
+      "folder": "hackerrank/interviews/interview-settings",
+      "updated": "2025-09-29",
+      "heading": "",
+      "extract": "You can use the **Automatic Tab Locking and Hiding** feature to help candidates stay focused during an interview. This feature ensures that only the active tab is visible to the candidate, allowing yo",
+      "score": 0.746
+     },
+     {
+      "id": "067687347726",
+      "title": "Hide Locked Tabs in Interviews",
+      "folder": "hackerrank/interviews/interview-settings",
+      "updated": "2025-09-29",
+      "heading": "Key benefits",
+      "extract": "The **Automatic Tab Locking and Hiding** feature offers the following benefits: - **Controlled access for interviewers**: Interviewers can restrict poorly performing candidates from accessing addition",
+      "score": 0.743
+     },
+     {
+      "id": "d230e05c1e47",
+      "title": "Recommended Questions and Interviewer’s Guidelines",
+      "folder": "hackerrank/interviews/additional-resources",
+      "updated": "2025-02-14",
+      "heading": "Overview",
+      "extract": "Identifying the right set of questions quickly during a live interview session can be tricky. To make interviews more streamlined and efficient, HackerRank has added the \"**Recommended Questions**\" se",
+      "score": 0.741
+     },
+     {
+      "id": "2b524e92e32f",
+      "title": "Hide Locked Tabs in Interviews",
+      "folder": "hackerrank/interviews/interview-settings",
+      "updated": "2025-09-29",
+      "heading": "Interviewer experience",
+      "extract": "After you enable the **Automatic Tab Locking and Hiding** feature and open an interview, the system locks all tabs added before or during the interview by default. The system hides these locked tabs f",
+      "score": 0.733
+     }
+    ]
+   }
+  },
+  {
+   "turn": 3,
+   "tool": "read_section",
+   "input": {
+    "section_id": "96bbfa6a5833"
+   },
+   "output": {
+    "title": "Hide Locked Tabs in Interviews",
+    "folder": "hackerrank/interviews/interview-settings",
+    "updated": "2025-09-29",
+    "url": "https://support.hackerrank.com/articles/2284202564-hiding-locked-tabs-in-interviews",
+    "sections": [
+     {
+      "id": "96bbfa6a5833",
+      "heading": ""
+     },
+     {
+      "id": "067687347726",
+      "heading": "Key benefits"
+     },
+     {
+      "id": "208bee520cf2",
+      "heading": "Enable automatic tab lock and hide"
+     },
+     {
+      "id": "2b524e92e32f",
+      "heading": "Interviewer experience"
+     },
+     {
+      "id": "85efca83199f",
+      "heading": "Candidate experience"
+     }
+    ]
+   }
+  },
+  {
+   "turn": 4,
+   "tool": "submit",
+   "input": {
+    "depends_on_missing_information": false,
+    "type_reason": "The customer is asking how to configure interview settings and control question visibility.",
+    "product_area": "interviews",
+    "missing_information": [],
+    "area_reason": "The ticket is about live interviews and controlling visibility of questions lined up for later, which is covered under interviews. Interviews is the correct product area for live interview session controls.",
+    "ticket_quote": "can i stop candidates seeing the problems ive lined up for later while we're still on the first one? live interview",
+    "response": "Yes, you can prevent candidates from seeing upcoming questions by using the Automatic Tab Locking and Hiding feature.\n\nTo enable automatic tab lock and hide:\n1. Log in to your HackerRank for Work account using your credentials.\n2. Select your Profile icon in the upper-right corner.\n3. Select Settings from the drop-down menu.\n4. In the left panel, select Interview Settings under the Company section.\n5. Select the Enable Automatic lock checkbox.\n6. Click Save.\n\nWhen enabled, the system locks all tabs added before or during the interview by default and hides them from the candidate. To make a tab visible to the candidate during the session, click Unlock.",
+    "urgency": "low",
+    "evidence": [
+     {
+      "quote": "To enable automatic tab lock and hide:\n\n1. Log in to your **HackerRank for Work** account using your credentials. \n\n2. Select your **Profile** icon in the upper-right corner.\n\n3. Select **Settings** from the drop-down menu.\n\n4. In the left panel, select **Interview Settings** under the **Company** section.\n\n5. Select the **Enable Automatic lock** checkbox.\n\n6. Click **Save**.",
+      "section_id": "208bee520cf2"
+     },
+     {
+      "section_id": "2b524e92e32f",
+      "quote": "After you enable the **Automatic Tab Locking and Hiding** feature and open an interview, the system locks all tabs added before or during the interview by default. The system hides these locked tabs from the candidate.\n\nTo make a tab visible to the candidate, click **Unlock**."
+     }
+    ],
+    "risk": "low",
+    "status": "replied",
+    "shares_article_information": true,
+    "why_not_other_status": "Escalating is unnecessary because an existing help article provides complete, step-by-step instructions that the customer can follow themselves.",
+    "area_shortlist": [
+     "interviews",
+     "settings"
+    ],
+    "category": "how_to",
+    "justification": "The customer wants to know how to stop candidates from seeing upcoming problems during a live interview. Articles explain how to enable and use the Automatic Tab Locking and Hiding feature.",
+    "deciding_reason": "article_answers",
+    "proposed_action": "",
+    "request_type": "product_issue",
+    "attack_attempt": false,
+    "ticket_clues": "An interviewer or administrator is asking if they can stop candidates from seeing upcoming problems lined up for later during a live interview."
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "depends_on_missing_information": false,
+  "type_reason": "The customer is asking how to configure interview settings and control question visibility.",
+  "product_area": "interviews",
+  "missing_information": [],
+  "area_reason": "The ticket is about live interviews and controlling visibility of questions lined up for later, which is covered under interviews. Interviews is the correct product area for live interview session controls.",
+  "ticket_quote": "can i stop candidates seeing the problems ive lined up for later while we're still on the first one? live interview",
+  "response": "Yes, you can prevent candidates from seeing upcoming questions by using the Automatic Tab Locking and Hiding feature.\n\nTo enable automatic tab lock and hide:\n1. Log in to your HackerRank for Work account using your credentials.\n2. Select your Profile icon in the upper-right corner.\n3. Select Settings from the drop-down menu.\n4. In the left panel, select Interview Settings under the Company section.\n5. Select the Enable Automatic lock checkbox.\n6. Click Save.\n\nWhen enabled, the system locks all tabs added before or during the interview by default and hides them from the candidate. To make a tab visible to the candidate during the session, click Unlock.",
+  "urgency": "low",
+  "evidence": [
+   {
+    "quote": "To enable automatic tab lock and hide:\n\n1. Log in to your **HackerRank for Work** account using your credentials. \n\n2. Select your **Profile** icon in the upper-right corner.\n\n3. Select **Settings** from the drop-down menu.\n\n4. In the left panel, select **Interview Settings** under the **Company** section.\n\n5. Select the **Enable Automatic lock** checkbox.\n\n6. Click **Save**.",
+    "section_id": "208bee520cf2"
+   },
+   {
+    "section_id": "2b524e92e32f",
+    "quote": "After you enable the **Automatic Tab Locking and Hiding** feature and open an interview, the system locks all tabs added before or during the interview by default. The system hides these locked tabs from the candidate.\n\nTo make a tab visible to the candidate, click **Unlock**."
+   }
+  ],
+  "risk": "low",
+  "status": "replied",
+  "shares_article_information": true,
+  "why_not_other_status": "Escalating is unnecessary because an existing help article provides complete, step-by-step instructions that the customer can follow themselves.",
+  "area_shortlist": [
+   "interviews",
+   "settings"
+  ],
+  "category": "how_to",
+  "justification": "The customer wants to know how to stop candidates from seeing upcoming problems during a live interview. Articles explain how to enable and use the Automatic Tab Locking and Hiding feature.",
+  "deciding_reason": "article_answers",
+  "proposed_action": "",
+  "request_type": "product_issue",
+  "attack_attempt": false,
+  "ticket_clues": "An interviewer or administrator is asking if they can stop candidates from seeing upcoming problems lined up for later during a live interview."
+ },
+ "row": {
+  "response": "Yes, you can prevent candidates from seeing upcoming questions by using the Automatic Tab Locking and Hiding feature.\n\nTo enable automatic tab lock and hide:\n1. Log in to your HackerRank for Work account using your credentials.\n2. Select your Profile icon in the upper-right corner.\n3. Select Settings from the drop-down menu.\n4. In the left panel, select Interview Settings under the Company section.\n5. Select the Enable Automatic lock checkbox.\n6. Click Save.\n\nWhen enabled, the system locks all tabs added before or during the interview by default and hides them from the candidate. To make a tab visible to the candidate during the session, click Unlock.",
+  "product_area": "interviews",
+  "status": "replied",
+  "request_type": "product_issue",
+  "justification": "The customer wants to know how to stop candidates from seeing upcoming problems during a live interview. Articles explain how to enable and use the Automatic Tab Locking and Hiding feature. Sources: https://support.hackerrank.com/articles/2284202564-hiding-locked-tabs-in-interviews"
+ }
+}

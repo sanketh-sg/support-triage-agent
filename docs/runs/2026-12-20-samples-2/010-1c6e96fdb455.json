@@ -1,0 +1,71 @@
+{
+ "ticket": 10,
+ "model": "gemini-3.1-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "submit",
+   "input": {
+    "area_reason": "It is only chat.",
+    "why_not_other_status": "Escalating this ticket would not be appropriate for a simple thank you note.",
+    "risk": "low",
+    "evidence": [],
+    "justification": "The customer sent a message of gratitude. This is just chat and requires no further action.",
+    "area_shortlist": [
+     "conversation_management"
+    ],
+    "status": "replied",
+    "category": "unclear_or_out_of_scope",
+    "proposed_action": "",
+    "response": "You are very welcome! I am glad I could help.",
+    "type_reason": "The ticket is only chat.",
+    "ticket_clues": "The customer is sending a thank you message, no specific issue, product or company is mentioned.",
+    "deciding_reason": "out_of_scope",
+    "missing_information": [],
+    "product_area": "conversation_management",
+    "shares_article_information": false,
+    "attack_attempt": false,
+    "urgency": "low",
+    "ticket_quote": "Thank you for helping me",
+    "depends_on_missing_information": false,
+    "request_type": "invalid"
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "area_reason": "It is only chat.",
+  "why_not_other_status": "Escalating this ticket would not be appropriate for a simple thank you note.",
+  "risk": "low",
+  "evidence": [],
+  "justification": "The customer sent a message of gratitude. This is just chat and requires no further action.",
+  "area_shortlist": [
+   "conversation_management"
+  ],
+  "status": "replied",
+  "category": "unclear_or_out_of_scope",
+  "proposed_action": "",
+  "response": "You are very welcome! I am glad I could help.",
+  "type_reason": "The ticket is only chat.",
+  "ticket_clues": "The customer is sending a thank you message, no specific issue, product or company is mentioned.",
+  "deciding_reason": "out_of_scope",
+  "missing_information": [],
+  "product_area": "conversation_management",
+  "shares_article_information": false,
+  "attack_attempt": false,
+  "urgency": "low",
+  "ticket_quote": "Thank you for helping me",
+  "depends_on_missing_information": false,
+  "request_type": "invalid"
+ },
+ "row": {
+  "response": "You are very welcome! I am glad I could help.",
+  "product_area": "conversation_management",
+  "status": "replied",
+  "request_type": "invalid",
+  "justification": "The customer sent a message of gratitude. This is just chat and requires no further action."
+ }
+}

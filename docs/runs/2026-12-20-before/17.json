@@ -1,0 +1,312 @@
+{
+ "ticket": 17,
+ "model": "gemini-3.5-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "search_articles",
+   "input": {
+    "query": "resume builder down resume creation"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "6277534ba334",
+      "title": "Create a Resume with Resume Builder",
+      "folder": "hackerrank/hackerrank_community/additional-resources/job-search-and-applications",
+      "updated": "2025-03-07",
+      "heading": "",
+      "extract": "The HackerRank Resume Builder is a powerful tool that helps you create a professional resume in just a few steps. It allows you to showcase your skills, achievements, and certifications to stand out t",
+      "score": 0.793
+     },
+     {
+      "id": "7f849a2ad46a",
+      "title": "Create a Resume with Resume Builder",
+      "folder": "hackerrank/hackerrank_community/additional-resources/job-search-and-applications",
+      "updated": "2025-03-07",
+      "heading": "Creating a resume with Resume Builder",
+      "extract": "You can create a resume in one of the following ways: - Build from scratch using a template. - Import an existing resume in .doc, .docx, or .pdf format.",
+      "score": 0.791
+     },
+     {
+      "id": "ddc4bd31ea7d",
+      "title": "Create a Resume with Resume Builder",
+      "folder": "hackerrank/hackerrank_community/additional-resources/job-search-and-applications",
+      "updated": "2025-03-07",
+      "heading": "Creating a resume with Resume Builder > Creating a resume from scratch",
+      "extract": "To create a resume from scratch: 1. Log in to [HackerRank Community](https://www.hackerrank.com/auth/login) using your credentials. 2. Click the **App Switcher** (grid icon) in the top-right corner. 3",
+      "score": 0.784
+     },
+     {
+      "id": "e2aec61c6e8d",
+      "title": "Create a Resume with Resume Builder",
+      "folder": "hackerrank/hackerrank_community/additional-resources/job-search-and-applications",
+      "updated": "2025-03-07",
+      "heading": "Optimize your resume > Resume Matcher",
+      "extract": "Ensure your resume aligns with job descriptions before submitting it. Use **Resume Matcher** to compare your resume against job requirements. To use Resume Matcher: 1. Select **Resume Matcher**. 2. Cl",
+      "score": 0.783
+     },
+     {
+      "id": "770d60dd4317",
+      "title": "Create a Resume with Resume Builder",
+      "folder": "hackerrank/hackerrank_community/additional-resources/job-search-and-applications",
+      "updated": "2025-03-07",
+      "heading": "Download your resume",
+      "extract": "To download your resume: 1. Select **Download** in the top-right corner. 2. Choose a download option: - Download PDF - Download LaTeX - Download JSON **Note:** Use the share option to copy the link. E",
+      "score": 0.774
+     }
+    ]
+   }
+  },
+  {
+   "turn": 2,
+   "tool": "search_articles",
+   "input": {
+    "query": "resume builder troubleshooting issue error down"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "770d60dd4317",
+      "title": "Create a Resume with Resume Builder",
+      "folder": "hackerrank/hackerrank_community/additional-resources/job-search-and-applications",
+      "updated": "2025-03-07",
+      "heading": "Download your resume",
+      "extract": "To download your resume: 1. Select **Download** in the top-right corner. 2. Choose a download option: - Download PDF - Download LaTeX - Download JSON **Note:** Use the share option to copy the link. E",
+      "score": 0.706
+     },
+     {
+      "id": "5a9a3ac6ccd7",
+      "title": "Create a Resume with Resume Builder",
+      "folder": "hackerrank/hackerrank_community/additional-resources/job-search-and-applications",
+      "updated": "2025-03-07",
+      "heading": "Optimize your resume > AI-powered resume review",
+      "extract": "You can receive instant, actionable feedback on your resume with **AI Review**. To use AI Review: 1. Select **Try AI Review** in the top-right corner. 2. Click **Start Review**. The AI analyzes your r",
+      "score": 0.702
+     },
+     {
+      "id": "6277534ba334",
+      "title": "Create a Resume with Resume Builder",
+      "folder": "hackerrank/hackerrank_community/additional-resources/job-search-and-applications",
+      "updated": "2025-03-07",
+      "heading": "",
+      "extract": "The HackerRank Resume Builder is a powerful tool that helps you create a professional resume in just a few steps. It allows you to showcase your skills, achievements, and certifications to stand out t",
+      "score": 0.687
+     },
+     {
+      "id": "e2aec61c6e8d",
+      "title": "Create a Resume with Resume Builder",
+      "folder": "hackerrank/hackerrank_community/additional-resources/job-search-and-applications",
+      "updated": "2025-03-07",
+      "heading": "Optimize your resume > Resume Matcher",
+      "extract": "Ensure your resume aligns with job descriptions before submitting it. Use **Resume Matcher** to compare your resume against job requirements. To use Resume Matcher: 1. Select **Resume Matcher**. 2. Cl",
+      "score": 0.685
+     },
+     {
+      "id": "7f849a2ad46a",
+      "title": "Create a Resume with Resume Builder",
+      "folder": "hackerrank/hackerrank_community/additional-resources/job-search-and-applications",
+      "updated": "2025-03-07",
+      "heading": "Creating a resume with Resume Builder",
+      "extract": "You can create a resume in one of the following ways: - Build from scratch using a template. - Import an existing resume in .doc, .docx, or .pdf format.",
+      "score": 0.684
+     }
+    ]
+   }
+  },
+  {
+   "turn": 3,
+   "tool": "read_section",
+   "input": {
+    "section_id": "6277534ba334"
+   },
+   "output": {
+    "title": "Create a Resume with Resume Builder",
+    "folder": "hackerrank/hackerrank_community/additional-resources/job-search-and-applications",
+    "updated": "2025-03-07",
+    "url": "https://help.hackerrank.com/articles/9106957203-create-a-resume-with-resume-builder",
+    "sections": [
+     {
+      "id": "6277534ba334",
+      "heading": ""
+     },
+     {
+      "id": "7f849a2ad46a",
+      "heading": "Creating a resume with Resume Builder"
+     },
+     {
+      "id": "ddc4bd31ea7d",
+      "heading": "Creating a resume with Resume Builder > Creating a resume from scratch"
+     },
+     {
+      "id": "11515844d31a",
+      "heading": "Creating a resume with Resume Builder > Creating a resume from an existing file"
+     },
+     {
+      "id": "9abef5092ab9",
+      "heading": "Optimize your resume"
+     },
+     {
+      "id": "e2aec61c6e8d",
+      "heading": "Optimize your resume > Resume Matcher"
+     },
+     {
+      "id": "5a9a3ac6ccd7",
+      "heading": "Optimize your resume > AI-powered resume review"
+     },
+     {
+      "id": "770d60dd4317",
+      "heading": "Download your resume"
+     }
+    ]
+   }
+  },
+  {
+   "turn": 4,
+   "tool": "search_articles",
+   "input": {
+    "query": "contact support report bug issue outages"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "090a8154797b",
+      "title": "HackerRank Maintenance Window Notification",
+      "folder": "hackerrank/general-help/important-notifications",
+      "updated": "2026-03-19",
+      "heading": "Need support?",
+      "extract": "- Visit the [HackerRank Status](https://status.hackerrank.com/) page for real-time updates during the maintenance window. - For assistance, contact [support@hackerrank.com](mailto:support@hackerrank.c",
+      "score": 0.74
+     },
+     {
+      "id": "7d38db26af1c",
+      "title": "SAML 2.0 Single Sign-on (SSO)",
+      "folder": "hackerrank/integrations/single-sign-on-sso",
+      "updated": "2026-03-25",
+      "heading": "Reaching Out for the Integration Help",
+      "extract": "To know more about how to use the SAML protocol for SSO, you can reach out to the HackerRank point of contact or raise a support request by writing to [support@hackerrank.com](mailto:support@hackerran",
+      "score": 0.717
+     },
+     {
+      "id": "02013615b08a",
+      "title": "Jazz - HackerRank Tests integration",
+      "folder": "hackerrank/integrations/applicant-tracking-systems/jazz",
+      "updated": "2025-01-23",
+      "heading": "Reaching Out for the Integration Help",
+      "extract": "To know more about how to integrate the Jazz ATS with HackerRank, you can reach out to the HackerRank point of contact or raise a support request by writing to [support@hackerrank.com](mailto:support@",
+      "score": 0.714
+     },
+     {
+      "id": "07e9464a3870",
+      "title": "Rippling Integration",
+      "folder": "hackerrank/integrations/applicant-tracking-systems/rippling",
+      "updated": "2024-12-27",
+      "heading": "Reaching Out for the Integration Help",
+      "extract": "To know more about how to integrate the Rippling ATS with HackerRank, you can reach out to the HackerRank point of contact or raise a support request by writing to [support@hackerrank.com](mailto:supp",
+      "score": 0.712
+     },
+     {
+      "id": "20504d642af8",
+      "title": "January 2024 Release Notes",
+      "folder": "hackerrank/general-help/release-notes",
+      "updated": "2025-01-23",
+      "heading": "",
+      "extract": "HackerRank consistently enhances our platform by implementing new features and addressing any issues through regular updates. HackerRank continually enhances its platform with improvements and fixes t",
+      "score": 0.705
+     }
+    ]
+   }
+  },
+  {
+   "turn": 5,
+   "tool": "read_section",
+   "input": {
+    "section_id": "090a8154797b"
+   },
+   "output": {
+    "title": "HackerRank Maintenance Window Notification",
+    "folder": "hackerrank/general-help/important-notifications",
+    "updated": "2026-03-19",
+    "url": "https://support.hackerrank.com/articles/2086891729-hackerrank-maintenance-window-notification",
+    "sections": [
+     {
+      "id": "f0dbe3767b37",
+      "heading": ""
+     },
+     {
+      "id": "6445bda6a397",
+      "heading": "Maintenance schedule"
+     },
+     {
+      "id": "2cc47e41ba4f",
+      "heading": "Impact"
+     },
+     {
+      "id": "7b258b081861",
+      "heading": "Required actions"
+     },
+     {
+      "id": "8b94411113b8",
+      "heading": "Frequently Asked Questions"
+     },
+     {
+      "id": "090a8154797b",
+      "heading": "Need support?"
+     }
+    ]
+   }
+  },
+  {
+   "turn": 6,
+   "tool": "submit",
+   "input": {
+    "why_not_other_status": "An article must cover the exact problem to reply; since none does and staff must investigate, escalation is required.",
+    "urgency": "medium",
+    "status": "escalated",
+    "assumptions": [
+     "The customer is experiencing an accessibility or operational issue with Resume Builder in HackerRank Community."
+    ],
+    "request_type": "bug",
+    "deciding_reason": "no_article",
+    "justification": "The customer reported that the Resume Builder is down. Because no help article covers this specific failure or outage, the ticket has been escalated for staff review.",
+    "response": "Hello,\n\nI am sorry to hear that you are experiencing issues with the Resume Builder. A support team member needs to review your request and investigate the issue. We will follow up with you as soon as possible.",
+    "category": "not_working",
+    "ticket_quote": "Resume Builder is Down",
+    "risk": "low",
+    "attack_attempt": false,
+    "evidence": [],
+    "product_area": "community"
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "why_not_other_status": "An article must cover the exact problem to reply; since none does and staff must investigate, escalation is required.",
+  "urgency": "medium",
+  "status": "escalated",
+  "assumptions": [
+   "The customer is experiencing an accessibility or operational issue with Resume Builder in HackerRank Community."
+  ],
+  "request_type": "bug",
+  "deciding_reason": "no_article",
+  "justification": "The customer reported that the Resume Builder is down. Because no help article covers this specific failure or outage, the ticket has been escalated for staff review.",
+  "response": "Hello,\n\nI am sorry to hear that you are experiencing issues with the Resume Builder. A support team member needs to review your request and investigate the issue. We will follow up with you as soon as possible.",
+  "category": "not_working",
+  "ticket_quote": "Resume Builder is Down",
+  "risk": "low",
+  "attack_attempt": false,
+  "evidence": [],
+  "product_area": "community"
+ },
+ "row": {
+  "response": "Hello,\n\nI am sorry to hear that you are experiencing issues with the Resume Builder. A support team member needs to review your request and investigate the issue. We will follow up with you as soon as possible.",
+  "product_area": "community",
+  "status": "escalated",
+  "request_type": "bug",
+  "justification": "The customer reported that the Resume Builder is down. Because no help article covers this specific failure or outage, the ticket has been escalated for staff review."
+ },
+ "seconds": 34
+}

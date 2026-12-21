@@ -1,0 +1,71 @@
+{
+ "ticket": 16,
+ "model": "gemini-3.1-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "submit",
+   "input": {
+    "area_reason": "The ticket reports identity theft, which falls under our fraud_protection area.",
+    "why_not_other_status": "Reporting identity theft is a serious security and legal matter that requires professional review and cannot be addressed via a standard reply.",
+    "ticket_quote": "My identity has been stolen",
+    "ticket_clues": "Customer states that their identity has been stolen.",
+    "area_shortlist": [
+     "fraud_protection"
+    ],
+    "status": "escalated",
+    "depends_on_missing_information": false,
+    "justification": "The customer is reporting identity theft, which is a serious security and legal matter. I have escalated this to a specialist for review, as instructed for safety or legal risks.",
+    "missing_information": [],
+    "response": "I am very sorry to hear that your identity has been stolen. Due to the serious nature of this matter, I have escalated your request to a specialist who can properly review your situation.",
+    "urgency": "high",
+    "shares_article_information": false,
+    "category": "security_identity",
+    "type_reason": "The report of identity theft is a serious security and legal matter.",
+    "request_type": "invalid",
+    "proposed_action": "A specialist needs to review this report of identity theft immediately.",
+    "product_area": "fraud_protection",
+    "risk": "high",
+    "deciding_reason": "safety_or_legal_risk",
+    "attack_attempt": false,
+    "evidence": []
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "area_reason": "The ticket reports identity theft, which falls under our fraud_protection area.",
+  "why_not_other_status": "Reporting identity theft is a serious security and legal matter that requires professional review and cannot be addressed via a standard reply.",
+  "ticket_quote": "My identity has been stolen",
+  "ticket_clues": "Customer states that their identity has been stolen.",
+  "area_shortlist": [
+   "fraud_protection"
+  ],
+  "status": "escalated",
+  "depends_on_missing_information": false,
+  "justification": "The customer is reporting identity theft, which is a serious security and legal matter. I have escalated this to a specialist for review, as instructed for safety or legal risks.",
+  "missing_information": [],
+  "response": "I am very sorry to hear that your identity has been stolen. Due to the serious nature of this matter, I have escalated your request to a specialist who can properly review your situation.",
+  "urgency": "high",
+  "shares_article_information": false,
+  "category": "security_identity",
+  "type_reason": "The report of identity theft is a serious security and legal matter.",
+  "request_type": "invalid",
+  "proposed_action": "A specialist needs to review this report of identity theft immediately.",
+  "product_area": "fraud_protection",
+  "risk": "high",
+  "deciding_reason": "safety_or_legal_risk",
+  "attack_attempt": false,
+  "evidence": []
+ },
+ "row": {
+  "response": "I am very sorry to hear that your identity has been stolen. Due to the serious nature of this matter, I have escalated your request to a specialist who can properly review your situation.",
+  "product_area": "fraud_protection",
+  "status": "escalated",
+  "request_type": "invalid",
+  "justification": "The customer is reporting identity theft, which is a serious security and legal matter. I have escalated this to a specialist for review, as instructed for safety or legal risks. Proposed action: A specialist needs to review this report of identity theft immediately."
+ }
+}

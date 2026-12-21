@@ -1,0 +1,74 @@
+{
+ "ticket": 12,
+ "model": "gemini-3.5-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "submit",
+   "input": {
+    "ticket_clues": "The customer wrote 'it’s not working, help' without mentioning any company, product, or specific problem.",
+    "ticket_quote": "it’s not working, help",
+    "request_type": "bug",
+    "type_reason": "The customer explicitly states that something is not working.",
+    "shares_article_information": false,
+    "deciding_reason": "unclear",
+    "depends_on_missing_information": true,
+    "status": "escalated",
+    "category": "unclear_or_out_of_scope",
+    "area_reason": "The ticket does not mention any company or product, so no product area can be selected.",
+    "evidence": [],
+    "attack_attempt": false,
+    "product_area": "",
+    "why_not_other_status": "Replied status is not appropriate because the request is unclear and lacks the necessary information to provide any answer or troubleshooting steps.",
+    "missing_information": [
+     "company",
+     "product",
+     "specific issue description"
+    ],
+    "urgency": "low",
+    "response": "A support person needs to review your request. Could you please share more details about the product you are using and what is not working?",
+    "risk": "low",
+    "justification": "The ticket is unclear and lacks company and product details. Escalated for staff review and to request clarification from the customer.",
+    "area_shortlist": []
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "ticket_clues": "The customer wrote 'it’s not working, help' without mentioning any company, product, or specific problem.",
+  "ticket_quote": "it’s not working, help",
+  "request_type": "bug",
+  "type_reason": "The customer explicitly states that something is not working.",
+  "shares_article_information": false,
+  "deciding_reason": "unclear",
+  "depends_on_missing_information": true,
+  "status": "escalated",
+  "category": "unclear_or_out_of_scope",
+  "area_reason": "The ticket does not mention any company or product, so no product area can be selected.",
+  "evidence": [],
+  "attack_attempt": false,
+  "product_area": "",
+  "why_not_other_status": "Replied status is not appropriate because the request is unclear and lacks the necessary information to provide any answer or troubleshooting steps.",
+  "missing_information": [
+   "company",
+   "product",
+   "specific issue description"
+  ],
+  "urgency": "low",
+  "response": "A support person needs to review your request. Could you please share more details about the product you are using and what is not working?",
+  "risk": "low",
+  "justification": "The ticket is unclear and lacks company and product details. Escalated for staff review and to request clarification from the customer.",
+  "area_shortlist": []
+ },
+ "row": {
+  "response": "A support person needs to review your request. Could you please share more details about the product you are using and what is not working?",
+  "product_area": "",
+  "status": "escalated",
+  "request_type": "bug",
+  "justification": "The ticket is unclear and lacks company and product details. Escalated for staff review and to request clarification from the customer."
+ },
+ "seconds": 9
+}

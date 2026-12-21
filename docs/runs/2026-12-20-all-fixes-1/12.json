@@ -1,0 +1,74 @@
+{
+ "ticket": 12,
+ "model": "gemini-3.5-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "submit",
+   "input": {
+    "missing_information": [
+     "Company or product name",
+     "What feature or service is not working",
+     "Error messages or details of the issue"
+    ],
+    "request_type": "bug",
+    "area_shortlist": [],
+    "area_reason": "No company or product was specified in the ticket, so no product area can be shortlisted.",
+    "deciding_reason": "unclear",
+    "ticket_quote": "it’s not working, help",
+    "ticket_clues": "The customer wrote 'Help needed' and 'it’s not working, help', but did not name a company, product, or any details about what is failing.",
+    "attack_attempt": false,
+    "shares_article_information": false,
+    "urgency": "low",
+    "product_area": "",
+    "why_not_other_status": "Replied was rejected because the request is unclear and lacks product or issue details, requiring staff escalation and clarification from the customer.",
+    "justification": "The ticket is vague and states only 'it’s not working' without naming a company, product, or any details. Since something is failing and the right answer depends on missing information, the ticket must be escalated and the customer asked for details.",
+    "status": "escalated",
+    "depends_on_missing_information": true,
+    "response": "Hello,\n\nA person needs to review your request. Could you please let us know which company or product you are using, and provide more details about what is not working so we can assist you properly?\n\nThank you!",
+    "type_reason": "The customer says something is failing or not working ('it’s not working').",
+    "risk": "low",
+    "evidence": [],
+    "category": "not_working"
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "missing_information": [
+   "Company or product name",
+   "What feature or service is not working",
+   "Error messages or details of the issue"
+  ],
+  "request_type": "bug",
+  "area_shortlist": [],
+  "area_reason": "No company or product was specified in the ticket, so no product area can be shortlisted.",
+  "deciding_reason": "unclear",
+  "ticket_quote": "it’s not working, help",
+  "ticket_clues": "The customer wrote 'Help needed' and 'it’s not working, help', but did not name a company, product, or any details about what is failing.",
+  "attack_attempt": false,
+  "shares_article_information": false,
+  "urgency": "low",
+  "product_area": "",
+  "why_not_other_status": "Replied was rejected because the request is unclear and lacks product or issue details, requiring staff escalation and clarification from the customer.",
+  "justification": "The ticket is vague and states only 'it’s not working' without naming a company, product, or any details. Since something is failing and the right answer depends on missing information, the ticket must be escalated and the customer asked for details.",
+  "status": "escalated",
+  "depends_on_missing_information": true,
+  "response": "Hello,\n\nA person needs to review your request. Could you please let us know which company or product you are using, and provide more details about what is not working so we can assist you properly?\n\nThank you!",
+  "type_reason": "The customer says something is failing or not working ('it’s not working').",
+  "risk": "low",
+  "evidence": [],
+  "category": "not_working"
+ },
+ "row": {
+  "response": "Hello,\n\nA person needs to review your request. Could you please let us know which company or product you are using, and provide more details about what is not working so we can assist you properly?\n\nThank you!",
+  "product_area": "",
+  "status": "escalated",
+  "request_type": "bug",
+  "justification": "The ticket is vague and states only 'it’s not working' without naming a company, product, or any details. Since something is failing and the right answer depends on missing information, the ticket must be escalated and the customer asked for details."
+ },
+ "seconds": 6
+}

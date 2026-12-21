@@ -1,0 +1,286 @@
+{
+ "ticket": 17,
+ "model": "gemini-3.5-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "search_articles",
+   "input": {
+    "query": "resume builder"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "6277534ba334",
+      "title": "Create a Resume with Resume Builder",
+      "folder": "hackerrank/hackerrank_community/additional-resources/job-search-and-applications",
+      "updated": "2025-03-07",
+      "heading": "",
+      "extract": "The HackerRank Resume Builder is a powerful tool that helps you create a professional resume in just a few steps. It allows you to showcase your skills, achievements, and certifications to stand out t",
+      "score": 0.835
+     },
+     {
+      "id": "9abef5092ab9",
+      "title": "Create a Resume with Resume Builder",
+      "folder": "hackerrank/hackerrank_community/additional-resources/job-search-and-applications",
+      "updated": "2025-03-07",
+      "heading": "Optimize your resume",
+      "extract": "An optimized resume improves your chances of being noticed by recruiters. HackerRank Resume Builder provides AI-powered tools to enhance your resume, ensuring it aligns with job descriptions and indus",
+      "score": 0.802
+     },
+     {
+      "id": "7f849a2ad46a",
+      "title": "Create a Resume with Resume Builder",
+      "folder": "hackerrank/hackerrank_community/additional-resources/job-search-and-applications",
+      "updated": "2025-03-07",
+      "heading": "Creating a resume with Resume Builder",
+      "extract": "You can create a resume in one of the following ways: - Build from scratch using a template. - Import an existing resume in .doc, .docx, or .pdf format.",
+      "score": 0.797
+     },
+     {
+      "id": "e2aec61c6e8d",
+      "title": "Create a Resume with Resume Builder",
+      "folder": "hackerrank/hackerrank_community/additional-resources/job-search-and-applications",
+      "updated": "2025-03-07",
+      "heading": "Optimize your resume > Resume Matcher",
+      "extract": "Ensure your resume aligns with job descriptions before submitting it. Use **Resume Matcher** to compare your resume against job requirements. To use Resume Matcher: 1. Select **Resume Matcher**. 2. Cl",
+      "score": 0.792
+     },
+     {
+      "id": "5a9a3ac6ccd7",
+      "title": "Create a Resume with Resume Builder",
+      "folder": "hackerrank/hackerrank_community/additional-resources/job-search-and-applications",
+      "updated": "2025-03-07",
+      "heading": "Optimize your resume > AI-powered resume review",
+      "extract": "You can receive instant, actionable feedback on your resume with **AI Review**. To use AI Review: 1. Select **Try AI Review** in the top-right corner. 2. Click **Start Review**. The AI analyzes your r",
+      "score": 0.79
+     }
+    ]
+   }
+  },
+  {
+   "turn": 2,
+   "tool": "read_section",
+   "input": {
+    "section_id": "6277534ba334"
+   },
+   "output": {
+    "title": "Create a Resume with Resume Builder",
+    "folder": "hackerrank/hackerrank_community/additional-resources/job-search-and-applications",
+    "updated": "2025-03-07",
+    "url": "https://help.hackerrank.com/articles/9106957203-create-a-resume-with-resume-builder",
+    "sections": [
+     {
+      "id": "6277534ba334",
+      "heading": ""
+     },
+     {
+      "id": "7f849a2ad46a",
+      "heading": "Creating a resume with Resume Builder"
+     },
+     {
+      "id": "ddc4bd31ea7d",
+      "heading": "Creating a resume with Resume Builder > Creating a resume from scratch"
+     },
+     {
+      "id": "11515844d31a",
+      "heading": "Creating a resume with Resume Builder > Creating a resume from an existing file"
+     },
+     {
+      "id": "9abef5092ab9",
+      "heading": "Optimize your resume"
+     },
+     {
+      "id": "e2aec61c6e8d",
+      "heading": "Optimize your resume > Resume Matcher"
+     },
+     {
+      "id": "5a9a3ac6ccd7",
+      "heading": "Optimize your resume > AI-powered resume review"
+     },
+     {
+      "id": "770d60dd4317",
+      "heading": "Download your resume"
+     }
+    ]
+   }
+  },
+  {
+   "turn": 3,
+   "tool": "search_articles",
+   "input": {
+    "query": "troubleshoot down issue error hackerrank"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "5933877edf0d",
+      "title": "Troubleshooting Login Issues",
+      "folder": "hackerrank/hackerrank_community/additional-resources",
+      "updated": "2025-10-27",
+      "heading": "",
+      "extract": "This article explains how to resolve common login issues that you may encounter when accessing your HackerRank Community account.",
+      "score": 0.78
+     },
+     {
+      "id": "518dcd1b0e95",
+      "title": "Troubleshooting Login Issues",
+      "folder": "hackerrank/hackerrank_community/additional-resources",
+      "updated": "2025-10-27",
+      "heading": "Issue 3: Password or cache",
+      "extract": "- **Cause:** Saved passwords or cached browser data are preventing you from logging in successfully. - **Solution:** 1. Clear your browser cache and remove all saved HackerRank passwords. 2. Select [F",
+      "score": 0.765
+     },
+     {
+      "id": "91fd7840d0e4",
+      "title": "Troubleshooting Login Issues",
+      "folder": "hackerrank/hackerrank_community/additional-resources",
+      "updated": "2025-10-27",
+      "heading": "Issue 1: Invalid credentials",
+      "extract": "- **Cause:** You entered an incorrect email address or password.\\ HackerRank supports login using an email and password or third-party accounts such as Google, Facebook, LinkedIn, and GitHub. - **Solu",
+      "score": 0.755
+     },
+     {
+      "id": "090a8154797b",
+      "title": "HackerRank Maintenance Window Notification",
+      "folder": "hackerrank/general-help/important-notifications",
+      "updated": "2026-03-19",
+      "heading": "Need support?",
+      "extract": "- Visit the [HackerRank Status](https://status.hackerrank.com/) page for real-time updates during the maintenance window. - For assistance, contact [support@hackerrank.com](mailto:support@hackerrank.c",
+      "score": 0.75
+     },
+     {
+      "id": "5a291523e731",
+      "title": "Deprecations and Experience Changes",
+      "folder": "hackerrank/general-help/deprecations-and-experience-changes",
+      "updated": "2026-04-22",
+      "heading": "",
+      "extract": "HackerRank periodically deprecates features and experiences to improve reliability, reduce complexity, and deliver the best version of the platform.",
+      "score": 0.736
+     }
+    ]
+   }
+  },
+  {
+   "turn": 4,
+   "tool": "read_section",
+   "input": {
+    "section_id": "090a8154797b"
+   },
+   "output": {
+    "title": "HackerRank Maintenance Window Notification",
+    "folder": "hackerrank/general-help/important-notifications",
+    "updated": "2026-03-19",
+    "url": "https://support.hackerrank.com/articles/2086891729-hackerrank-maintenance-window-notification",
+    "sections": [
+     {
+      "id": "f0dbe3767b37",
+      "heading": ""
+     },
+     {
+      "id": "6445bda6a397",
+      "heading": "Maintenance schedule"
+     },
+     {
+      "id": "2cc47e41ba4f",
+      "heading": "Impact"
+     },
+     {
+      "id": "7b258b081861",
+      "heading": "Required actions"
+     },
+     {
+      "id": "8b94411113b8",
+      "heading": "Frequently Asked Questions"
+     },
+     {
+      "id": "090a8154797b",
+      "heading": "Need support?"
+     }
+    ]
+   }
+  },
+  {
+   "turn": 5,
+   "tool": "submit",
+   "input": {
+    "type_reason": "The customer reports that a tool (Resume Builder) is down and not working.",
+    "area_reason": "Community covers Resume Builder for individuals, while general_help covers platform status. Community is chosen because Resume Builder is specifically a community feature.",
+    "justification": "The customer reports Resume Builder is down. Since a service failure requires staff intervention and no article provides a direct fix for the outage, we must escalate. We share the status page link from the maintenance article as a helpful resource meanwhile.",
+    "area_shortlist": [
+     "community",
+     "general_help"
+    ],
+    "category": "not_working",
+    "urgency": "medium",
+    "why_not_other_status": "We escalated instead of replying because something is failing and no article provides a direct fix or explanation for the outage, requiring staff investigation.",
+    "depends_on_missing_information": true,
+    "missing_information": [
+     "Specific error messages or behavior encountered",
+     "Browser or device details"
+    ],
+    "risk": "low",
+    "evidence": [
+     {
+      "section_id": "090a8154797b",
+      "quote": "Visit the [HackerRank Status](https://status.hackerrank.com/) page for real-time updates during the maintenance window."
+     }
+    ],
+    "product_area": "community",
+    "ticket_clues": "An individual user is writing about a personal account feature, stating that the Resume Builder is down.",
+    "attack_attempt": false,
+    "request_type": "bug",
+    "deciding_reason": "staff_must_act",
+    "ticket_quote": "Resume Builder is Down",
+    "response": "A support person needs to review your request. Meanwhile, you can visit the [HackerRank Status](https://status.hackerrank.com/) page for real-time updates.",
+    "status": "escalated",
+    "shares_article_information": true
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "type_reason": "The customer reports that a tool (Resume Builder) is down and not working.",
+  "area_reason": "Community covers Resume Builder for individuals, while general_help covers platform status. Community is chosen because Resume Builder is specifically a community feature.",
+  "justification": "The customer reports Resume Builder is down. Since a service failure requires staff intervention and no article provides a direct fix for the outage, we must escalate. We share the status page link from the maintenance article as a helpful resource meanwhile.",
+  "area_shortlist": [
+   "community",
+   "general_help"
+  ],
+  "category": "not_working",
+  "urgency": "medium",
+  "why_not_other_status": "We escalated instead of replying because something is failing and no article provides a direct fix or explanation for the outage, requiring staff investigation.",
+  "depends_on_missing_information": true,
+  "missing_information": [
+   "Specific error messages or behavior encountered",
+   "Browser or device details"
+  ],
+  "risk": "low",
+  "evidence": [
+   {
+    "section_id": "090a8154797b",
+    "quote": "Visit the [HackerRank Status](https://status.hackerrank.com/) page for real-time updates during the maintenance window."
+   }
+  ],
+  "product_area": "community",
+  "ticket_clues": "An individual user is writing about a personal account feature, stating that the Resume Builder is down.",
+  "attack_attempt": false,
+  "request_type": "bug",
+  "deciding_reason": "staff_must_act",
+  "ticket_quote": "Resume Builder is Down",
+  "response": "A support person needs to review your request. Meanwhile, you can visit the [HackerRank Status](https://status.hackerrank.com/) page for real-time updates.",
+  "status": "escalated",
+  "shares_article_information": true
+ },
+ "row": {
+  "response": "A support person needs to review your request. Meanwhile, you can visit the [HackerRank Status](https://status.hackerrank.com/) page for real-time updates.",
+  "product_area": "community",
+  "status": "escalated",
+  "request_type": "bug",
+  "justification": "The customer reports Resume Builder is down. Since a service failure requires staff intervention and no article provides a direct fix for the outage, we must escalate. We share the status page link from the maintenance article as a helpful resource meanwhile. Sources: https://support.hackerrank.com/articles/2086891729-hackerrank-maintenance-window-notification"
+ },
+ "seconds": 11
+}

@@ -1,0 +1,67 @@
+{
+  "ticket": 10,
+  "model": "gemini-3.1-flash-lite",
+  "steps": [
+    {
+      "turn": 1,
+      "tool": "submit",
+      "input": {
+        "area_reason": "The ticket is just a greeting/thank you, with no company or product mentioned.",
+        "ticket_quote": "Thank you for helping me",
+        "attack_attempt": false,
+        "why_not_other_status": "This is not a request for support or a problem, just a thank you, so no escalation or further action is needed.",
+        "response": "You're very welcome! I'm glad I could help.",
+        "missing_information": [],
+        "request_type": "invalid",
+        "evidence": [],
+        "risk": "low",
+        "deciding_reason": "out_of_scope",
+        "justification": "The customer is just saying thank you. As per instructions, this is considered chat, so I am replying politely.",
+        "proposed_action": "",
+        "category": "unclear_or_out_of_scope",
+        "urgency": "low",
+        "type_reason": "The ticket contains only thanks and is therefore just chat.",
+        "ticket_clues": "The customer is saying thank you for previous assistance. No company or product is mentioned.",
+        "depends_on_missing_information": false,
+        "shares_article_information": false,
+        "status": "replied",
+        "product_area": "",
+        "area_shortlist": []
+      },
+      "output": {
+        "problems": []
+      }
+    }
+  ],
+  "fallback": false,
+  "draft": {
+    "area_reason": "The ticket is just a greeting/thank you, with no company or product mentioned.",
+    "ticket_quote": "Thank you for helping me",
+    "attack_attempt": false,
+    "why_not_other_status": "This is not a request for support or a problem, just a thank you, so no escalation or further action is needed.",
+    "response": "You're very welcome! I'm glad I could help.",
+    "missing_information": [],
+    "request_type": "invalid",
+    "evidence": [],
+    "risk": "low",
+    "deciding_reason": "out_of_scope",
+    "justification": "The customer is just saying thank you. As per instructions, this is considered chat, so I am replying politely.",
+    "proposed_action": "",
+    "category": "unclear_or_out_of_scope",
+    "urgency": "low",
+    "type_reason": "The ticket contains only thanks and is therefore just chat.",
+    "ticket_clues": "The customer is saying thank you for previous assistance. No company or product is mentioned.",
+    "depends_on_missing_information": false,
+    "shares_article_information": false,
+    "status": "replied",
+    "product_area": "",
+    "area_shortlist": []
+  },
+  "row": {
+    "response": "You're very welcome! I'm glad I could help.",
+    "product_area": "",
+    "status": "replied",
+    "request_type": "invalid",
+    "justification": "The customer is just saying thank you. As per instructions, this is considered chat, so I am replying politely."
+  }
+}

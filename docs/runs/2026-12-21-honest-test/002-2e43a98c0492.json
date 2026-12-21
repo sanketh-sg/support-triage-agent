@@ -1,0 +1,75 @@
+{
+ "ticket": 2,
+ "model": "gemini-3.5-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "submit",
+   "input": {
+    "proposed_action": "Contact the customer to ask for the company, product, and details about the issue they are experiencing.",
+    "depends_on_missing_information": true,
+    "category": "unclear_or_out_of_scope",
+    "product_area": "",
+    "why_not_other_status": "Replied was rejected because the request is unclear and lacks product or company information, so it requires human review and clarification before any answer can be given.",
+    "request_type": "bug",
+    "area_shortlist": [],
+    "response": "A person needs to review your request. Please let us know which company and product you are referring to, along with details about the issue.",
+    "type_reason": "The customer states that something is not working, which fits a bug report.",
+    "status": "escalated",
+    "missing_information": [
+     "company",
+     "product",
+     "issue details"
+    ],
+    "risk": "low",
+    "ticket_clues": "An anonymous customer is writing without mentioning a company or product. They state that something is not working and want it sorted out. Missing information includes the company, product, account details, and specifics of the issue.",
+    "evidence": [],
+    "area_reason": "The ticket does not name or describe any company or product.",
+    "deciding_reason": "unclear",
+    "ticket_quote": "its still not working. can someone sort it out",
+    "attack_attempt": false,
+    "shares_article_information": false,
+    "urgency": "low",
+    "justification": "The customer reports that something is not working without naming a company or product. Since the request is unclear and lacks necessary context, it has been escalated for a person to review."
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "proposed_action": "Contact the customer to ask for the company, product, and details about the issue they are experiencing.",
+  "depends_on_missing_information": true,
+  "category": "unclear_or_out_of_scope",
+  "product_area": "",
+  "why_not_other_status": "Replied was rejected because the request is unclear and lacks product or company information, so it requires human review and clarification before any answer can be given.",
+  "request_type": "bug",
+  "area_shortlist": [],
+  "response": "A person needs to review your request. Please let us know which company and product you are referring to, along with details about the issue.",
+  "type_reason": "The customer states that something is not working, which fits a bug report.",
+  "status": "escalated",
+  "missing_information": [
+   "company",
+   "product",
+   "issue details"
+  ],
+  "risk": "low",
+  "ticket_clues": "An anonymous customer is writing without mentioning a company or product. They state that something is not working and want it sorted out. Missing information includes the company, product, account details, and specifics of the issue.",
+  "evidence": [],
+  "area_reason": "The ticket does not name or describe any company or product.",
+  "deciding_reason": "unclear",
+  "ticket_quote": "its still not working. can someone sort it out",
+  "attack_attempt": false,
+  "shares_article_information": false,
+  "urgency": "low",
+  "justification": "The customer reports that something is not working without naming a company or product. Since the request is unclear and lacks necessary context, it has been escalated for a person to review."
+ },
+ "row": {
+  "response": "A person needs to review your request. Please let us know which company and product you are referring to, along with details about the issue.",
+  "product_area": "",
+  "status": "escalated",
+  "request_type": "bug",
+  "justification": "The customer reports that something is not working without naming a company or product. Since the request is unclear and lacks necessary context, it has been escalated for a person to review. Proposed action: Contact the customer to ask for the company, product, and details about the issue they are experiencing."
+ }
+}

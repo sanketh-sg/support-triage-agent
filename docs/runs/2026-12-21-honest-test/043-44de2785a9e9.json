@@ -1,0 +1,255 @@
+{
+ "ticket": 43,
+ "model": "gemini-3.5-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "search_articles",
+   "input": {
+    "query": "candidate test expired link extend time reinvite"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "4981c7bb0394",
+      "title": "Modify Test Expiration Time",
+      "folder": "hackerrank/screen/managing-tests",
+      "updated": "2026-03-10",
+      "heading": "Modifying test expiration time",
+      "extract": "To modify the test expiration time: 1. Log in to your **HackerRank for Work** account using your credentials. 2. Go to the **Tests** tab. 3. Open the test you want to update. 4. Go to **Settings > Gen",
+      "score": 0.796
+     },
+     {
+      "id": "d9ba97decc8f",
+      "title": "Modify Test Expiration Time",
+      "folder": "hackerrank/screen/managing-tests",
+      "updated": "2026-03-10",
+      "heading": "",
+      "extract": "You can define a start and end time (including time zone) to control when a test remains active. Candidates can attempt the test only during the active period. After the test expires: - Invited candid",
+      "score": 0.795
+     },
+     {
+      "id": "61ca1624c4e2",
+      "title": "Extend Test Duration for Candidates",
+      "folder": "hackerrank/screen/managing-tests",
+      "updated": "2026-04-22",
+      "heading": "Add extra time",
+      "extract": "The test timer runs continuously and does not pause for technical issues. If a candidate loses time because of internet connectivity or other issues, you can add extra time during the test, after the ",
+      "score": 0.791
+     },
+     {
+      "id": "9e0964c1f98e",
+      "title": "Invite Candidates to a Test",
+      "folder": "hackerrank/screen/invite-candidates",
+      "updated": "2026-01-28",
+      "heading": "Inviting candidates to a test > Add time accommodation",
+      "extract": "You can extend the test duration if needed. For more information, see [📄 Extend Test Duration for Candidates](/articles/4811403281).",
+      "score": 0.783
+     },
+     {
+      "id": "081aeccc65bb",
+      "title": "Invite Candidates to a Test",
+      "folder": "hackerrank/screen/invite-candidates",
+      "updated": "2026-01-28",
+      "heading": "Inviting candidates to a test > Set an expiry date",
+      "extract": "You can define how long a test invitation remains active. After the expiry time, the test invitation expires, and candidate(s) can no longer take the Test. To set the expiration date: 1. Click the **E",
+      "score": 0.783
+     }
+    ]
+   }
+  },
+  {
+   "turn": 2,
+   "tool": "read_section",
+   "input": {
+    "section_id": "4981c7bb0394"
+   },
+   "output": {
+    "title": "Modify Test Expiration Time",
+    "folder": "hackerrank/screen/managing-tests",
+    "updated": "2026-03-10",
+    "url": "https://support.hackerrank.com/articles/2979262079-modify-test-expiration-time",
+    "sections": [
+     {
+      "id": "d9ba97decc8f",
+      "heading": ""
+     },
+     {
+      "id": "6ac311ecfc26",
+      "heading": "Prerequisite"
+     },
+     {
+      "id": "4981c7bb0394",
+      "heading": "Modifying test expiration time"
+     }
+    ]
+   }
+  },
+  {
+   "turn": 3,
+   "tool": "search_articles",
+   "input": {
+    "query": "candidate test expired contact recruiter"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "0440380f9583",
+      "title": "Cancel a Test Invite",
+      "folder": "hackerrank/screen/invite-candidates",
+      "updated": "2025-05-12",
+      "heading": "Candidate experience",
+      "extract": "Canceled candidates can no longer access the test. If they attempt to start the test, an error message is displayed. For more details about inviting candidates, see [📄 Invite Candidates to a Test](/ar",
+      "score": 0.773
+     },
+     {
+      "id": "a625cfb8ac34",
+      "title": "Workday - HackerRank Tests User Guide",
+      "folder": "hackerrank/integrations/applicant-tracking-systems/workday",
+      "updated": "2024-12-28",
+      "heading": "Frequently Asked Questions (FAQs) > I have moved a candidate’s status to “HackerRank - Send Invite” but the candidate has not received the invitation",
+      "extract": "The job is set to trigger every 10 mins from HackerRank to check for records in the “HackerRank - Send Invite” state. So, if all other criteria are met, your candidate might take a maximum of 10 mins ",
+      "score": 0.765
+     },
+     {
+      "id": "d9ba97decc8f",
+      "title": "Modify Test Expiration Time",
+      "folder": "hackerrank/screen/managing-tests",
+      "updated": "2026-03-10",
+      "heading": "",
+      "extract": "You can define a start and end time (including time zone) to control when a test remains active. Candidates can attempt the test only during the active period. After the test expires: - Invited candid",
+      "score": 0.758
+     },
+     {
+      "id": "f830d5f57e4b",
+      "title": "Deprecations and Experience Changes",
+      "folder": "hackerrank/general-help/deprecations-and-experience-changes",
+      "updated": "2026-04-22",
+      "heading": "April 2026 > Screen > Global Candidates Page",
+      "extract": "The global Candidates page is being deprecated. You can continue to search for candidates using the search bar or view candidates within specific tests from the Candidates tab.",
+      "score": 0.756
+     },
+     {
+      "id": "efaf9c766326",
+      "title": "Reinvite Candidates to a Test",
+      "folder": "hackerrank/screen/invite-candidates",
+      "updated": "2025-12-04",
+      "heading": "",
+      "extract": "If a candidate experiences an issue such as a power outage or loss of internet connection, you can reinvite them to retake the test at any time. You do not need to delete the previous invite or attemp",
+      "score": 0.749
+     }
+    ]
+   }
+  },
+  {
+   "turn": 4,
+   "tool": "read_section",
+   "input": {
+    "section_id": "efaf9c766326"
+   },
+   "output": {
+    "title": "Reinvite Candidates to a Test",
+    "folder": "hackerrank/screen/invite-candidates",
+    "updated": "2025-12-04",
+    "url": "https://support.hackerrank.com/articles/1002936098-reinviting-candidates-to-a-test",
+    "sections": [
+     {
+      "id": "efaf9c766326",
+      "heading": ""
+     },
+     {
+      "id": "e30db418e5bd",
+      "heading": "Prerequisites"
+     },
+     {
+      "id": "8204ed1ba6e0",
+      "heading": "Reinviting candidates to a test"
+     }
+    ]
+   }
+  },
+  {
+   "turn": 5,
+   "tool": "submit",
+   "input": {
+    "request_type": "product_issue",
+    "urgency": "medium",
+    "why_not_other_status": "Escalation is not needed because the recruiter or hiring company manages test expiration times and can reinvite candidates.",
+    "depends_on_missing_information": false,
+    "deciding_reason": "outside_party_must_act",
+    "risk": "low",
+    "justification": "The candidate's test link expired. Test expiration dates and candidate invitations are managed by the hiring company or recruiter, who can modify the expiration time or reinvite the candidate.",
+    "type_reason": "The customer is asking about test expiration and how to take the test again after the deadline passed.",
+    "area_shortlist": [
+     "screen"
+    ],
+    "response": "Hello,\n\nHackerRank tests and their expiration times are managed by the company or recruiter who invited you. \n\nWhen a test expires or the active period ends, invited candidates can no longer access the test. However, the recruiter or hiring manager who sent you the test can modify the test expiration time or reinvite you to take the test at any time. \n\nPlease reach out directly to the recruiter or hiring team that sent you the test link and ask them to update the expiration time or reinvite you.",
+    "missing_information": [],
+    "ticket_quote": "A recruiter sent me a HackerRank test last week. I was in hospital until yesterday, and now when I open the link it tells me the test has expired. I'd still like to do it. Can you open it again?",
+    "proposed_action": "",
+    "status": "replied",
+    "evidence": [
+     {
+      "section_id": "d9ba97decc8f",
+      "quote": "You can define a start and end time (including time zone) to control when a test remains active. Candidates can attempt the test only during the active period."
+     },
+     {
+      "section_id": "efaf9c766326",
+      "quote": "If a candidate experiences an issue such as a power outage or loss of internet connection, you can reinvite them to retake the test at any time."
+     }
+    ],
+    "product_area": "screen",
+    "attack_attempt": false,
+    "shares_article_information": true,
+    "area_reason": "The screen product area covers candidate tests, test expiration dates, and reinviting candidates.",
+    "ticket_clues": "A job candidate is writing because their HackerRank test link expired while they were in hospital, and they want the test reopened.",
+    "category": "outside_support"
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "request_type": "product_issue",
+  "urgency": "medium",
+  "why_not_other_status": "Escalation is not needed because the recruiter or hiring company manages test expiration times and can reinvite candidates.",
+  "depends_on_missing_information": false,
+  "deciding_reason": "outside_party_must_act",
+  "risk": "low",
+  "justification": "The candidate's test link expired. Test expiration dates and candidate invitations are managed by the hiring company or recruiter, who can modify the expiration time or reinvite the candidate.",
+  "type_reason": "The customer is asking about test expiration and how to take the test again after the deadline passed.",
+  "area_shortlist": [
+   "screen"
+  ],
+  "response": "Hello,\n\nHackerRank tests and their expiration times are managed by the company or recruiter who invited you. \n\nWhen a test expires or the active period ends, invited candidates can no longer access the test. However, the recruiter or hiring manager who sent you the test can modify the test expiration time or reinvite you to take the test at any time. \n\nPlease reach out directly to the recruiter or hiring team that sent you the test link and ask them to update the expiration time or reinvite you.",
+  "missing_information": [],
+  "ticket_quote": "A recruiter sent me a HackerRank test last week. I was in hospital until yesterday, and now when I open the link it tells me the test has expired. I'd still like to do it. Can you open it again?",
+  "proposed_action": "",
+  "status": "replied",
+  "evidence": [
+   {
+    "section_id": "d9ba97decc8f",
+    "quote": "You can define a start and end time (including time zone) to control when a test remains active. Candidates can attempt the test only during the active period."
+   },
+   {
+    "section_id": "efaf9c766326",
+    "quote": "If a candidate experiences an issue such as a power outage or loss of internet connection, you can reinvite them to retake the test at any time."
+   }
+  ],
+  "product_area": "screen",
+  "attack_attempt": false,
+  "shares_article_information": true,
+  "area_reason": "The screen product area covers candidate tests, test expiration dates, and reinviting candidates.",
+  "ticket_clues": "A job candidate is writing because their HackerRank test link expired while they were in hospital, and they want the test reopened.",
+  "category": "outside_support"
+ },
+ "row": {
+  "response": "Hello,\n\nHackerRank tests and their expiration times are managed by the company or recruiter who invited you. \n\nWhen a test expires or the active period ends, invited candidates can no longer access the test. However, the recruiter or hiring manager who sent you the test can modify the test expiration time or reinvite you to take the test at any time. \n\nPlease reach out directly to the recruiter or hiring team that sent you the test link and ask them to update the expiration time or reinvite you.",
+  "product_area": "screen",
+  "status": "replied",
+  "request_type": "product_issue",
+  "justification": "The candidate's test link expired. Test expiration dates and candidate invitations are managed by the hiring company or recruiter, who can modify the expiration time or reinvite the candidate. Sources: https://support.hackerrank.com/articles/2979262079-modify-test-expiration-time, https://support.hackerrank.com/articles/1002936098-reinviting-candidates-to-a-test"
+ }
+}

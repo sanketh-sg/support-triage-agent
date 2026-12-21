@@ -1,0 +1,71 @@
+{
+ "ticket": 2,
+ "model": "gemini-3.1-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "submit",
+   "input": {
+    "category": "unclear_or_out_of_scope",
+    "proposed_action": "A support colleague needs to ask the customer to clarify which service they are trying to access.",
+    "risk": "medium",
+    "request_type": "product_issue",
+    "area_shortlist": [],
+    "missing_information": [
+     "The specific website, service, or company the user is trying to access."
+    ],
+    "justification": "The ticket states that a 'site is down' but does not specify which company or product is affected. It is too vague to resolve, and I cannot identify which company this request is for. I have escalated it to ask the user to clarify.",
+    "ticket_quote": "site is down & none of the pages are accessible",
+    "attack_attempt": false,
+    "area_reason": "The ticket does not specify which company or product the user is trying to access.",
+    "shares_article_information": false,
+    "response": "I'm sorry to hear you're having trouble accessing a site. Could you please let me know which service or website you are referring to? This will help me direct your request to the correct team.",
+    "evidence": [],
+    "status": "escalated",
+    "urgency": "high",
+    "ticket_clues": "The ticket says 'site is down & none of the pages are accessible' but does not specify which company or website the user is trying to access.",
+    "why_not_other_status": "The ticket is too vague to resolve, and it is impossible to identify which of the supported companies it concerns.",
+    "product_area": "",
+    "type_reason": "The request concerns a technical issue ('site is down'), but the product/company is missing.",
+    "depends_on_missing_information": true,
+    "deciding_reason": "unclear"
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "category": "unclear_or_out_of_scope",
+  "proposed_action": "A support colleague needs to ask the customer to clarify which service they are trying to access.",
+  "risk": "medium",
+  "request_type": "product_issue",
+  "area_shortlist": [],
+  "missing_information": [
+   "The specific website, service, or company the user is trying to access."
+  ],
+  "justification": "The ticket states that a 'site is down' but does not specify which company or product is affected. It is too vague to resolve, and I cannot identify which company this request is for. I have escalated it to ask the user to clarify.",
+  "ticket_quote": "site is down & none of the pages are accessible",
+  "attack_attempt": false,
+  "area_reason": "The ticket does not specify which company or product the user is trying to access.",
+  "shares_article_information": false,
+  "response": "I'm sorry to hear you're having trouble accessing a site. Could you please let me know which service or website you are referring to? This will help me direct your request to the correct team.",
+  "evidence": [],
+  "status": "escalated",
+  "urgency": "high",
+  "ticket_clues": "The ticket says 'site is down & none of the pages are accessible' but does not specify which company or website the user is trying to access.",
+  "why_not_other_status": "The ticket is too vague to resolve, and it is impossible to identify which of the supported companies it concerns.",
+  "product_area": "",
+  "type_reason": "The request concerns a technical issue ('site is down'), but the product/company is missing.",
+  "depends_on_missing_information": true,
+  "deciding_reason": "unclear"
+ },
+ "row": {
+  "response": "I'm sorry to hear you're having trouble accessing a site. Could you please let me know which service or website you are referring to? This will help me direct your request to the correct team.",
+  "product_area": "",
+  "status": "escalated",
+  "request_type": "product_issue",
+  "justification": "The ticket states that a 'site is down' but does not specify which company or product is affected. It is too vague to resolve, and I cannot identify which company this request is for. I have escalated it to ask the user to clarify. Proposed action: A support colleague needs to ask the customer to clarify which service they are trying to access."
+ }
+}

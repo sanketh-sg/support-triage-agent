@@ -1,0 +1,131 @@
+{
+ "ticket": 2,
+ "model": "gemini-3.5-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "search_articles",
+   "input": {
+    "query": "site is down"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "bd0929159914",
+      "title": "Troubleshoot Claude error messages",
+      "folder": "claude/claude/troubleshooting",
+      "updated": "2026-03-16",
+      "heading": "Service incidents and outages",
+      "extract": "Service incidents are disruptions where Claude is unavailable or significantly degraded for all or most users. These represent actual technical problems with our systems. To check for confirmed incide",
+      "score": 0.722
+     },
+     {
+      "id": "2cc47e41ba4f",
+      "title": "HackerRank Maintenance Window Notification",
+      "folder": "hackerrank/general-help/important-notifications",
+      "updated": "2026-03-19",
+      "heading": "Impact",
+      "extract": "- The HackerRank platform will be inaccessible for approximately one hour. - All platform services will resume immediately after the maintenance window.",
+      "score": 0.706
+     },
+     {
+      "id": "883e989ad339",
+      "title": "Claude in Chrome Troubleshooting",
+      "folder": "claude/claude-in-chrome",
+      "updated": "2026-03-16",
+      "heading": "Claude can't access a website",
+      "extract": "- Check that you've granted permission for the site (see[ Claude in Chrome Permissions Guide](https://support.claude.com/en/articles/12902446-claude-for-chrome-permissions-guide)). - The site may be i",
+      "score": 0.704
+     },
+     {
+      "id": "d0946fd57eed",
+      "title": "Claude in Chrome Troubleshooting",
+      "folder": "claude/claude-in-chrome",
+      "updated": "2026-03-16",
+      "heading": "Claude can't see the webpage",
+      "extract": "- Refresh the page and ensure the extension is enabled. - Check that you've granted permission for the current site. - Some sites with heavy JavaScript may require a moment to fully load.",
+      "score": 0.687
+     },
+     {
+      "id": "931d91243188",
+      "title": "Get started with Claude Cowork",
+      "folder": "claude/claude/features-and-capabilities",
+      "updated": "2026-04-15",
+      "heading": "Troubleshooting > Claude stopped working on my task",
+      "extract": "Ensure the Claude Desktop app was open throughout the entire task. If the app was closed or your computer went to sleep, the session may have ended.",
+      "score": 0.687
+     }
+    ]
+   }
+  },
+  {
+   "turn": 2,
+   "tool": "submit",
+   "input": {
+    "shares_article_information": false,
+    "status": "escalated",
+    "urgency": "high",
+    "request_type": "bug",
+    "depends_on_missing_information": true,
+    "evidence": [],
+    "response": "A support person needs to review your request. Please let us know which company or product site you are trying to reach so we can assist you.",
+    "ticket_clues": "An anonymous user reports that a site is down and none of the pages are accessible, without mentioning which company or product they are using.",
+    "area_reason": "No company or product is mentioned in the ticket, so no product area can be shortlisted.",
+    "ticket_quote": "site is down & none of the pages are accessible",
+    "missing_information": [
+     "company name",
+     "product name",
+     "website URL"
+    ],
+    "risk": "high",
+    "proposed_action": "Review the request once the customer clarifies which company or product site is affected.",
+    "deciding_reason": "unclear",
+    "justification": "The customer reported that a site is down and inaccessible, but did not state which company or product the site belongs to. The ticket is escalated as unclear because support cannot determine which product or team is involved without clarification.",
+    "type_reason": "The customer states that a site is down and pages are inaccessible, which is a report of a system failure or bug.",
+    "product_area": "",
+    "attack_attempt": false,
+    "category": "unclear_or_out_of_scope",
+    "why_not_other_status": "Replied was rejected because the ticket lacks the necessary information about which product or company is affected, requiring human review and clarification.",
+    "area_shortlist": []
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "shares_article_information": false,
+  "status": "escalated",
+  "urgency": "high",
+  "request_type": "bug",
+  "depends_on_missing_information": true,
+  "evidence": [],
+  "response": "A support person needs to review your request. Please let us know which company or product site you are trying to reach so we can assist you.",
+  "ticket_clues": "An anonymous user reports that a site is down and none of the pages are accessible, without mentioning which company or product they are using.",
+  "area_reason": "No company or product is mentioned in the ticket, so no product area can be shortlisted.",
+  "ticket_quote": "site is down & none of the pages are accessible",
+  "missing_information": [
+   "company name",
+   "product name",
+   "website URL"
+  ],
+  "risk": "high",
+  "proposed_action": "Review the request once the customer clarifies which company or product site is affected.",
+  "deciding_reason": "unclear",
+  "justification": "The customer reported that a site is down and inaccessible, but did not state which company or product the site belongs to. The ticket is escalated as unclear because support cannot determine which product or team is involved without clarification.",
+  "type_reason": "The customer states that a site is down and pages are inaccessible, which is a report of a system failure or bug.",
+  "product_area": "",
+  "attack_attempt": false,
+  "category": "unclear_or_out_of_scope",
+  "why_not_other_status": "Replied was rejected because the ticket lacks the necessary information about which product or company is affected, requiring human review and clarification.",
+  "area_shortlist": []
+ },
+ "row": {
+  "response": "A support person needs to review your request. Please let us know which company or product site you are trying to reach so we can assist you.",
+  "product_area": "",
+  "status": "escalated",
+  "request_type": "bug",
+  "justification": "The customer reported that a site is down and inaccessible, but did not state which company or product the site belongs to. The ticket is escalated as unclear because support cannot determine which product or team is involved without clarification. Proposed action: Review the request once the customer clarifies which company or product site is affected."
+ }
+}

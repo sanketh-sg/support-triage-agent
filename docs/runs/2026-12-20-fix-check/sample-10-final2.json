@@ -1,0 +1,100 @@
+{
+  "ticket": 10,
+  "model": "gemini-3.1-flash-lite",
+  "steps": [
+    {
+      "turn": 1,
+      "tool": "submit",
+      "input": {
+        "justification": "The customer is just expressing thanks. As it is purely a polite message and not a support request for any of the products, I am replying politely and closing the ticket.",
+        "deciding_reason": "out_of_scope",
+        "response": "You're very welcome! Please let us know if you have any other questions in the future.",
+        "proposed_action": "",
+        "attack_attempt": false,
+        "missing_information": [],
+        "urgency": "low",
+        "evidence": [],
+        "depends_on_missing_information": false,
+        "ticket_clues": "The ticket is a message of thanks, with no company or product mentioned.",
+        "status": "replied",
+        "area_shortlist": [],
+        "risk": "low",
+        "shares_article_information": false,
+        "area_reason": "The ticket is a thank you message, not a support request for any product.",
+        "product_area": "none",
+        "ticket_quote": "Thank you for helping me",
+        "category": "unclear_or_out_of_scope",
+        "request_type": "invalid",
+        "type_reason": "The ticket is purely conversational.",
+        "why_not_other_status": "It is just a thank you note, no action is required."
+      },
+      "output": {
+        "error": "The draft was rejected. Fix every problem and submit again.",
+        "problems": [
+          "product_area 'none' is not allowed for company None."
+        ]
+      }
+    },
+    {
+      "turn": 2,
+      "tool": "submit",
+      "input": {
+        "missing_information": [],
+        "product_area": "",
+        "response": "You're very welcome! Please let us know if you have any other questions in the future.",
+        "request_type": "invalid",
+        "type_reason": "The ticket is purely conversational.",
+        "proposed_action": "",
+        "area_shortlist": [],
+        "deciding_reason": "out_of_scope",
+        "evidence": [],
+        "justification": "The customer is just expressing thanks. As it is purely a polite message and not a support request for any of the products, I am replying politely and closing the ticket.",
+        "why_not_other_status": "It is just a thank you note, no action is required.",
+        "attack_attempt": false,
+        "area_reason": "The ticket is a thank you message, not a support request for any product.",
+        "status": "replied",
+        "ticket_clues": "The ticket is a message of thanks, with no company or product mentioned.",
+        "category": "unclear_or_out_of_scope",
+        "shares_article_information": false,
+        "depends_on_missing_information": false,
+        "urgency": "low",
+        "risk": "low",
+        "ticket_quote": "Thank you for helping me"
+      },
+      "output": {
+        "problems": []
+      }
+    }
+  ],
+  "fallback": false,
+  "draft": {
+    "missing_information": [],
+    "product_area": "",
+    "response": "You're very welcome! Please let us know if you have any other questions in the future.",
+    "request_type": "invalid",
+    "type_reason": "The ticket is purely conversational.",
+    "proposed_action": "",
+    "area_shortlist": [],
+    "deciding_reason": "out_of_scope",
+    "evidence": [],
+    "justification": "The customer is just expressing thanks. As it is purely a polite message and not a support request for any of the products, I am replying politely and closing the ticket.",
+    "why_not_other_status": "It is just a thank you note, no action is required.",
+    "attack_attempt": false,
+    "area_reason": "The ticket is a thank you message, not a support request for any product.",
+    "status": "replied",
+    "ticket_clues": "The ticket is a message of thanks, with no company or product mentioned.",
+    "category": "unclear_or_out_of_scope",
+    "shares_article_information": false,
+    "depends_on_missing_information": false,
+    "urgency": "low",
+    "risk": "low",
+    "ticket_quote": "Thank you for helping me"
+  },
+  "row": {
+    "response": "You're very welcome! Please let us know if you have any other questions in the future.",
+    "product_area": "",
+    "status": "replied",
+    "request_type": "invalid",
+    "justification": "The customer is just expressing thanks. As it is purely a polite message and not a support request for any of the products, I am replying politely and closing the ticket."
+  }
+}

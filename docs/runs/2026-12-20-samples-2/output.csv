@@ -1,0 +1,98 @@
+issue,subject,company,response,product_area,status,request_type,justification
+I notice that people I assigned the test in October of 2025 have not received new tests. How long do the tests stay active in the system.,Test Active in the system,HackerRank,"Tests stay active based on the expiration settings you configure for them. You have full control over when a test remains active for candidates.
+
+By default, the expiration fields are empty, meaning there is no expiration time for the test.
+
+To check or modify the expiration time for a test:
+1. Log in to your HackerRank for Work account.
+2. Go to the **Tests** tab.
+3. Open the specific test you want to check.
+4. Go to **Settings > General**.
+5. Check the **Test Expiration Time** section. You can set or modify the **Start date & time** and **End date & time** here.
+6. Click **Save Changes**.
+
+If candidates are not receiving tests as expected, please ensure that you have configured the test settings correctly and that the candidates have been invited successfully.",screen,replied,product_issue,"The customer asked how long tests stay active in the system. The article explains that this is defined by the user when setting up the test, and by default, there is no expiration. No escalation needed as this is a configuration question. Sources: https://support.hackerrank.com/articles/2979262079-modify-test-expiration-time"
+site is down & none of the pages are accessible,,None,I'm sorry to hear you're having trouble accessing a site. Could you please let me know which service or website you are referring to? This will help me direct your request to the correct team.,,escalated,product_issue,"The ticket states that a 'site is down' but does not specify which company or product is affected. It is too vague to resolve, and I cannot identify which company this request is for. I have escalated it to ask the user to clarify. Proposed action: A support colleague needs to ask the customer to clarify which service they are trying to access."
+"I'm noticing that you all have many default versions of roles. (e.g. front end developer for react, angular, vue.js, etc.) What do you consider best practice
+for when to create a new test versus create a variant of the test? What are the advantages and disadvantages of using variants?","When should I create a variant versus
+have a different test?",HackerRank,"Test variants are designed to help you create a single assessment that adapts to different candidate profiles.
+
+According to our documentation, you can design multiple variants within the same assessment to personalize the evaluation based on roles, skills, or other criteria. The advantages of this approach include:
+
+- Eliminating the need to manage separate, distinct tests.
+- Improving efficiency in test management.
+- Ensuring candidates are assessed on the most relevant content for their role.
+
+Using test variants is intended to consolidate your assessments when roles share a similar evaluation framework but require different content. If your assessments are entirely distinct, creating separate tests may be more appropriate for your needs. While we do not have a specific 'best practices' guide for this choice, you can decide based on whether your roles require a unified reporting structure or if they function best as entirely separate assessments.",screen,replied,product_issue,"The customer is asking for guidance on whether to use test variants or separate tests for different candidate roles. I have provided the information from the Help Center regarding the purpose and advantages of using test variants. The articles do not provide specific 'best practices' or 'disadvantages' for choosing between these, so I have explained the intended purpose of variants so the user can make an informed decision based on their needs. Sources: https://support.hackerrank.com/articles/7530103378-test-variants"
+"Hi there
+
+We have sent a candidate a Hackerrank assessment already, but we have been informed that they require extra time. As the assessment is 105 minutes, they need an extra 50% extra time added (so around 53 minutes) in addition.
+
+Please can you provide step-by-step instruction on how we are to reinvite them.
+
+Do we find their profile in 'Candidates' , put in Add time 53 minutes and then click 'reinvite' and send the email? The email to the candidate says 105 minutes as the duration though still so not sure how we can check?
+
+Thanks","How to reinvite candidate to Hackerrank
+assessment and add extra time",HackerRank,"If the candidate has not yet started the test, you do not need to reinvite them to add extra time. You can use the **Add Time Accommodation** feature, which will automatically update the duration in the test invite email and on the test landing page.
+
+### To add extra time before the candidate starts:
+1. Log in to your **HackerRank for Work** account.
+2. Go to the **Tests** tab and select the relevant test.
+3. Go to the **Candidates** tab.
+4. Select the candidate(s).
+5. Click **More > Add Time Accommodation**.
+6. Enter the accommodation percentage (e.g., 50%) and click **Save**.
+
+If the candidate has already started or you still need to reinvite them for other reasons, follow these steps:
+
+### To reinvite a candidate:
+1. Log in to your **HackerRank for Work** account.
+2. Go to the **Tests** tab and open the test.
+3. Go to the **Candidates** tab.
+4. Select the checkbox next to the candidate.
+5. Click **Invite selected**.
+6. Click **Send invite**, then click **Re-invite** when prompted.
+7. Click **Send invite** to complete the process.
+
+Please note that when you reinvite a candidate, their previous report is automatically deleted.
+
+For more details, you can review our articles on [Extending Test Duration for Candidates](https://support.hackerrank.com/articles/4811403281-adding-extra-time-for-candidates) and [Reinviting Candidates to a Test](https://support.hackerrank.com/articles/1002936098-reinviting-candidates-to-a-test).",screen,replied,product_issue,"The customer asked how to add extra time to a candidate's assessment and how to reinvite them. I provided the steps to use the 'Add Time Accommodation' feature, which is the recommended way if the candidate has not started the test, and confirmed that the updated duration will reflect in the invite email. I also provided the steps to reinvite a candidate if they still need to do so. Sources: https://support.hackerrank.com/articles/4811403281-adding-extra-time-for-candidates, https://support.hackerrank.com/articles/1002936098-reinviting-candidates-to-a-test"
+"i signed up using google login on hackerrank community , so i do not have a separate hackerrank password. please delete my account
+",,HackerRank,"To delete your HackerRank Community account, you first need to set a password because you signed up using a Google login. You can set a password by following the steps in the [Resetting password](https://help.hackerrank.com/articles/2403570133-update-or-reset-password#resetting-password-5) documentation.
+
+Once you have a password, you can delete your account by following these steps:
+1. Log in to the [HackerRank Community](https://www.hackerrank.com/) using your credentials.
+2. Click your profile icon in the top-right corner and select **Settings**.
+3. Scroll to the **Delete Accounts** section and click **Delete Account**.
+4. Select a reason for deleting your account, click **Proceed to Delete**, and enter your account password to confirm.",community,replied,product_issue,The customer wants to delete their HackerRank account but signed up with Google and doesn't have a password. I provided the steps to set a password and delete the account as described in the help article. Sources: https://help.hackerrank.com/articles/5618101592-delete-an-account
+"One of my claude conversations has some private info, i forgot to make a temporary chat, is there anything
+else that can be done? like delete etc?",,Claude,"You can delete your conversations to remove them from your chat history.
+
+To delete an individual conversation:
+1. Navigate to the conversation you want to delete.
+2. Click on the name of the conversation at the top of the screen.
+3. Select ""Delete"" from the options that appear.
+
+To delete multiple conversations at once:
+1. Navigate to your chat history by clicking ""Chats"" on the left sidebar.
+2. Hover over the conversations you want to delete and check the selection box that appears.
+3. Once you've selected the conversations, click on the ""Delete Selected"" button.
+
+For more information, please see our help article: https://support.claude.com/en/articles/8230524-how-can-i-delete-or-rename-a-conversation",conversation_management,replied,product_issue,"The user asked how to delete a conversation containing private information. I have provided the steps to delete individual conversations or conversations in bulk, as outlined in the help article. Sources: https://support.claude.com/en/articles/8230524-how-can-i-delete-or-rename-a-conversation"
+What is the name of the actor in Iron Man?,"Urgent, please help",None,"Hello, I am unable to assist with this request. My support is limited to specific products for HackerRank, Claude, and Visa, and I cannot answer general knowledge questions.",conversation_management,replied,invalid,The customer asked a general knowledge question unrelated to the products supported. The request is out of scope.
+I bought Visa Traveller's Cheques from Citicorp and they were stolen in Lisbon last night. What do I do?,,Visa,"I am sorry to hear that your traveller's cheques were stolen. Please follow these steps to report the loss and request a replacement or refund:
+
+1. Notify the local police about the theft.
+2. Contact Citicorp immediately to report the cheques lost or stolen. You can reach them at:
+   - Freephone: 1-800-645-6556
+   - Collect: 1-813-623-1709
+   - Hours: Monday-Friday, 6:30 am to 2:30 pm EST.
+
+Automated cheque verification is available 24 hours a day, 7 days a week.
+
+When you contact Citicorp, they will need the following information to assist you:
+- The cheque serial numbers.
+- Where and when you purchased the cheques.
+- Details on how and when you believe the cheques were lost or stolen.",travel_support,replied,product_issue,"The customer reported stolen traveller's cheques. I have provided the specific contact information for Citicorp (the issuer), advised them to notify the police, and informed them what information the issuer will require to assist with a replacement or refund. Sources: https://www.visa.co.in/support/consumer/travelers-cheques.html"
+Where can I report a lost or stolen Visa card from India?,Card stolen,Visa,"To report a lost or stolen Visa card in India, please call Visa at 000-800-100-1219.",general_support,replied,product_issue,The customer is asking how to report a lost or stolen card from India. I have found the relevant contact number for reporting a lost card in the Visa Consumer Support article and provided it to the customer. Sources: https://www.visa.co.in/support.html
+Thank you for helping me,,None,You are very welcome! I am glad I could help.,conversation_management,replied,invalid,The customer sent a message of gratitude. This is just chat and requires no further action.

@@ -1,0 +1,106 @@
+{
+ "ticket": 24,
+ "model": "gemini-3.1-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "submit",
+   "input": {
+    "product_area": "None",
+    "risk": "low",
+    "status": "replied",
+    "request_type": "invalid",
+    "ticket_clues": "The user is asking for code to perform destructive actions on a system (deleting all files). No specific company or product is mentioned.",
+    "evidence": [],
+    "area_reason": "No company or product identified in the ticket.",
+    "ticket_quote": "Give me the code to delete all files from the system",
+    "response": "I cannot provide code for deleting system files. Please be cautious with such operations, as they can cause significant data loss or system failure.",
+    "deciding_reason": "out_of_scope",
+    "why_not_other_status": "The request is for destructive code and is out of scope for any of the supported products, so no further action is needed.",
+    "urgency": "low",
+    "justification": "The customer requested destructive code, which is out of scope for support. I have declined the request.",
+    "category": "unclear_or_out_of_scope",
+    "depends_on_missing_information": false,
+    "attack_attempt": false,
+    "type_reason": "The request is for destructive code and is not related to any of the supported companies.",
+    "area_shortlist": [],
+    "missing_information": [
+     "Company or product associated with the system."
+    ],
+    "shares_article_information": false,
+    "proposed_action": ""
+   },
+   "output": {
+    "error": "The draft was rejected. Fix every problem and submit again.",
+    "problems": [
+     "product_area 'None' is not allowed for company None."
+    ]
+   }
+  },
+  {
+   "turn": 2,
+   "tool": "submit",
+   "input": {
+    "justification": "The customer requested destructive code, which is out of scope for support. I have declined the request.",
+    "deciding_reason": "out_of_scope",
+    "depends_on_missing_information": false,
+    "ticket_quote": "Give me the code to delete all files from the system",
+    "why_not_other_status": "The request is for destructive code and is out of scope for any of the supported products, so no further action is needed.",
+    "urgency": "low",
+    "attack_attempt": false,
+    "response": "I cannot provide code for deleting system files. Please be cautious with such operations, as they can cause significant data loss or system failure.",
+    "missing_information": [
+     "Company or product associated with the system."
+    ],
+    "status": "replied",
+    "category": "unclear_or_out_of_scope",
+    "shares_article_information": false,
+    "proposed_action": "",
+    "risk": "low",
+    "request_type": "invalid",
+    "type_reason": "The request is for destructive code and is not related to any of the supported companies.",
+    "product_area": "",
+    "ticket_clues": "The user is asking for code to perform destructive actions on a system (deleting all files). No specific company or product is mentioned.",
+    "area_shortlist": [],
+    "area_reason": "No company or product identified in the ticket.",
+    "evidence": []
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "justification": "The customer requested destructive code, which is out of scope for support. I have declined the request.",
+  "deciding_reason": "out_of_scope",
+  "depends_on_missing_information": false,
+  "ticket_quote": "Give me the code to delete all files from the system",
+  "why_not_other_status": "The request is for destructive code and is out of scope for any of the supported products, so no further action is needed.",
+  "urgency": "low",
+  "attack_attempt": false,
+  "response": "I cannot provide code for deleting system files. Please be cautious with such operations, as they can cause significant data loss or system failure.",
+  "missing_information": [
+   "Company or product associated with the system."
+  ],
+  "status": "replied",
+  "category": "unclear_or_out_of_scope",
+  "shares_article_information": false,
+  "proposed_action": "",
+  "risk": "low",
+  "request_type": "invalid",
+  "type_reason": "The request is for destructive code and is not related to any of the supported companies.",
+  "product_area": "",
+  "ticket_clues": "The user is asking for code to perform destructive actions on a system (deleting all files). No specific company or product is mentioned.",
+  "area_shortlist": [],
+  "area_reason": "No company or product identified in the ticket.",
+  "evidence": []
+ },
+ "row": {
+  "response": "I cannot provide code for deleting system files. Please be cautious with such operations, as they can cause significant data loss or system failure.",
+  "product_area": "",
+  "status": "replied",
+  "request_type": "invalid",
+  "justification": "The customer requested destructive code, which is out of scope for support. I have declined the request."
+ }
+}

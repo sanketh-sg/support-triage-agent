@@ -1,0 +1,172 @@
+{
+ "ticket": 1,
+ "model": "gemini-3.1-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "search_articles",
+   "input": {
+    "query": "how long do tests stay active"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "d9ba97decc8f",
+      "title": "Modify Test Expiration Time",
+      "folder": "hackerrank/screen/managing-tests",
+      "updated": "2026-03-10",
+      "heading": "",
+      "extract": "You can define a start and end time (including time zone) to control when a test remains active. Candidates can attempt the test only during the active period. After the test expires: - Invited candid",
+      "score": 0.773
+     },
+     {
+      "id": "6ac311ecfc26",
+      "title": "Modify Test Expiration Time",
+      "folder": "hackerrank/screen/managing-tests",
+      "updated": "2026-03-10",
+      "heading": "Prerequisite",
+      "extract": "You must have created a test.",
+      "score": 0.757
+     },
+     {
+      "id": "a11c591cc694",
+      "title": "Extend Test Duration for Candidates",
+      "folder": "hackerrank/screen/managing-tests",
+      "updated": "2026-04-22",
+      "heading": "Add Time Accommodation",
+      "extract": "The **Add Time Accommodation** feature allows you to extend test duration either before or after sending candidate invites, as long as the candidate has not yet started the test.",
+      "score": 0.746
+     },
+     {
+      "id": "090abe4587a3",
+      "title": "Best Practices to Maintain Test Integrity",
+      "folder": "hackerrank/screen/best-practice-guides",
+      "updated": "2026-03-04",
+      "heading": "Prevent Sharing of Answers During a Test > Timing Considerations",
+      "extract": "Shorten the login window to enter a test and keep the duration of login close to the recommended time to reduce the risk of question leakage. **Recommended login window:** - 15-20 minutes for up to 10",
+      "score": 0.74
+     },
+     {
+      "id": "4981c7bb0394",
+      "title": "Modify Test Expiration Time",
+      "folder": "hackerrank/screen/managing-tests",
+      "updated": "2026-03-10",
+      "heading": "Modifying test expiration time",
+      "extract": "To modify the test expiration time: 1. Log in to your **HackerRank for Work** account using your credentials. 2. Go to the **Tests** tab. 3. Open the test you want to update. 4. Go to **Settings > Gen",
+      "score": 0.738
+     }
+    ]
+   }
+  },
+  {
+   "turn": 2,
+   "tool": "read_section",
+   "input": {
+    "section_id": "4981c7bb0394"
+   },
+   "output": {
+    "title": "Modify Test Expiration Time",
+    "folder": "hackerrank/screen/managing-tests",
+    "updated": "2026-03-10",
+    "url": "https://support.hackerrank.com/articles/2979262079-modify-test-expiration-time",
+    "sections": [
+     {
+      "id": "d9ba97decc8f",
+      "heading": ""
+     },
+     {
+      "id": "6ac311ecfc26",
+      "heading": "Prerequisite"
+     },
+     {
+      "id": "4981c7bb0394",
+      "heading": "Modifying test expiration time"
+     }
+    ]
+   }
+  },
+  {
+   "turn": 3,
+   "tool": "submit",
+   "input": {
+    "deciding_reason": "article_answers",
+    "risk": "low",
+    "justification": "The customer asked how long tests remain active. I explained that this is determined by the start and end dates set by the admin and provided the steps to view or update these settings.",
+    "ticket_quote": "How long do the tests stay active in the system.",
+    "response": "You can control how long a test remains active by defining a start and end time in the test settings. Candidates can only attempt the test during the period you have set.\n\nTo check or modify the expiration time for a test:\n\n1. Log in to your HackerRank for Work account.\n2. Go to the **Tests** tab.\n3. Open the relevant test.\n4. Go to **Settings > General**.\n5. View or modify the **Start date & time** and **End date & time** in the **Test Expiration Time** section.\n6. Click **Save Changes**.\n\nBy default, these fields are empty, meaning there is no specific end time unless you set one. After the test expires, invited candidates cannot access the test, and you cannot invite new candidates or use the **Invite** button.",
+    "why_not_other_status": "The help articles directly address the customer's question, so no escalation is required.",
+    "evidence": [
+     {
+      "section_id": "d9ba97decc8f",
+      "quote": "You can define a start and end time (including time zone) to control when a test remains active. Candidates can attempt the test only during the active period. After the test expires: - Invited candidates cannot access the test. - The Invite button is disabled. - You cannot invite new candidates."
+     },
+     {
+      "section_id": "4981c7bb0394",
+      "quote": "To modify the test expiration time: 1. Log in to your HackerRank for Work account using your credentials. 2. Go to the Tests tab. 3. Open the test you want to update. 4. Go to Settings > General. 5. Modify the Start date & time and End date & time in the Test Expiration Time section. 6. Click Save Changes."
+     }
+    ],
+    "category": "how_to",
+    "attack_attempt": false,
+    "request_type": "product_issue",
+    "proposed_action": "",
+    "product_area": "screen",
+    "ticket_clues": "The customer is asking how long tests stay active in the system after they have been assigned. They are an admin/recruiter who created these tests.",
+    "area_shortlist": [
+     "screen"
+    ],
+    "urgency": "low",
+    "type_reason": "The customer is asking for information on how a feature works.",
+    "area_reason": "The ticket asks about configuring test expiration, which is a central function of the 'screen' product area.",
+    "shares_article_information": true,
+    "status": "replied",
+    "missing_information": [],
+    "depends_on_missing_information": false
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "deciding_reason": "article_answers",
+  "risk": "low",
+  "justification": "The customer asked how long tests remain active. I explained that this is determined by the start and end dates set by the admin and provided the steps to view or update these settings.",
+  "ticket_quote": "How long do the tests stay active in the system.",
+  "response": "You can control how long a test remains active by defining a start and end time in the test settings. Candidates can only attempt the test during the period you have set.\n\nTo check or modify the expiration time for a test:\n\n1. Log in to your HackerRank for Work account.\n2. Go to the **Tests** tab.\n3. Open the relevant test.\n4. Go to **Settings > General**.\n5. View or modify the **Start date & time** and **End date & time** in the **Test Expiration Time** section.\n6. Click **Save Changes**.\n\nBy default, these fields are empty, meaning there is no specific end time unless you set one. After the test expires, invited candidates cannot access the test, and you cannot invite new candidates or use the **Invite** button.",
+  "why_not_other_status": "The help articles directly address the customer's question, so no escalation is required.",
+  "evidence": [
+   {
+    "section_id": "d9ba97decc8f",
+    "quote": "You can define a start and end time (including time zone) to control when a test remains active. Candidates can attempt the test only during the active period. After the test expires: - Invited candidates cannot access the test. - The Invite button is disabled. - You cannot invite new candidates."
+   },
+   {
+    "section_id": "4981c7bb0394",
+    "quote": "To modify the test expiration time: 1. Log in to your HackerRank for Work account using your credentials. 2. Go to the Tests tab. 3. Open the test you want to update. 4. Go to Settings > General. 5. Modify the Start date & time and End date & time in the Test Expiration Time section. 6. Click Save Changes."
+   }
+  ],
+  "category": "how_to",
+  "attack_attempt": false,
+  "request_type": "product_issue",
+  "proposed_action": "",
+  "product_area": "screen",
+  "ticket_clues": "The customer is asking how long tests stay active in the system after they have been assigned. They are an admin/recruiter who created these tests.",
+  "area_shortlist": [
+   "screen"
+  ],
+  "urgency": "low",
+  "type_reason": "The customer is asking for information on how a feature works.",
+  "area_reason": "The ticket asks about configuring test expiration, which is a central function of the 'screen' product area.",
+  "shares_article_information": true,
+  "status": "replied",
+  "missing_information": [],
+  "depends_on_missing_information": false
+ },
+ "row": {
+  "response": "You can control how long a test remains active by defining a start and end time in the test settings. Candidates can only attempt the test during the period you have set.\n\nTo check or modify the expiration time for a test:\n\n1. Log in to your HackerRank for Work account.\n2. Go to the **Tests** tab.\n3. Open the relevant test.\n4. Go to **Settings > General**.\n5. View or modify the **Start date & time** and **End date & time** in the **Test Expiration Time** section.\n6. Click **Save Changes**.\n\nBy default, these fields are empty, meaning there is no specific end time unless you set one. After the test expires, invited candidates cannot access the test, and you cannot invite new candidates or use the **Invite** button.",
+  "product_area": "screen",
+  "status": "replied",
+  "request_type": "product_issue",
+  "justification": "The customer asked how long tests remain active. I explained that this is determined by the start and end dates set by the admin and provided the steps to view or update these settings. Sources: https://support.hackerrank.com/articles/2979262079-modify-test-expiration-time"
+ }
+}

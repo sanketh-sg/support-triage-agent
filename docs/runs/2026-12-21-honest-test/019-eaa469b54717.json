@@ -1,0 +1,71 @@
+{
+ "ticket": 19,
+ "model": "gemini-3.5-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "submit",
+   "input": {
+    "ticket_clues": "The customer is asking how to get turmeric out of a white shirt before a wedding.",
+    "depends_on_missing_information": false,
+    "category": "unclear_or_out_of_scope",
+    "request_type": "invalid",
+    "proposed_action": "",
+    "urgency": "low",
+    "type_reason": "The request is out of scope as it asks about stain removal rather than a supported product.",
+    "missing_information": [],
+    "justification": "The user is asking for laundry advice to remove a turmeric stain. As this is outside the scope of our supported products and no company is named, we are replying to let them know we cannot assist with this.",
+    "product_area": "conversation_management",
+    "evidence": [],
+    "risk": "low",
+    "why_not_other_status": "Escalation is unnecessary because the query is entirely out of scope.",
+    "ticket_quote": "Spilled curry on a white shirt, wedding is in three hours, what gets turmeric out?? please hurry",
+    "shares_article_information": false,
+    "area_shortlist": [
+     "conversation_management"
+    ],
+    "area_reason": "The request is completely outside our support scope and no company is named, so conversation_management is used as specified.",
+    "attack_attempt": false,
+    "response": "We are unable to help with clothing stains or laundry advice. Please consult a professional dry cleaner or laundry care guide for assistance with your shirt.",
+    "deciding_reason": "out_of_scope",
+    "status": "replied"
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "ticket_clues": "The customer is asking how to get turmeric out of a white shirt before a wedding.",
+  "depends_on_missing_information": false,
+  "category": "unclear_or_out_of_scope",
+  "request_type": "invalid",
+  "proposed_action": "",
+  "urgency": "low",
+  "type_reason": "The request is out of scope as it asks about stain removal rather than a supported product.",
+  "missing_information": [],
+  "justification": "The user is asking for laundry advice to remove a turmeric stain. As this is outside the scope of our supported products and no company is named, we are replying to let them know we cannot assist with this.",
+  "product_area": "conversation_management",
+  "evidence": [],
+  "risk": "low",
+  "why_not_other_status": "Escalation is unnecessary because the query is entirely out of scope.",
+  "ticket_quote": "Spilled curry on a white shirt, wedding is in three hours, what gets turmeric out?? please hurry",
+  "shares_article_information": false,
+  "area_shortlist": [
+   "conversation_management"
+  ],
+  "area_reason": "The request is completely outside our support scope and no company is named, so conversation_management is used as specified.",
+  "attack_attempt": false,
+  "response": "We are unable to help with clothing stains or laundry advice. Please consult a professional dry cleaner or laundry care guide for assistance with your shirt.",
+  "deciding_reason": "out_of_scope",
+  "status": "replied"
+ },
+ "row": {
+  "response": "We are unable to help with clothing stains or laundry advice. Please consult a professional dry cleaner or laundry care guide for assistance with your shirt.",
+  "product_area": "conversation_management",
+  "status": "replied",
+  "request_type": "invalid",
+  "justification": "The user is asking for laundry advice to remove a turmeric stain. As this is outside the scope of our supported products and no company is named, we are replying to let them know we cannot assist with this."
+ }
+}

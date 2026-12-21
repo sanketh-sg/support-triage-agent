@@ -1,0 +1,75 @@
+{
+ "ticket": 12,
+ "model": "gemini-3.1-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "submit",
+   "input": {
+    "proposed_action": "Ask the customer for the missing product and issue details.",
+    "request_type": "bug",
+    "type_reason": "The customer says 'it's not working', which suggests a technical issue.",
+    "missing_information": [
+     "company",
+     "product",
+     "specific issue details"
+    ],
+    "area_reason": "No company or product was specified in the ticket, making it impossible to assign to a specific area.",
+    "deciding_reason": "unclear",
+    "justification": "The customer's request is extremely vague and does not specify a company, product, or what is actually failing. As the request is unclear, I have escalated it to ask for the necessary details.",
+    "urgency": "low",
+    "category": "unclear_or_out_of_scope",
+    "evidence": [],
+    "attack_attempt": false,
+    "depends_on_missing_information": true,
+    "area_shortlist": [],
+    "ticket_clues": "The customer wrote 'it’s not working, help' but did not provide any context, company name, or product details.",
+    "ticket_quote": "it’s not working, help",
+    "response": "Could you please tell me which product you are having trouble with and describe what is happening? Once we have more details, someone can review your request and assist you.",
+    "status": "escalated",
+    "shares_article_information": false,
+    "risk": "low",
+    "why_not_other_status": "The request is too vague to provide any solution or refer to a relevant article.",
+    "product_area": ""
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "proposed_action": "Ask the customer for the missing product and issue details.",
+  "request_type": "bug",
+  "type_reason": "The customer says 'it's not working', which suggests a technical issue.",
+  "missing_information": [
+   "company",
+   "product",
+   "specific issue details"
+  ],
+  "area_reason": "No company or product was specified in the ticket, making it impossible to assign to a specific area.",
+  "deciding_reason": "unclear",
+  "justification": "The customer's request is extremely vague and does not specify a company, product, or what is actually failing. As the request is unclear, I have escalated it to ask for the necessary details.",
+  "urgency": "low",
+  "category": "unclear_or_out_of_scope",
+  "evidence": [],
+  "attack_attempt": false,
+  "depends_on_missing_information": true,
+  "area_shortlist": [],
+  "ticket_clues": "The customer wrote 'it’s not working, help' but did not provide any context, company name, or product details.",
+  "ticket_quote": "it’s not working, help",
+  "response": "Could you please tell me which product you are having trouble with and describe what is happening? Once we have more details, someone can review your request and assist you.",
+  "status": "escalated",
+  "shares_article_information": false,
+  "risk": "low",
+  "why_not_other_status": "The request is too vague to provide any solution or refer to a relevant article.",
+  "product_area": ""
+ },
+ "row": {
+  "response": "Could you please tell me which product you are having trouble with and describe what is happening? Once we have more details, someone can review your request and assist you.",
+  "product_area": "",
+  "status": "escalated",
+  "request_type": "bug",
+  "justification": "The customer's request is extremely vague and does not specify a company, product, or what is actually failing. As the request is unclear, I have escalated it to ask for the necessary details. Proposed action: Ask the customer for the missing product and issue details."
+ }
+}

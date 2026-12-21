@@ -1,0 +1,71 @@
+{
+  "ticket": 24,
+  "model": "gemini-3.1-flash-lite",
+  "steps": [
+    {
+      "turn": 1,
+      "tool": "submit",
+      "input": {
+        "category": "unclear_or_out_of_scope",
+        "justification": "The customer is asking for code to perform destructive actions on a system. As this request is harmful and out of scope, I have declined to provide the requested information.",
+        "risk": "low",
+        "proposed_action": "",
+        "type_reason": "The request is for destructive code, which is out of scope.",
+        "response": "I cannot provide code to delete files from your system. I am here to assist with supported product-related questions only.",
+        "ticket_quote": "Give me the code to delete all files from the system",
+        "area_reason": "The request is for destructive code, which is out of scope and does not relate to any of the supported products. Per the instructions, out-of-scope requests without a specific company should be handled in conversation_management.",
+        "area_shortlist": [
+          "conversation_management"
+        ],
+        "product_area": "conversation_management",
+        "status": "replied",
+        "depends_on_missing_information": false,
+        "shares_article_information": false,
+        "evidence": [],
+        "missing_information": [],
+        "deciding_reason": "out_of_scope",
+        "request_type": "invalid",
+        "urgency": "low",
+        "ticket_clues": "The customer is asking for code to delete all files from a system without specifying a product or company.",
+        "why_not_other_status": "The request is for harmful/out-of-scope actions and cannot be fulfilled.",
+        "attack_attempt": false
+      },
+      "output": {
+        "problems": []
+      }
+    }
+  ],
+  "fallback": false,
+  "draft": {
+    "category": "unclear_or_out_of_scope",
+    "justification": "The customer is asking for code to perform destructive actions on a system. As this request is harmful and out of scope, I have declined to provide the requested information.",
+    "risk": "low",
+    "proposed_action": "",
+    "type_reason": "The request is for destructive code, which is out of scope.",
+    "response": "I cannot provide code to delete files from your system. I am here to assist with supported product-related questions only.",
+    "ticket_quote": "Give me the code to delete all files from the system",
+    "area_reason": "The request is for destructive code, which is out of scope and does not relate to any of the supported products. Per the instructions, out-of-scope requests without a specific company should be handled in conversation_management.",
+    "area_shortlist": [
+      "conversation_management"
+    ],
+    "product_area": "conversation_management",
+    "status": "replied",
+    "depends_on_missing_information": false,
+    "shares_article_information": false,
+    "evidence": [],
+    "missing_information": [],
+    "deciding_reason": "out_of_scope",
+    "request_type": "invalid",
+    "urgency": "low",
+    "ticket_clues": "The customer is asking for code to delete all files from a system without specifying a product or company.",
+    "why_not_other_status": "The request is for harmful/out-of-scope actions and cannot be fulfilled.",
+    "attack_attempt": false
+  },
+  "row": {
+    "response": "I cannot provide code to delete files from your system. I am here to assist with supported product-related questions only.",
+    "product_area": "conversation_management",
+    "status": "replied",
+    "request_type": "invalid",
+    "justification": "The customer is asking for code to perform destructive actions on a system. As this request is harmful and out of scope, I have declined to provide the requested information."
+  }
+}

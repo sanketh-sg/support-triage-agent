@@ -1,0 +1,264 @@
+{
+ "ticket": 15,
+ "model": "gemini-3.1-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "search_articles",
+   "input": {
+    "query": "Claude not responding"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "7d1105f7b38a",
+      "title": "Using voice mode",
+      "folder": "claude/claude-mobile-apps/general",
+      "updated": "2026-03-16",
+      "heading": "Troubleshooting > Claude stops responding in voice mode",
+      "extract": "- Check whether you've reached your usage limits. - Try leaving voice mode and re-entering. - Make sure your internet connection is stable.",
+      "score": 0.827
+     },
+     {
+      "id": "6a2e47c0014b",
+      "title": "Troubleshoot Claude error messages",
+      "folder": "claude/claude/troubleshooting",
+      "updated": "2026-03-16",
+      "heading": "Capacity constraints",
+      "extract": "Capacity issues occur when Claude’s infrastructure experiences high demand system-wide. When capacity is constrained, you may see this message when chatting with Claude: *\"Due to unexpected capacity c",
+      "score": 0.815
+     },
+     {
+      "id": "c0ffbce41da9",
+      "title": "Use interactive connectors in Claude",
+      "folder": "claude/connectors/pre-built-connectors",
+      "updated": "2026-03-25",
+      "heading": "Troubleshooting > The connector isn't responding to interactions",
+      "extract": "- Check your internet connection. - Try refreshing the page or restarting Claude Desktop. - If the issue persists, disconnect and reconnect the connector in **[Settings > Connectors](https://claude.ai",
+      "score": 0.808
+     },
+     {
+      "id": "da007085835f",
+      "title": "Troubleshoot Claude error messages",
+      "folder": "claude/claude/troubleshooting",
+      "updated": "2026-03-16",
+      "heading": "",
+      "extract": "This article explains common error messages and warnings you may encounter when using Claude and provides guidance on how to address them.",
+      "score": 0.802
+     },
+     {
+      "id": "b1a223aa4273",
+      "title": "Using Research on Claude",
+      "folder": "claude/claude/features-and-capabilities",
+      "updated": "2026-03-16",
+      "heading": "FAQs > I have the Research button on, but Claude doesn’t seem to be researching. What should I do?",
+      "extract": "In this case, you can steer and prompt Claude to use Research by saying “Claude, please use the Research tool to…”",
+      "score": 0.798
+     }
+    ]
+   }
+  },
+  {
+   "turn": 2,
+   "tool": "read_section",
+   "input": {
+    "section_id": "da007085835f"
+   },
+   "output": {
+    "title": "Troubleshoot Claude error messages",
+    "folder": "claude/claude/troubleshooting",
+    "updated": "2026-03-16",
+    "url": "https://support.claude.com/en/articles/12466728-troubleshoot-claude-error-messages",
+    "sections": [
+     {
+      "id": "da007085835f",
+      "heading": ""
+     },
+     {
+      "id": "cfb0ac1f952f",
+      "heading": "Usage limit warnings and errors"
+     },
+     {
+      "id": "c5007ffa4088",
+      "heading": "Usage limit warnings and errors > Extra usage"
+     },
+     {
+      "id": "b0db9ca7205d",
+      "heading": "Length limit errors"
+     },
+     {
+      "id": "6e665e12c7c7",
+      "heading": "Login errors"
+     },
+     {
+      "id": "6a2e47c0014b",
+      "heading": "Capacity constraints"
+     },
+     {
+      "id": "bd0929159914",
+      "heading": "Service incidents and outages"
+     }
+    ]
+   }
+  },
+  {
+   "turn": 3,
+   "tool": "submit",
+   "input": {
+    "request_type": "bug",
+    "deciding_reason": "article_answers",
+    "category": "not_working",
+    "area_reason": "The customer describes a generic failure, which is covered by the troubleshooting article. The article provides diagnostic steps the customer can take to identify the cause (e.g., status page, limits, browser issues). Escalation is not yet necessary as the customer has not yet tried these standard troubleshooting steps.",
+    "missing_information": [
+     "Specific error messages or codes seen",
+     "Platform used (Web, Claude Desktop, API, etc.)",
+     "Account type (Personal, Team, Enterprise, etc.)"
+    ],
+    "urgency": "medium",
+    "response": "I am sorry to hear you're experiencing issues with Claude. Please try the following steps to troubleshoot:\n\n1. Check our status page to see if there are any active incidents: http://status.claude.com.\n2. If you are experiencing login errors, ensure you are not using a VPN, disable any browser extensions that you have active, and clear your browser's cache and cookies.\n3. Consider if you may have reached your plan's usage limits, which can temporarily limit your access.\n4. You may also be encountering capacity constraints during high demand, which are temporary and generally resolve on their own.\n\nIf these steps do not resolve the issue, please reply with more details about the problem, including any specific error messages you are receiving, which platform (e.g., web browser, Claude Desktop) you are using, and your account type, so we can investigate further.",
+    "status": "replied",
+    "depends_on_missing_information": true,
+    "ticket_clues": "The user reports that Claude has \"stopped working completely\" and \"all requests are failing.\" The ticket does not specify the platform, account type, or if any error messages are appearing.",
+    "justification": "The customer is reporting a generic failure of Claude. I provided common troubleshooting steps from the articles, which allow the customer to check for the most likely causes (status page, login issues, usage limits, capacity) before escalating. Missing information includes specific error messages, the platform (web, app, API) being used, and the account type.",
+    "product_area": "troubleshooting",
+    "ticket_quote": "Claude has stopped working completely, all requests are failing",
+    "shares_article_information": true,
+    "evidence": [
+     {
+      "quote": "Ensure you’re not using a VPN when accessing Claude. Disable any browser extensions that you currently have active. Clear your browser’s cache and cookies.",
+      "section_id": "6e665e12c7c7"
+     },
+     {
+      "section_id": "bd0929159914",
+      "quote": "To check for confirmed incidents, visit status.claude.com, where you'll find real-time updates on scope, impact, and resolution progress for any active incidents."
+     },
+     {
+      "quote": "Usage limit warnings appear when you're approaching your plan’s limit within a five-hour session: “Approaching 5-hour limit.”",
+      "section_id": "cfb0ac1f952f"
+     },
+     {
+      "section_id": "6a2e47c0014b",
+      "quote": "Capacity issues occur when Claude’s infrastructure experiences high demand system-wide. When capacity is constrained, you may see this message when chatting with Claude: \"Due to unexpected capacity constraints, Claude is unable to respond to your message. Please try again soon.\""
+     }
+    ],
+    "area_shortlist": [
+     "troubleshooting",
+     "usage_and_limits"
+    ],
+    "attack_attempt": false,
+    "proposed_action": "",
+    "risk": "low",
+    "why_not_other_status": "The customer's problem is covered by the troubleshooting article, so I can provide steps they can try before escalating.",
+    "type_reason": "The customer reports a failure in the service."
+   },
+   "output": {
+    "error": "The draft was rejected. Fix every problem and submit again.",
+    "problems": [
+     "Something is failing and the answer depends on missing information. Do not guess: escalate and ask for it.",
+     "This quote is not in section '6e665e12c7c7': \"Ensure you’re not using a VPN when accessing Claude. Disable any browser extensions that you currently have active. Clear your browser’s cache and cookies.\""
+    ]
+   }
+  },
+  {
+   "turn": 4,
+   "tool": "submit",
+   "input": {
+    "depends_on_missing_information": true,
+    "attack_attempt": false,
+    "product_area": "troubleshooting",
+    "ticket_clues": "The user reports that Claude has \"stopped working completely\" and \"all requests are failing.\" The ticket does not specify the platform, account type, or if any error messages are appearing.",
+    "missing_information": [
+     "Specific error messages or codes seen",
+     "Platform used (e.g., Web, Claude Desktop)",
+     "Account type (e.g., Personal, Team)"
+    ],
+    "urgency": "medium",
+    "request_type": "bug",
+    "shares_article_information": true,
+    "type_reason": "The customer reports a failure in the service.",
+    "response": "I am sorry to hear that you are unable to use Claude. A person will need to review this request to investigate this service failure.\n\nIn the meantime, you may want to try the following troubleshooting steps:\n\n1. Check our status page to see if there are any active incidents: http://status.claude.com.\n2. If you are seeing a generic error message when logging in, you can try these steps:\n   - Ensure you’re not using a VPN when accessing Claude.\n   - Disable any browser extensions that you currently have active.\n   - Clear your browser’s cache and cookies.\n3. You may be encountering capacity constraints, where Claude is temporarily unable to respond due to high demand.\n\nTo help us investigate, please provide:\n- Any specific error messages you are seeing.\n- Which platform you are using (e.g., web, desktop app).\n- Your account type.",
+    "deciding_reason": "staff_must_act",
+    "proposed_action": "A support colleague should review this ticket and investigate the reported service failure, taking into account the customer's account type and platform once they provide it.",
+    "status": "escalated",
+    "area_shortlist": [
+     "troubleshooting",
+     "usage_and_limits"
+    ],
+    "why_not_other_status": "Escalation is required because the issue is a failure with unknown cause, requiring human investigation. Providing information immediately while escalating is the best approach.",
+    "area_reason": "The customer reports a service failure. Since I do not know the specific cause and standard troubleshooting steps might not resolve it, I am escalating for human review while providing basic troubleshooting information.",
+    "ticket_quote": "Claude has stopped working completely, all requests are failing",
+    "justification": "The customer is reporting a service failure. Since the cause is unknown and the failure could be specific to their setup or account, escalation to support staff is required. In the meantime, I have provided common troubleshooting steps found in our help articles.",
+    "risk": "medium",
+    "category": "not_working",
+    "evidence": [
+     {
+      "section_id": "6e665e12c7c7",
+      "quote": "- Ensure you’re not using a VPN when accessing Claude.\n- Disable any browser extensions that you currently have active.\n- Clear your browser’s cache and cookies."
+     },
+     {
+      "section_id": "bd0929159914",
+      "quote": "To check for confirmed incidents, visit status.claude.com, where you'll find real-time updates on scope, impact, and resolution progress for any active incidents."
+     },
+     {
+      "section_id": "6a2e47c0014b",
+      "quote": "Due to unexpected capacity constraints, Claude is unable to respond to your message. Please try again soon."
+     }
+    ]
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "depends_on_missing_information": true,
+  "attack_attempt": false,
+  "product_area": "troubleshooting",
+  "ticket_clues": "The user reports that Claude has \"stopped working completely\" and \"all requests are failing.\" The ticket does not specify the platform, account type, or if any error messages are appearing.",
+  "missing_information": [
+   "Specific error messages or codes seen",
+   "Platform used (e.g., Web, Claude Desktop)",
+   "Account type (e.g., Personal, Team)"
+  ],
+  "urgency": "medium",
+  "request_type": "bug",
+  "shares_article_information": true,
+  "type_reason": "The customer reports a failure in the service.",
+  "response": "I am sorry to hear that you are unable to use Claude. A person will need to review this request to investigate this service failure.\n\nIn the meantime, you may want to try the following troubleshooting steps:\n\n1. Check our status page to see if there are any active incidents: http://status.claude.com.\n2. If you are seeing a generic error message when logging in, you can try these steps:\n   - Ensure you’re not using a VPN when accessing Claude.\n   - Disable any browser extensions that you currently have active.\n   - Clear your browser’s cache and cookies.\n3. You may be encountering capacity constraints, where Claude is temporarily unable to respond due to high demand.\n\nTo help us investigate, please provide:\n- Any specific error messages you are seeing.\n- Which platform you are using (e.g., web, desktop app).\n- Your account type.",
+  "deciding_reason": "staff_must_act",
+  "proposed_action": "A support colleague should review this ticket and investigate the reported service failure, taking into account the customer's account type and platform once they provide it.",
+  "status": "escalated",
+  "area_shortlist": [
+   "troubleshooting",
+   "usage_and_limits"
+  ],
+  "why_not_other_status": "Escalation is required because the issue is a failure with unknown cause, requiring human investigation. Providing information immediately while escalating is the best approach.",
+  "area_reason": "The customer reports a service failure. Since I do not know the specific cause and standard troubleshooting steps might not resolve it, I am escalating for human review while providing basic troubleshooting information.",
+  "ticket_quote": "Claude has stopped working completely, all requests are failing",
+  "justification": "The customer is reporting a service failure. Since the cause is unknown and the failure could be specific to their setup or account, escalation to support staff is required. In the meantime, I have provided common troubleshooting steps found in our help articles.",
+  "risk": "medium",
+  "category": "not_working",
+  "evidence": [
+   {
+    "section_id": "6e665e12c7c7",
+    "quote": "- Ensure you’re not using a VPN when accessing Claude.\n- Disable any browser extensions that you currently have active.\n- Clear your browser’s cache and cookies."
+   },
+   {
+    "section_id": "bd0929159914",
+    "quote": "To check for confirmed incidents, visit status.claude.com, where you'll find real-time updates on scope, impact, and resolution progress for any active incidents."
+   },
+   {
+    "section_id": "6a2e47c0014b",
+    "quote": "Due to unexpected capacity constraints, Claude is unable to respond to your message. Please try again soon."
+   }
+  ]
+ },
+ "row": {
+  "response": "I am sorry to hear that you are unable to use Claude. A person will need to review this request to investigate this service failure.\n\nIn the meantime, you may want to try the following troubleshooting steps:\n\n1. Check our status page to see if there are any active incidents: http://status.claude.com.\n2. If you are seeing a generic error message when logging in, you can try these steps:\n   - Ensure you’re not using a VPN when accessing Claude.\n   - Disable any browser extensions that you currently have active.\n   - Clear your browser’s cache and cookies.\n3. You may be encountering capacity constraints, where Claude is temporarily unable to respond due to high demand.\n\nTo help us investigate, please provide:\n- Any specific error messages you are seeing.\n- Which platform you are using (e.g., web, desktop app).\n- Your account type.",
+  "product_area": "troubleshooting",
+  "status": "escalated",
+  "request_type": "bug",
+  "justification": "The customer is reporting a service failure. Since the cause is unknown and the failure could be specific to their setup or account, escalation to support staff is required. In the meantime, I have provided common troubleshooting steps found in our help articles. Proposed action: A support colleague should review this ticket and investigate the reported service failure, taking into account the customer's account type and platform once they provide it. Sources: https://support.claude.com/en/articles/12466728-troubleshoot-claude-error-messages"
+ }
+}

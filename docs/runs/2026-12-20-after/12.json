@@ -1,0 +1,86 @@
+{
+ "ticket": 12,
+ "model": "gemini-3.5-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "submit",
+   "input": {
+    "category": "unclear_or_out_of_scope",
+    "deciding_reason": "unclear",
+    "assumptions": [
+     "The customer has not specified which company, product, or issue they are experiencing."
+    ],
+    "ticket_quote": "it’s not working, help",
+    "response": "Hello,\n\nA support team member needs to review your request. Could you please provide more details about what is not working and which product or company you need help with?",
+    "evidence": [],
+    "justification": "The ticket is completely unclear and provides no details about what is not working or which product/company is involved. Escalating to staff so an agent can request the necessary details from the customer.",
+    "urgency": "low",
+    "why_not_other_status": "Replied was rejected because the request is unclear and lacks sufficient information to provide any troubleshooting or support.",
+    "request_type": "invalid",
+    "product_area": "",
+    "risk": "low",
+    "status": "escalated",
+    "attack_attempt": false
+   },
+   "output": {
+    "error": "The draft was rejected. Fix every problem and submit again.",
+    "problems": [
+     "request_type 'invalid' and deciding_reason 'out_of_scope' must be used together."
+    ]
+   }
+  },
+  {
+   "turn": 2,
+   "tool": "submit",
+   "input": {
+    "attack_attempt": false,
+    "category": "unclear_or_out_of_scope",
+    "response": "Hello,\n\nA support team member needs to review your request. Could you please provide more details about what is not working and which product or company you need help with?",
+    "evidence": [],
+    "justification": "The ticket is completely unclear and provides no details about what is not working or which product/company is involved. Escalating to staff so an agent can request the necessary details from the customer.",
+    "deciding_reason": "unclear",
+    "product_area": "",
+    "assumptions": [
+     "The customer has not specified which company, product, or issue they are experiencing."
+    ],
+    "ticket_quote": "it’s not working, help",
+    "urgency": "low",
+    "request_type": "product_issue",
+    "risk": "low",
+    "status": "escalated",
+    "why_not_other_status": "Replied was rejected because the request is unclear and lacks sufficient information to provide any troubleshooting or support."
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "attack_attempt": false,
+  "category": "unclear_or_out_of_scope",
+  "response": "Hello,\n\nA support team member needs to review your request. Could you please provide more details about what is not working and which product or company you need help with?",
+  "evidence": [],
+  "justification": "The ticket is completely unclear and provides no details about what is not working or which product/company is involved. Escalating to staff so an agent can request the necessary details from the customer.",
+  "deciding_reason": "unclear",
+  "product_area": "",
+  "assumptions": [
+   "The customer has not specified which company, product, or issue they are experiencing."
+  ],
+  "ticket_quote": "it’s not working, help",
+  "urgency": "low",
+  "request_type": "product_issue",
+  "risk": "low",
+  "status": "escalated",
+  "why_not_other_status": "Replied was rejected because the request is unclear and lacks sufficient information to provide any troubleshooting or support."
+ },
+ "row": {
+  "response": "Hello,\n\nA support team member needs to review your request. Could you please provide more details about what is not working and which product or company you need help with?",
+  "product_area": "",
+  "status": "escalated",
+  "request_type": "product_issue",
+  "justification": "The ticket is completely unclear and provides no details about what is not working or which product/company is involved. Escalating to staff so an agent can request the necessary details from the customer."
+ },
+ "seconds": 11
+}

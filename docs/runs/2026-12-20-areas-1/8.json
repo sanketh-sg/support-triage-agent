@@ -1,0 +1,442 @@
+{
+ "ticket": 8,
+ "model": "gemini-3.5-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "search_articles",
+   "input": {
+    "query": "submissions not working challenges test"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "7c59552734a4",
+      "title": "Delete a Test Submission",
+      "folder": "hackerrank/screen/managing-tests",
+      "updated": "2025-09-03",
+      "heading": "Prerequisites",
+      "extract": "You must have a test submitted by at least one candidate in your HackerRank for Work account.",
+      "score": 0.736
+     },
+     {
+      "id": "3edac70091a6",
+      "title": "July 2025 Release Notes",
+      "folder": "hackerrank/general-help/release-notes",
+      "updated": "2025-09-19",
+      "heading": "Developer Experience > Data Science Assessment Improvements > Submission Check for Candidates",
+      "extract": "Submitting an incorrect file shouldn't get in the way of a great result. Candidates now get an automatic submission check when clicking Submit, confirming that their submission.csv file is present, co",
+      "score": 0.722
+     },
+     {
+      "id": "7d2579976f33",
+      "title": "Set Up the Event Challenge",
+      "folder": "hackerrank/engage",
+      "updated": "2025-10-15",
+      "heading": "Step 2: Review challenge settings",
+      "extract": "By default, the challenge uses the centralized test settings configured in your account. When you publish a challenge, a consent prompt appears for enabling the recommended test integrity settings. To",
+      "score": 0.721
+     },
+     {
+      "id": "a04645addf74",
+      "title": "Manual Scoring for General Question Types",
+      "folder": "hackerrank/library/question-scoring",
+      "updated": "2026-03-30",
+      "heading": "Prerequisite",
+      "extract": "The candidate must submit the test.",
+      "score": 0.718
+     },
+     {
+      "id": "deff24526c9d",
+      "title": "Weekly Challenges",
+      "folder": "hackerrank/skillup/getting-started",
+      "updated": "2026-01-28",
+      "heading": "Evaluating weekly challenges",
+      "extract": "Weekly Challenges use token efficiency to evaluate submissions. *Total score = Input tokens (prompt) + Output tokens (generated code)* - Lower scores rank higher - If scores tie, earlier submissions r",
+      "score": 0.717
+     }
+    ]
+   }
+  },
+  {
+   "turn": 2,
+   "tool": "search_articles",
+   "input": {
+    "query": "candidate submission problem troubleshooting test"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "419aa54f18dd",
+      "title": "Ensuring a Great Candidate Experience",
+      "folder": "hackerrank/general-help/additional-resources",
+      "updated": "2025-12-03",
+      "heading": "Recommended candidate support workflow",
+      "extract": "To provide a consistent and fair candidate experience: 1. Encourage candidates to report issues such as a frozen code editor, a test that fails to load, or a submission error directly to your recruite",
+      "score": 0.78
+     },
+     {
+      "id": "61ca1624c4e2",
+      "title": "Extend Test Duration for Candidates",
+      "folder": "hackerrank/screen/managing-tests",
+      "updated": "2026-04-22",
+      "heading": "Add extra time",
+      "extract": "The test timer runs continuously and does not pause for technical issues. If a candidate loses time because of internet connectivity or other issues, you can add extra time during the test, after the ",
+      "score": 0.777
+     },
+     {
+      "id": "ab5da2057d87",
+      "title": "Adding Candidates to Lever ATS from a Public Link",
+      "folder": "hackerrank/integrations/applicant-tracking-systems/lever",
+      "updated": "2024-12-28",
+      "heading": "Overview > Selecting a Job for the Candidates to Take a Test",
+      "extract": "1. After the configuration, candidates taking a particular test from a public link are added to your ATS in this Job. Click **Choose Job** and select the appropriate job role for which candidates are ",
+      "score": 0.776
+     },
+     {
+      "id": "c77c5440c3ed",
+      "title": "Delete a Test Submission",
+      "folder": "hackerrank/screen/managing-tests",
+      "updated": "2025-09-03",
+      "heading": "",
+      "extract": "If you want a candidate to reattempt a test, you can delete the candidate’s test submission. This action permanently removes the candidate’s previous attempt, including all proctoring records, and res",
+      "score": 0.762
+     },
+     {
+      "id": "090b56b0ea37",
+      "title": "Attach a File to a Problem Statement",
+      "folder": "hackerrank/interviews/additional-resources",
+      "updated": "2025-05-14",
+      "heading": "",
+      "extract": "You can support your problem statement by attaching a relevant file while creating a question. This file can be included by uploading it as an attachment or linking it directly within the **Problem De",
+      "score": 0.762
+     }
+    ]
+   }
+  },
+  {
+   "turn": 3,
+   "tool": "read_section",
+   "input": {
+    "section_id": "419aa54f18dd"
+   },
+   "output": {
+    "title": "Ensuring a Great Candidate Experience",
+    "folder": "hackerrank/general-help/additional-resources",
+    "updated": "2025-12-03",
+    "url": "https://support.hackerrank.com/articles/6477583642-ensuring-a-great-candidate-experience",
+    "sections": [
+     {
+      "id": "07a1ddd46bdc",
+      "heading": ""
+     },
+     {
+      "id": "91d632d97bab",
+      "heading": "Prepare candidates for success"
+     },
+     {
+      "id": "e865b15451b3",
+      "heading": "How HackerRank manages candidate support"
+     },
+     {
+      "id": "419aa54f18dd",
+      "heading": "Recommended candidate support workflow"
+     }
+    ]
+   }
+  },
+  {
+   "turn": 4,
+   "tool": "search_articles",
+   "input": {
+    "query": "candidate submit error status page"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "c1b223fb0137",
+      "title": "Errors in Test Reports for Coding Questions",
+      "folder": "hackerrank/screen/test-reports",
+      "updated": "2025-01-20",
+      "heading": "No answer was submitted for this question. Showing compiled/saved versions",
+      "extract": "- You will see this message if candidates never run their code or tests. - The system will treat it as if the candidate didn’t attempt the question. **Note: **If you still want to see the candidate's ",
+      "score": 0.742
+     },
+     {
+      "id": "3913afb853fd",
+      "title": "Candidate Status in API Results",
+      "folder": "hackerrank/settings/open-api",
+      "updated": "2026-02-23",
+      "heading": "Status",
+      "extract": "The `status` field represents the state of the candidate’s test attempt.",
+      "score": 0.738
+     },
+     {
+      "id": "f830d5f57e4b",
+      "title": "Deprecations and Experience Changes",
+      "folder": "hackerrank/general-help/deprecations-and-experience-changes",
+      "updated": "2026-04-22",
+      "heading": "April 2026 > Screen > Global Candidates Page",
+      "extract": "The global Candidates page is being deprecated. You can continue to search for candidates using the search bar or view candidates within specific tests from the Candidates tab.",
+      "score": 0.727
+     },
+     {
+      "id": "3edac70091a6",
+      "title": "July 2025 Release Notes",
+      "folder": "hackerrank/general-help/release-notes",
+      "updated": "2025-09-19",
+      "heading": "Developer Experience > Data Science Assessment Improvements > Submission Check for Candidates",
+      "extract": "Submitting an incorrect file shouldn't get in the way of a great result. Candidates now get an automatic submission check when clicking Submit, confirming that their submission.csv file is present, co",
+      "score": 0.727
+     },
+     {
+      "id": "8804c461c34b",
+      "title": "April 2026 Release Notes",
+      "folder": "hackerrank/general-help/release-notes",
+      "updated": "2026-04-23",
+      "heading": "Deprecations and Experience Changes > Screen > Global Candidates Page",
+      "extract": "The global Candidates page is being deprecated. You can continue to search for candidates using the search bar or view candidates within specific tests from the Candidates tab.",
+      "score": 0.724
+     }
+    ]
+   }
+  },
+  {
+   "turn": 5,
+   "tool": "search_articles",
+   "input": {
+    "query": "status page system status incident"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "6a9455f6821a",
+      "title": "July 2025 Release Notes",
+      "folder": "hackerrank/general-help/release-notes",
+      "updated": "2025-09-19",
+      "heading": "Interview > Status Indicator in the Report Page",
+      "extract": "The thumbs-up/down status indicators on the interview page are now removed. This ensures that “Qualified” or “Failed” labels do not appear on the timeline, creating a more neutral, consistent experien",
+      "score": 0.703
+     },
+     {
+      "id": "090a8154797b",
+      "title": "HackerRank Maintenance Window Notification",
+      "folder": "hackerrank/general-help/important-notifications",
+      "updated": "2026-03-19",
+      "heading": "Need support?",
+      "extract": "- Visit the [HackerRank Status](https://status.hackerrank.com/) page for real-time updates during the maintenance window. - For assistance, contact [support@hackerrank.com](mailto:support@hackerrank.c",
+      "score": 0.687
+     },
+     {
+      "id": "2cc47e41ba4f",
+      "title": "HackerRank Maintenance Window Notification",
+      "folder": "hackerrank/general-help/important-notifications",
+      "updated": "2026-03-19",
+      "heading": "Impact",
+      "extract": "- The HackerRank platform will be inaccessible for approximately one hour. - All platform services will resume immediately after the maintenance window.",
+      "score": 0.685
+     },
+     {
+      "id": "9a6131198ed1",
+      "title": "Notification",
+      "folder": "hackerrank/hackerrank_community/additional-resources",
+      "updated": "2025-07-23",
+      "heading": "Impact",
+      "extract": "The **Home** and **Apply** tabs will be deprecated, but the features of the **Home** tab remain accessible under other tabs.",
+      "score": 0.682
+     },
+     {
+      "id": "3913afb853fd",
+      "title": "Candidate Status in API Results",
+      "folder": "hackerrank/settings/open-api",
+      "updated": "2026-02-23",
+      "heading": "Status",
+      "extract": "The `status` field represents the state of the candidate’s test attempt.",
+      "score": 0.682
+     }
+    ]
+   }
+  },
+  {
+   "turn": 6,
+   "tool": "read_section",
+   "input": {
+    "section_id": "090a8154797b"
+   },
+   "output": {
+    "title": "HackerRank Maintenance Window Notification",
+    "folder": "hackerrank/general-help/important-notifications",
+    "updated": "2026-03-19",
+    "url": "https://support.hackerrank.com/articles/2086891729-hackerrank-maintenance-window-notification",
+    "sections": [
+     {
+      "id": "f0dbe3767b37",
+      "heading": ""
+     },
+     {
+      "id": "6445bda6a397",
+      "heading": "Maintenance schedule"
+     },
+     {
+      "id": "2cc47e41ba4f",
+      "heading": "Impact"
+     },
+     {
+      "id": "7b258b081861",
+      "heading": "Required actions"
+     },
+     {
+      "id": "8b94411113b8",
+      "heading": "Frequently Asked Questions"
+     },
+     {
+      "id": "090a8154797b",
+      "heading": "Need support?"
+     }
+    ]
+   }
+  },
+  {
+   "turn": 7,
+   "tool": "search_articles",
+   "input": {
+    "query": "submissions not working screen test"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "7278592473bd",
+      "title": "Best Practices for Running Group Assessments in HackerRank Desktop App Mode",
+      "folder": "hackerrank/screen/test-integrity",
+      "updated": "2026-03-13",
+      "heading": "Troubleshooting",
+      "extract": "If the test window appears blank or unresponsive, ask candidates to refresh the screen: - **Mac**: Command (⌘) + R - **Windows**: Ctrl + R **Note:** - For more information on downloading, installing, ",
+      "score": 0.735
+     },
+     {
+      "id": "b6e058184cac",
+      "title": "Import Questions from Screen Test",
+      "folder": "hackerrank/interviews/manage-interviews",
+      "updated": "2025-09-29",
+      "heading": "Import questions at the start of the Interview",
+      "extract": "If a candidate has completed a test before the interview, a dialog box appears at the start of the interview session. The dialog box prompts the interviewer to import the test and displays the candida",
+      "score": 0.733
+     },
+     {
+      "id": "77d6593059f4",
+      "title": "Secure Mode",
+      "folder": "hackerrank/screen/test-integrity",
+      "updated": "2026-04-22",
+      "heading": "How Secure Mode works > Before the test",
+      "extract": "Secure Mode starts with an onboarding flow that prepares candidates and helps prevent integrity issues: - The system displays the **Integrity Guidelines** and requests candidates to review them. - Can",
+      "score": 0.728
+     },
+     {
+      "id": "127e0ff82af1",
+      "title": "Errors in Test Reports for Coding Questions",
+      "folder": "hackerrank/screen/test-reports",
+      "updated": "2025-01-20",
+      "heading": "No code was submitted. The last compiled version is displayed to the user",
+      "extract": "- You will see this message if a candidate has run their code or run tests but never hits submit on the question. **Note:** When the test submission or the test timer expires, the system will run the ",
+      "score": 0.726
+     },
+     {
+      "id": "02c87d21cd0d",
+      "title": "Secure Mode",
+      "folder": "hackerrank/screen/test-integrity",
+      "updated": "2026-04-22",
+      "heading": "How Secure Mode works > During the test",
+      "extract": "Secure Mode actively monitors and enforces integrity controls: - **Full-screen enforcement:** When a candidate exits full-screen mode, a warning appears prompting them to re-enter full-screen. - **Tab",
+      "score": 0.723
+     }
+    ]
+   }
+  },
+  {
+   "turn": 8,
+   "tool": "submit",
+   "input": {
+    "ticket_quote": "none of the submissions across any challenges are working on your website",
+    "justification": "The candidate reported submission errors during a test. Articles instruct candidates to report submission errors to their recruiter and check the HackerRank Status Page. We replied with these steps.",
+    "status": "replied",
+    "product_area": "screen",
+    "attack_attempt": false,
+    "category": "not_working",
+    "risk": "low",
+    "assumptions": [
+     "Assumed the user is a candidate taking a test."
+    ],
+    "request_type": "bug",
+    "why_not_other_status": "The customer can report the issue to their recruiter and check the status page, so escalation is not required.",
+    "type_reason": "The customer states that submissions are not working.",
+    "urgency": "medium",
+    "area_reason": "Screen covers candidates taking tests, and general_help covers candidate support. Screen is chosen as it specifically includes taking tests.",
+    "ticket_clues": "Candidate writing about test submissions not working across challenges.",
+    "deciding_reason": "article_answers",
+    "response": "If you experience submission errors while taking a test, please follow these steps:\n\n1. Report the submission error directly to your recruiter or hiring team.\n2. Visit the [HackerRank Status Page](https://status.hackerrank.com) for real-time updates on platform incidents.",
+    "shares_article_information": true,
+    "evidence": [
+     {
+      "quote": "1. Encourage candidates to report issues such as a frozen code editor, a test that fails to load, or a submission error directly to your recruiter or hiring team.",
+      "section_id": "419aa54f18dd"
+     },
+     {
+      "section_id": "e865b15451b3",
+      "quote": "For updates on major platform-wide incidents, visit the [HackerRank Status Page](https://status.hackerrank.com) for real-time updates."
+     }
+    ],
+    "area_shortlist": [
+     "screen",
+     "general_help"
+    ]
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "ticket_quote": "none of the submissions across any challenges are working on your website",
+  "justification": "The candidate reported submission errors during a test. Articles instruct candidates to report submission errors to their recruiter and check the HackerRank Status Page. We replied with these steps.",
+  "status": "replied",
+  "product_area": "screen",
+  "attack_attempt": false,
+  "category": "not_working",
+  "risk": "low",
+  "assumptions": [
+   "Assumed the user is a candidate taking a test."
+  ],
+  "request_type": "bug",
+  "why_not_other_status": "The customer can report the issue to their recruiter and check the status page, so escalation is not required.",
+  "type_reason": "The customer states that submissions are not working.",
+  "urgency": "medium",
+  "area_reason": "Screen covers candidates taking tests, and general_help covers candidate support. Screen is chosen as it specifically includes taking tests.",
+  "ticket_clues": "Candidate writing about test submissions not working across challenges.",
+  "deciding_reason": "article_answers",
+  "response": "If you experience submission errors while taking a test, please follow these steps:\n\n1. Report the submission error directly to your recruiter or hiring team.\n2. Visit the [HackerRank Status Page](https://status.hackerrank.com) for real-time updates on platform incidents.",
+  "shares_article_information": true,
+  "evidence": [
+   {
+    "quote": "1. Encourage candidates to report issues such as a frozen code editor, a test that fails to load, or a submission error directly to your recruiter or hiring team.",
+    "section_id": "419aa54f18dd"
+   },
+   {
+    "section_id": "e865b15451b3",
+    "quote": "For updates on major platform-wide incidents, visit the [HackerRank Status Page](https://status.hackerrank.com) for real-time updates."
+   }
+  ],
+  "area_shortlist": [
+   "screen",
+   "general_help"
+  ]
+ },
+ "row": {
+  "response": "If you experience submission errors while taking a test, please follow these steps:\n\n1. Report the submission error directly to your recruiter or hiring team.\n2. Visit the [HackerRank Status Page](https://status.hackerrank.com) for real-time updates on platform incidents.",
+  "product_area": "screen",
+  "status": "replied",
+  "request_type": "bug",
+  "justification": "The candidate reported submission errors during a test. Articles instruct candidates to report submission errors to their recruiter and check the HackerRank Status Page. We replied with these steps. Sources: https://support.hackerrank.com/articles/6477583642-ensuring-a-great-candidate-experience"
+ },
+ "seconds": 49
+}

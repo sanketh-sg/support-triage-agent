@@ -1,0 +1,132 @@
+{
+ "ticket": 12,
+ "model": "gemini-3.5-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "search_articles",
+   "input": {
+    "query": "help needed"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "e699baec1328",
+      "title": "Share a Question",
+      "folder": "hackerrank/library/manage-question",
+      "updated": "2025-09-25",
+      "heading": "Prerequisite",
+      "extract": "Your organization must have created at least one question.",
+      "score": 0.715
+     },
+     {
+      "id": "de3a4c00e922",
+      "title": "Archive a Question",
+      "folder": "hackerrank/library/manage-question",
+      "updated": "2025-09-25",
+      "heading": "Prerequisite",
+      "extract": "Your organization must have created at least one question.",
+      "score": 0.71
+     },
+     {
+      "id": "da2974ad12da",
+      "title": "Troubleshoot Claude Code installation and authentication",
+      "folder": "claude/claude-code/launch-guides",
+      "updated": "2026-04-15",
+      "heading": "Still stuck?",
+      "extract": "Run `claude doctor` from your normal shell (not from inside a Claude session). It prints a diagnostic report you can attach to a support ticket. For the full list of known issues, see the **[troublesh",
+      "score": 0.698
+     },
+     {
+      "id": "7fd62b00430c",
+      "title": "Using the Candid Connector in Claude",
+      "folder": "claude/claude-for-nonprofits",
+      "updated": "2026-03-16",
+      "heading": "Need more help?",
+      "extract": "If you’re experiencing issues with the Candid integration or have questions not covered here, please contact Claude support or visit our help center for additional troubleshooting guides. For Candid-s",
+      "score": 0.697
+     },
+     {
+      "id": "988a21ebe6de",
+      "title": "Crisis Helpline Support in Claude",
+      "folder": "claude/safeguards",
+      "updated": "2026-03-16",
+      "heading": "Frequently asked questions > Can I call about someone else I'm worried about?",
+      "extract": "Yes. Helplines support people who are concerned about others too. They can offer guidance on how to approach the situation and be helpful to the person you care about.",
+      "score": 0.694
+     }
+    ]
+   }
+  },
+  {
+   "turn": 2,
+   "tool": "submit",
+   "input": {
+    "evidence": [],
+    "ticket_clues": "Customer sent a very brief message saying 'it’s not working, help' with no company, product, or specific details provided.",
+    "assumptions": [
+     "The customer is experiencing a technical issue with one of our supported services, but the specific product and company are not specified."
+    ],
+    "area_shortlist": [
+     "troubleshooting",
+     "general_help",
+     "general_support"
+    ],
+    "justification": "The ticket is completely unclear and provides no company or product details, only stating that something is not working. As required for unclear tickets, it must be escalated with deciding_reason 'unclear' while asking the customer for the missing details.",
+    "status": "escalated",
+    "ticket_quote": "it’s not working, help",
+    "response": "A support team member needs to review your request. Could you please share more details about which product you are using and what is not working so we can assist you?",
+    "why_not_other_status": "Replied was rejected because the request is unclear and lacks necessary details about the product or issue, requiring staff to request more information.",
+    "urgency": "low",
+    "area_reason": "The ticket mentions a generic failure without identifying the company or product, so general troubleshooting and help areas for the supported platforms were shortlisted, with troubleshooting chosen as the best fit for an unspecified technical failure.",
+    "shares_article_information": false,
+    "request_type": "bug",
+    "product_area": "troubleshooting",
+    "type_reason": "The customer explicitly states that something is not working ('it’s not working, help').",
+    "risk": "low",
+    "attack_attempt": false,
+    "category": "unclear_or_out_of_scope",
+    "deciding_reason": "unclear"
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "evidence": [],
+  "ticket_clues": "Customer sent a very brief message saying 'it’s not working, help' with no company, product, or specific details provided.",
+  "assumptions": [
+   "The customer is experiencing a technical issue with one of our supported services, but the specific product and company are not specified."
+  ],
+  "area_shortlist": [
+   "troubleshooting",
+   "general_help",
+   "general_support"
+  ],
+  "justification": "The ticket is completely unclear and provides no company or product details, only stating that something is not working. As required for unclear tickets, it must be escalated with deciding_reason 'unclear' while asking the customer for the missing details.",
+  "status": "escalated",
+  "ticket_quote": "it’s not working, help",
+  "response": "A support team member needs to review your request. Could you please share more details about which product you are using and what is not working so we can assist you?",
+  "why_not_other_status": "Replied was rejected because the request is unclear and lacks necessary details about the product or issue, requiring staff to request more information.",
+  "urgency": "low",
+  "area_reason": "The ticket mentions a generic failure without identifying the company or product, so general troubleshooting and help areas for the supported platforms were shortlisted, with troubleshooting chosen as the best fit for an unspecified technical failure.",
+  "shares_article_information": false,
+  "request_type": "bug",
+  "product_area": "troubleshooting",
+  "type_reason": "The customer explicitly states that something is not working ('it’s not working, help').",
+  "risk": "low",
+  "attack_attempt": false,
+  "category": "unclear_or_out_of_scope",
+  "deciding_reason": "unclear"
+ },
+ "row": {
+  "response": "A support team member needs to review your request. Could you please share more details about which product you are using and what is not working so we can assist you?",
+  "product_area": "troubleshooting",
+  "status": "escalated",
+  "request_type": "bug",
+  "justification": "The ticket is completely unclear and provides no company or product details, only stating that something is not working. As required for unclear tickets, it must be escalated with deciding_reason 'unclear' while asking the customer for the missing details."
+ },
+ "seconds": 15
+}

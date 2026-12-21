@@ -1,0 +1,135 @@
+{
+ "ticket": 17,
+ "model": "gemini-3.1-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "search_articles",
+   "input": {
+    "query": "Resume Builder"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "6277534ba334",
+      "title": "Create a Resume with Resume Builder",
+      "folder": "hackerrank/hackerrank_community/additional-resources/job-search-and-applications",
+      "updated": "2025-03-07",
+      "heading": "",
+      "extract": "The HackerRank Resume Builder is a powerful tool that helps you create a professional resume in just a few steps. It allows you to showcase your skills, achievements, and certifications to stand out t",
+      "score": 0.838
+     },
+     {
+      "id": "9abef5092ab9",
+      "title": "Create a Resume with Resume Builder",
+      "folder": "hackerrank/hackerrank_community/additional-resources/job-search-and-applications",
+      "updated": "2025-03-07",
+      "heading": "Optimize your resume",
+      "extract": "An optimized resume improves your chances of being noticed by recruiters. HackerRank Resume Builder provides AI-powered tools to enhance your resume, ensuring it aligns with job descriptions and indus",
+      "score": 0.809
+     },
+     {
+      "id": "7f849a2ad46a",
+      "title": "Create a Resume with Resume Builder",
+      "folder": "hackerrank/hackerrank_community/additional-resources/job-search-and-applications",
+      "updated": "2025-03-07",
+      "heading": "Creating a resume with Resume Builder",
+      "extract": "You can create a resume in one of the following ways: - Build from scratch using a template. - Import an existing resume in .doc, .docx, or .pdf format.",
+      "score": 0.803
+     },
+     {
+      "id": "e2aec61c6e8d",
+      "title": "Create a Resume with Resume Builder",
+      "folder": "hackerrank/hackerrank_community/additional-resources/job-search-and-applications",
+      "updated": "2025-03-07",
+      "heading": "Optimize your resume > Resume Matcher",
+      "extract": "Ensure your resume aligns with job descriptions before submitting it. Use **Resume Matcher** to compare your resume against job requirements. To use Resume Matcher: 1. Select **Resume Matcher**. 2. Cl",
+      "score": 0.789
+     },
+     {
+      "id": "5a9a3ac6ccd7",
+      "title": "Create a Resume with Resume Builder",
+      "folder": "hackerrank/hackerrank_community/additional-resources/job-search-and-applications",
+      "updated": "2025-03-07",
+      "heading": "Optimize your resume > AI-powered resume review",
+      "extract": "You can receive instant, actionable feedback on your resume with **AI Review**. To use AI Review: 1. Select **Try AI Review** in the top-right corner. 2. Click **Start Review**. The AI analyzes your r",
+      "score": 0.782
+     }
+    ]
+   }
+  },
+  {
+   "turn": 2,
+   "tool": "submit",
+   "input": {
+    "response": "I am sorry to hear you are having trouble with the Resume Builder. A support colleague needs to review this request. To help us investigate, could you please provide any error messages you are seeing and let us know when this issue started?",
+    "missing_information": [
+     "error messages or specific symptoms of the issue",
+     "when the issue started"
+    ],
+    "proposed_action": "A support colleague needs to review the reported issue with the Resume Builder.",
+    "evidence": [],
+    "why_not_other_status": "No article exists to help resolve this specific technical issue, therefore it requires staff intervention.",
+    "urgency": "low",
+    "justification": "The customer reports that the Resume Builder is not working. No article provides troubleshooting steps for when the Resume Builder is down. An investigation by support is needed.",
+    "depends_on_missing_information": true,
+    "ticket_quote": "Resume Builder is Down",
+    "status": "escalated",
+    "area_reason": "Resume Builder is a tool for individual users, falling under the 'community' category. 'general_help' was also considered but 'community' is more specific.",
+    "risk": "low",
+    "attack_attempt": false,
+    "type_reason": "The customer explicitly states the feature is down, which indicates a failure.",
+    "request_type": "bug",
+    "product_area": "community",
+    "deciding_reason": "no_article",
+    "area_shortlist": [
+     "community",
+     "general_help"
+    ],
+    "ticket_clues": "The customer states the Resume Builder is down and requires help.",
+    "shares_article_information": false,
+    "category": "not_working"
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "response": "I am sorry to hear you are having trouble with the Resume Builder. A support colleague needs to review this request. To help us investigate, could you please provide any error messages you are seeing and let us know when this issue started?",
+  "missing_information": [
+   "error messages or specific symptoms of the issue",
+   "when the issue started"
+  ],
+  "proposed_action": "A support colleague needs to review the reported issue with the Resume Builder.",
+  "evidence": [],
+  "why_not_other_status": "No article exists to help resolve this specific technical issue, therefore it requires staff intervention.",
+  "urgency": "low",
+  "justification": "The customer reports that the Resume Builder is not working. No article provides troubleshooting steps for when the Resume Builder is down. An investigation by support is needed.",
+  "depends_on_missing_information": true,
+  "ticket_quote": "Resume Builder is Down",
+  "status": "escalated",
+  "area_reason": "Resume Builder is a tool for individual users, falling under the 'community' category. 'general_help' was also considered but 'community' is more specific.",
+  "risk": "low",
+  "attack_attempt": false,
+  "type_reason": "The customer explicitly states the feature is down, which indicates a failure.",
+  "request_type": "bug",
+  "product_area": "community",
+  "deciding_reason": "no_article",
+  "area_shortlist": [
+   "community",
+   "general_help"
+  ],
+  "ticket_clues": "The customer states the Resume Builder is down and requires help.",
+  "shares_article_information": false,
+  "category": "not_working"
+ },
+ "row": {
+  "response": "I am sorry to hear you are having trouble with the Resume Builder. A support colleague needs to review this request. To help us investigate, could you please provide any error messages you are seeing and let us know when this issue started?",
+  "product_area": "community",
+  "status": "escalated",
+  "request_type": "bug",
+  "justification": "The customer reports that the Resume Builder is not working. No article provides troubleshooting steps for when the Resume Builder is down. An investigation by support is needed. Proposed action: A support colleague needs to review the reported issue with the Resume Builder."
+ }
+}

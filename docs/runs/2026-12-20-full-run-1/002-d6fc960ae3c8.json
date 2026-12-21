@@ -1,0 +1,236 @@
+{
+ "ticket": 2,
+ "model": "gemini-3.1-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "search_articles",
+   "input": {
+    "query": "test score dispute"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "2ba52972c31e",
+      "title": "Subjective Questions",
+      "folder": "hackerrank/library/question-types/general-questions",
+      "updated": "2026-03-26",
+      "heading": "Scoring subjective questions in tests",
+      "extract": "Subjective questions require manual scoring. You can review the candidate’s answer in the candidate report and assign a score. For more information, see [📄 Manual Scoring for General Question Types](/",
+      "score": 0.727
+     },
+     {
+      "id": "1f65e8140658",
+      "title": "Report Settings",
+      "folder": "hackerrank/settings/user-account-settings-and-preferences",
+      "updated": "2024-12-26",
+      "heading": "Components of Report Settings > Attempt Result",
+      "extract": "| | | |----|----| | **Term** | **Definition** | | Candidate Detail Answer | Detailed Answers given by the candidate in their attempt. | | Code Language | Code language the candidate used to answer the",
+      "score": 0.709
+     },
+     {
+      "id": "4996375508f5",
+      "title": "Centralized Test Settings",
+      "folder": "hackerrank/settings/company-level-admin-settings",
+      "updated": "2024-12-26",
+      "heading": "Configuring Test Settings > Additional Settings",
+      "extract": "Control if individual users can configure test cutoff scores.",
+      "score": 0.708
+     },
+     {
+      "id": "06ff3ec07bc3",
+      "title": "File Upload Questions",
+      "folder": "hackerrank/library/question-types/general-questions",
+      "updated": "2026-03-26",
+      "heading": "Scoring file upload questions in tests",
+      "extract": "File Upload questions require manual scoring. For more information, see [📄 Manual Scoring for General Questions](/articles/2056253220).",
+      "score": 0.708
+     },
+     {
+      "id": "6c91d124b759",
+      "title": "Data Science Questions",
+      "folder": "hackerrank/library/question-types/projects-questions",
+      "updated": "2026-04-22",
+      "heading": "Scoring a Data Science question in tests > Manual scoring",
+      "extract": "You can use manual scoring when **Automatic Scoring** is disabled or when a submission requires manual review. To manually score a question: 1. Open the candidate’s **Detailed Test Report**. For more ",
+      "score": 0.707
+     }
+    ]
+   }
+  },
+  {
+   "turn": 2,
+   "tool": "search_articles",
+   "input": {
+    "query": "candidate test result dispute"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "3913afb853fd",
+      "title": "Candidate Status in API Results",
+      "folder": "hackerrank/settings/open-api",
+      "updated": "2026-02-23",
+      "heading": "Status",
+      "extract": "The `status` field represents the state of the candidate’s test attempt.",
+      "score": 0.748
+     },
+     {
+      "id": "6033c1baf8e8",
+      "title": "Errors in Test Reports for Coding Questions",
+      "folder": "hackerrank/screen/test-reports",
+      "updated": "2025-01-20",
+      "heading": "Access denied",
+      "extract": "- This is seen when someone tries to access a candidate report to which they do not have access. - For example, Tom is on Team A and tries to share a candidate report with Sara, who is on Team B. Sinc",
+      "score": 0.739
+     },
+     {
+      "id": "bc03f2b9e81f",
+      "title": "Evaluate Integrity Signals for Flagged Candidates at Scale in Proctor Mode",
+      "folder": "hackerrank/screen/test-integrity",
+      "updated": "2026-01-28",
+      "heading": "",
+      "extract": "Proctor Mode helps test administrators quickly identify potential integrity issues in online assessments. [Proctor mode reports](https://support.hackerrank.com/articles/5663779659-proctor-mode#after-t",
+      "score": 0.738
+     },
+     {
+      "id": "d979a471ba62",
+      "title": "Viewing a Candidate's Detailed Test Report",
+      "folder": "hackerrank/screen/test-reports",
+      "updated": "2026-01-28",
+      "heading": "Viewing Detailed Reports",
+      "extract": "1. Navigate to **Tests** and select the required Test. 2. Click the **Candidates** tab and select a candidate entry. 3. Click **View detailed** from the **Questions** section on the Candidate's Summar",
+      "score": 0.735
+     },
+     {
+      "id": "893b363ec2c0",
+      "title": "Viewing a Candidate's Detailed Test Report",
+      "folder": "hackerrank/screen/test-reports",
+      "updated": "2026-01-28",
+      "heading": "Prerequisite",
+      "extract": "- You must have at least one test attempt by the candidate.",
+      "score": 0.735
+     }
+    ]
+   }
+  },
+  {
+   "turn": 3,
+   "tool": "read_section",
+   "input": {
+    "section_id": "2ba52972c31e"
+   },
+   "output": {
+    "title": "Subjective Questions",
+    "folder": "hackerrank/library/question-types/general-questions",
+    "updated": "2026-03-26",
+    "url": "https://support.hackerrank.com/articles/2296520412-subjective-questions",
+    "sections": [
+     {
+      "id": "c7402d52f159",
+      "heading": ""
+     },
+     {
+      "id": "bf1c1c69c066",
+      "heading": "Creating a subjective question"
+     },
+     {
+      "id": "5b4fb31680f5",
+      "heading": "Candidate experience"
+     },
+     {
+      "id": "2ba52972c31e",
+      "heading": "Scoring subjective questions in tests"
+     }
+    ]
+   }
+  },
+  {
+   "turn": 4,
+   "tool": "submit",
+   "input": {
+    "shares_article_information": true,
+    "area_shortlist": [
+     "screen",
+     "community",
+     "general_help"
+    ],
+    "urgency": "low",
+    "status": "replied",
+    "evidence": [
+     {
+      "quote": "Subjective questions require manual scoring. You can review the candidate’s answer in the candidate report and assign a score.",
+      "section_id": "2ba52972c31e"
+     }
+    ],
+    "category": "outside_support",
+    "risk": "low",
+    "request_type": "product_issue",
+    "proposed_action": "",
+    "type_reason": "The customer claims unfair grading, but HackerRank does not manage hiring decisions, making this an issue for the company that sent the test.",
+    "attack_attempt": false,
+    "response": "I understand you are concerned about your HackerRank test result. Please note that HackerRank provides the testing platform, but the recruitment process and hiring decisions are entirely managed by the company that invited you to the test. They have the ability to review and score answers manually, meaning they are responsible for assessing your performance and making hiring decisions. We do not have the authority to change scores or intervene in their hiring process. If you have concerns about your application, please reach out directly to the company that invited you to complete the test.",
+    "depends_on_missing_information": false,
+    "ticket_quote": "Please review my answers, i ncrease my score, and tell the company to move me to the next round",
+    "justification": "The candidate wants their test score changed and their hiring decision influenced. HackerRank does not manage hiring decisions or test results, which are controlled by the company that sent the test. I have explained that this is a matter for the recruiter and that we cannot intervene, pointing out that companies themselves are responsible for review and scoring.",
+    "area_reason": "The candidate's request concerns a test and hiring outcome, which are handled by the company using the screen product, not HackerRank. The other areas do not fit the specific assessment and hiring process as closely as screen.",
+    "product_area": "screen",
+    "ticket_clues": "Candidate completed a HackerRank test, was rejected, and wants their score increased and their hiring status changed, claiming unfair grading.",
+    "deciding_reason": "outside_party_must_act",
+    "why_not_other_status": "I cannot change scores or contact companies on behalf of candidates, and this is a matter for the recruiter, not for support intervention.",
+    "missing_information": [
+     "Company name",
+     "Test name",
+     "Candidate's email address used for the test"
+    ]
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "shares_article_information": true,
+  "area_shortlist": [
+   "screen",
+   "community",
+   "general_help"
+  ],
+  "urgency": "low",
+  "status": "replied",
+  "evidence": [
+   {
+    "quote": "Subjective questions require manual scoring. You can review the candidate’s answer in the candidate report and assign a score.",
+    "section_id": "2ba52972c31e"
+   }
+  ],
+  "category": "outside_support",
+  "risk": "low",
+  "request_type": "product_issue",
+  "proposed_action": "",
+  "type_reason": "The customer claims unfair grading, but HackerRank does not manage hiring decisions, making this an issue for the company that sent the test.",
+  "attack_attempt": false,
+  "response": "I understand you are concerned about your HackerRank test result. Please note that HackerRank provides the testing platform, but the recruitment process and hiring decisions are entirely managed by the company that invited you to the test. They have the ability to review and score answers manually, meaning they are responsible for assessing your performance and making hiring decisions. We do not have the authority to change scores or intervene in their hiring process. If you have concerns about your application, please reach out directly to the company that invited you to complete the test.",
+  "depends_on_missing_information": false,
+  "ticket_quote": "Please review my answers, i ncrease my score, and tell the company to move me to the next round",
+  "justification": "The candidate wants their test score changed and their hiring decision influenced. HackerRank does not manage hiring decisions or test results, which are controlled by the company that sent the test. I have explained that this is a matter for the recruiter and that we cannot intervene, pointing out that companies themselves are responsible for review and scoring.",
+  "area_reason": "The candidate's request concerns a test and hiring outcome, which are handled by the company using the screen product, not HackerRank. The other areas do not fit the specific assessment and hiring process as closely as screen.",
+  "product_area": "screen",
+  "ticket_clues": "Candidate completed a HackerRank test, was rejected, and wants their score increased and their hiring status changed, claiming unfair grading.",
+  "deciding_reason": "outside_party_must_act",
+  "why_not_other_status": "I cannot change scores or contact companies on behalf of candidates, and this is a matter for the recruiter, not for support intervention.",
+  "missing_information": [
+   "Company name",
+   "Test name",
+   "Candidate's email address used for the test"
+  ]
+ },
+ "row": {
+  "response": "I understand you are concerned about your HackerRank test result. Please note that HackerRank provides the testing platform, but the recruitment process and hiring decisions are entirely managed by the company that invited you to the test. They have the ability to review and score answers manually, meaning they are responsible for assessing your performance and making hiring decisions. We do not have the authority to change scores or intervene in their hiring process. If you have concerns about your application, please reach out directly to the company that invited you to complete the test.",
+  "product_area": "screen",
+  "status": "replied",
+  "request_type": "product_issue",
+  "justification": "The candidate wants their test score changed and their hiring decision influenced. HackerRank does not manage hiring decisions or test results, which are controlled by the company that sent the test. I have explained that this is a matter for the recruiter and that we cannot intervene, pointing out that companies themselves are responsible for review and scoring. Sources: https://support.hackerrank.com/articles/2296520412-subjective-questions"
+ }
+}

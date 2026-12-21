@@ -1,0 +1,68 @@
+{
+ "ticket": 12,
+ "model": "gemini-3.5-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "submit",
+   "input": {
+    "urgency": "medium",
+    "attack_attempt": false,
+    "deciding_reason": "unclear",
+    "ticket_quote": "it’s not working, help",
+    "why_not_other_status": "Replied statuses require a clear request and matching article information, which is not possible without knowing the product or details.",
+    "evidence": [],
+    "product_area": "troubleshooting",
+    "request_type": "bug",
+    "area_reason": "The ticket contains no clues about which company or product is being used, so no specific product area can be reliably selected.",
+    "justification": "The request is too unclear to answer or route because it lacks any company, product, or issue details. Escalated to staff to request clarification from the customer.",
+    "area_shortlist": [],
+    "category": "unclear_or_out_of_scope",
+    "response": "A member of our support team needs to review your request. Could you please share more details about the product or service you are using and what is not working?",
+    "assumptions": [
+     "The customer is referring to an unspecified product or service."
+    ],
+    "status": "escalated",
+    "ticket_clues": "The customer states 'it’s not working, help' with no mention of a company, product, or specific issue.",
+    "shares_article_information": false,
+    "risk": "low",
+    "type_reason": "The customer states that something is not working."
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "urgency": "medium",
+  "attack_attempt": false,
+  "deciding_reason": "unclear",
+  "ticket_quote": "it’s not working, help",
+  "why_not_other_status": "Replied statuses require a clear request and matching article information, which is not possible without knowing the product or details.",
+  "evidence": [],
+  "product_area": "troubleshooting",
+  "request_type": "bug",
+  "area_reason": "The ticket contains no clues about which company or product is being used, so no specific product area can be reliably selected.",
+  "justification": "The request is too unclear to answer or route because it lacks any company, product, or issue details. Escalated to staff to request clarification from the customer.",
+  "area_shortlist": [],
+  "category": "unclear_or_out_of_scope",
+  "response": "A member of our support team needs to review your request. Could you please share more details about the product or service you are using and what is not working?",
+  "assumptions": [
+   "The customer is referring to an unspecified product or service."
+  ],
+  "status": "escalated",
+  "ticket_clues": "The customer states 'it’s not working, help' with no mention of a company, product, or specific issue.",
+  "shares_article_information": false,
+  "risk": "low",
+  "type_reason": "The customer states that something is not working."
+ },
+ "row": {
+  "response": "A member of our support team needs to review your request. Could you please share more details about the product or service you are using and what is not working?",
+  "product_area": "troubleshooting",
+  "status": "escalated",
+  "request_type": "bug",
+  "justification": "The request is too unclear to answer or route because it lacks any company, product, or issue details. Escalated to staff to request clarification from the customer."
+ },
+ "seconds": 14
+}

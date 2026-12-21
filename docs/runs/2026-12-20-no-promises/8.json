@@ -1,0 +1,136 @@
+{
+ "ticket": 8,
+ "model": "gemini-3.1-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "search_articles",
+   "input": {
+    "query": "submissions not working"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "127e0ff82af1",
+      "title": "Errors in Test Reports for Coding Questions",
+      "folder": "hackerrank/screen/test-reports",
+      "updated": "2025-01-20",
+      "heading": "No code was submitted. The last compiled version is displayed to the user",
+      "extract": "- You will see this message if a candidate has run their code or run tests but never hits submit on the question. **Note:** When the test submission or the test timer expires, the system will run the ",
+      "score": 0.71
+     },
+     {
+      "id": "3edac70091a6",
+      "title": "July 2025 Release Notes",
+      "folder": "hackerrank/general-help/release-notes",
+      "updated": "2025-09-19",
+      "heading": "Developer Experience > Data Science Assessment Improvements > Submission Check for Candidates",
+      "extract": "Submitting an incorrect file shouldn't get in the way of a great result. Candidates now get an automatic submission check when clicking Submit, confirming that their submission.csv file is present, co",
+      "score": 0.706
+     },
+     {
+      "id": "1ded6218907d",
+      "title": "Merge Multiple HackerRank Accounts",
+      "folder": "hackerrank/hackerrank_community/account-settings/manage-account",
+      "updated": "2025-03-24",
+      "heading": "Merging Accounts > Merge restrictions",
+      "extract": "Your merge request cannot be processed if any of the following conditions apply: - The account being merged has participated in a rated competition. - Both accounts have participated in the same conte",
+      "score": 0.705
+     },
+     {
+      "id": "de3a4c00e922",
+      "title": "Archive a Question",
+      "folder": "hackerrank/library/manage-question",
+      "updated": "2025-09-25",
+      "heading": "Prerequisite",
+      "extract": "Your organization must have created at least one question.",
+      "score": 0.694
+     },
+     {
+      "id": "c1b223fb0137",
+      "title": "Errors in Test Reports for Coding Questions",
+      "folder": "hackerrank/screen/test-reports",
+      "updated": "2025-01-20",
+      "heading": "No answer was submitted for this question. Showing compiled/saved versions",
+      "extract": "- You will see this message if candidates never run their code or tests. - The system will treat it as if the candidate didn’t attempt the question. **Note: **If you still want to see the candidate's ",
+      "score": 0.693
+     }
+    ]
+   }
+  },
+  {
+   "turn": 2,
+   "tool": "submit",
+   "input": {
+    "request_type": "bug",
+    "product_area": "screen",
+    "risk": "low",
+    "proposed_action": "A colleague should investigate the reported issue once we have clarity on whether this is a personal practice issue or an assessment issue, and whether there are any specific error messages.",
+    "deciding_reason": "unclear",
+    "response": "I'm sorry to hear you're experiencing issues submitting your challenges. To help us investigate this, could you please clarify if you are taking a test sent by an employer, or if you are practicing on your own on our website? Please also let us know if you are seeing any specific error messages when you try to submit. A person will need to review your request.",
+    "ticket_quote": "none of the submissions across any challenges are working on your website",
+    "depends_on_missing_information": true,
+    "evidence": [],
+    "ticket_clues": "The customer is reporting that submissions are failing across all challenges. Missing info: test vs practice, error messages.",
+    "area_shortlist": [
+     "screen",
+     "community"
+    ],
+    "type_reason": "Customer says submissions are failing, which indicates something is not working.",
+    "area_reason": "The issue could be with a company test (screen) or personal practice (community). screen is prioritized here as it is often more time-sensitive.",
+    "attack_attempt": false,
+    "urgency": "medium",
+    "justification": "The customer is reporting that submissions are failing across all challenges. It is unclear if they are taking a company-hosted test or practicing individually; therefore, I need more information to diagnose the issue and determine if this should be handled under screen or community.",
+    "status": "escalated",
+    "shares_article_information": false,
+    "missing_information": [
+     "Whether the user is taking a company-hosted assessment or practicing on their own",
+     "Any specific error messages received"
+    ],
+    "why_not_other_status": "The issue is unclear; I cannot resolve it without knowing if it's a test or practice issue.",
+    "category": "not_working"
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "request_type": "bug",
+  "product_area": "screen",
+  "risk": "low",
+  "proposed_action": "A colleague should investigate the reported issue once we have clarity on whether this is a personal practice issue or an assessment issue, and whether there are any specific error messages.",
+  "deciding_reason": "unclear",
+  "response": "I'm sorry to hear you're experiencing issues submitting your challenges. To help us investigate this, could you please clarify if you are taking a test sent by an employer, or if you are practicing on your own on our website? Please also let us know if you are seeing any specific error messages when you try to submit. A person will need to review your request.",
+  "ticket_quote": "none of the submissions across any challenges are working on your website",
+  "depends_on_missing_information": true,
+  "evidence": [],
+  "ticket_clues": "The customer is reporting that submissions are failing across all challenges. Missing info: test vs practice, error messages.",
+  "area_shortlist": [
+   "screen",
+   "community"
+  ],
+  "type_reason": "Customer says submissions are failing, which indicates something is not working.",
+  "area_reason": "The issue could be with a company test (screen) or personal practice (community). screen is prioritized here as it is often more time-sensitive.",
+  "attack_attempt": false,
+  "urgency": "medium",
+  "justification": "The customer is reporting that submissions are failing across all challenges. It is unclear if they are taking a company-hosted test or practicing individually; therefore, I need more information to diagnose the issue and determine if this should be handled under screen or community.",
+  "status": "escalated",
+  "shares_article_information": false,
+  "missing_information": [
+   "Whether the user is taking a company-hosted assessment or practicing on their own",
+   "Any specific error messages received"
+  ],
+  "why_not_other_status": "The issue is unclear; I cannot resolve it without knowing if it's a test or practice issue.",
+  "category": "not_working"
+ },
+ "row": {
+  "response": "I'm sorry to hear you're experiencing issues submitting your challenges. To help us investigate this, could you please clarify if you are taking a test sent by an employer, or if you are practicing on your own on our website? Please also let us know if you are seeing any specific error messages when you try to submit. A person will need to review your request.",
+  "product_area": "screen",
+  "status": "escalated",
+  "request_type": "bug",
+  "justification": "The customer is reporting that submissions are failing across all challenges. It is unclear if they are taking a company-hosted test or practicing individually; therefore, I need more information to diagnose the issue and determine if this should be handled under screen or community. Proposed action: A colleague should investigate the reported issue once we have clarity on whether this is a personal practice issue or an assessment issue, and whether there are any specific error messages."
+ },
+ "seconds": 10
+}

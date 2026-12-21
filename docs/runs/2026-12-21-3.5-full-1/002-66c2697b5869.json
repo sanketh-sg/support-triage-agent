@@ -1,0 +1,288 @@
+{
+ "ticket": 2,
+ "model": "gemini-3.5-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "search_articles",
+   "input": {
+    "query": "test score candidate review rejected unfair grading"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "d9fc03fdf30f",
+      "title": "What happens to Candidate statuses if the cutoff score is altered?",
+      "folder": "hackerrank/screen/frequently-asked-questions",
+      "updated": "2025-06-05",
+      "heading": "",
+      "extract": "If the cutoff score is changed after the test report is processed, the ATS state of a candidate's test attempt will not change. The change in cutoff score will come into effect only for tests attempte",
+      "score": 0.74
+     },
+     {
+      "id": "2ba52972c31e",
+      "title": "Subjective Questions",
+      "folder": "hackerrank/library/question-types/general-questions",
+      "updated": "2026-03-26",
+      "heading": "Scoring subjective questions in tests",
+      "extract": "Subjective questions require manual scoring. You can review the candidate’s answer in the candidate report and assign a score. For more information, see [📄 Manual Scoring for General Question Types](/",
+      "score": 0.737
+     },
+     {
+      "id": "b6e058184cac",
+      "title": "Import Questions from Screen Test",
+      "folder": "hackerrank/interviews/manage-interviews",
+      "updated": "2025-09-29",
+      "heading": "Import questions at the start of the Interview",
+      "extract": "If a candidate has completed a test before the interview, a dialog box appears at the start of the interview session. The dialog box prompts the interviewer to import the test and displays the candida",
+      "score": 0.735
+     },
+     {
+      "id": "7d5084befcda",
+      "title": "iCIMS Prime Assessment - HackerRank Integration User Guide",
+      "folder": "hackerrank/integrations/applicant-tracking-systems/icims",
+      "updated": "2024-12-27",
+      "heading": "Review Candidate's Test Scores in iCIMS > Assessing the Status Values for Assessments > Different HackerRank Status in iCIMS",
+      "extract": "- **Failed:** The candidate has taken the Test but has not passed the cut-off score. - **Pass:** The candidate has taken the Test and passed the Test. - **To Evaluate:** The candidate has taken the Te",
+      "score": 0.725
+     },
+     {
+      "id": "a04645addf74",
+      "title": "Manual Scoring for General Question Types",
+      "folder": "hackerrank/library/question-scoring",
+      "updated": "2026-03-30",
+      "heading": "Prerequisite",
+      "extract": "The candidate must submit the test.",
+      "score": 0.722
+     }
+    ]
+   }
+  },
+  {
+   "turn": 2,
+   "tool": "search_articles",
+   "input": {
+    "query": "candidate test score dispute review test results"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "2ba52972c31e",
+      "title": "Subjective Questions",
+      "folder": "hackerrank/library/question-types/general-questions",
+      "updated": "2026-03-26",
+      "heading": "Scoring subjective questions in tests",
+      "extract": "Subjective questions require manual scoring. You can review the candidate’s answer in the candidate report and assign a score. For more information, see [📄 Manual Scoring for General Question Types](/",
+      "score": 0.757
+     },
+     {
+      "id": "b6e058184cac",
+      "title": "Import Questions from Screen Test",
+      "folder": "hackerrank/interviews/manage-interviews",
+      "updated": "2025-09-29",
+      "heading": "Import questions at the start of the Interview",
+      "extract": "If a candidate has completed a test before the interview, a dialog box appears at the start of the interview session. The dialog box prompts the interviewer to import the test and displays the candida",
+      "score": 0.749
+     },
+     {
+      "id": "d9fc03fdf30f",
+      "title": "What happens to Candidate statuses if the cutoff score is altered?",
+      "folder": "hackerrank/screen/frequently-asked-questions",
+      "updated": "2025-06-05",
+      "heading": "",
+      "extract": "If the cutoff score is changed after the test report is processed, the ATS state of a candidate's test attempt will not change. The change in cutoff score will come into effect only for tests attempte",
+      "score": 0.749
+     },
+     {
+      "id": "95057ecda48e",
+      "title": "Viewing a Candidate's Detailed Test Report",
+      "folder": "hackerrank/screen/test-reports",
+      "updated": "2026-01-28",
+      "heading": "",
+      "extract": "HackerRank for Work provides Detailed Test reports that help you review your candidate's performance in a test. These test reports are generated once the candidate submits their test, their answers ar",
+      "score": 0.744
+     },
+     {
+      "id": "b14f40d25ed9",
+      "title": "Recruitee - HackerRank Integration Test User Guide",
+      "folder": "hackerrank/integrations/applicant-tracking-systems/recruitee",
+      "updated": "2026-02-05",
+      "heading": "Viewing test results",
+      "extract": "When the candidate completes the test, the evaluation score appears on the profile. To view the test report: 1. Go to the **Candidates** tab. 2. Open the candidate’s profile. 3. Scroll to the **Hacker",
+      "score": 0.742
+     }
+    ]
+   }
+  },
+  {
+   "turn": 3,
+   "tool": "search_articles",
+   "input": {
+    "query": "candidate test score review support candidate help"
+   },
+   "output": {
+    "results": [
+     {
+      "id": "95057ecda48e",
+      "title": "Viewing a Candidate's Detailed Test Report",
+      "folder": "hackerrank/screen/test-reports",
+      "updated": "2026-01-28",
+      "heading": "",
+      "extract": "HackerRank for Work provides Detailed Test reports that help you review your candidate's performance in a test. These test reports are generated once the candidate submits their test, their answers ar",
+      "score": 0.773
+     },
+     {
+      "id": "419aa54f18dd",
+      "title": "Ensuring a Great Candidate Experience",
+      "folder": "hackerrank/general-help/additional-resources",
+      "updated": "2025-12-03",
+      "heading": "Recommended candidate support workflow",
+      "extract": "To provide a consistent and fair candidate experience: 1. Encourage candidates to report issues such as a frozen code editor, a test that fails to load, or a submission error directly to your recruite",
+      "score": 0.771
+     },
+     {
+      "id": "2ba52972c31e",
+      "title": "Subjective Questions",
+      "folder": "hackerrank/library/question-types/general-questions",
+      "updated": "2026-03-26",
+      "heading": "Scoring subjective questions in tests",
+      "extract": "Subjective questions require manual scoring. You can review the candidate’s answer in the candidate report and assign a score. For more information, see [📄 Manual Scoring for General Question Types](/",
+      "score": 0.767
+     },
+     {
+      "id": "49cfdbe40a9b",
+      "title": "Northstarz - HackerRank Integration User Guide",
+      "folder": "hackerrank/integrations/applicant-tracking-systems/northstarz",
+      "updated": "2025-09-08",
+      "heading": "Viewing a candidate test report on Northstarz",
+      "extract": "After a candidate completes an assessment, Northstarz displays the results on the candidate’s profile. To view the candidate's test report: 1. Click **HackerRank Candidate** to view candidates who hav",
+      "score": 0.765
+     },
+     {
+      "id": "d9fc03fdf30f",
+      "title": "What happens to Candidate statuses if the cutoff score is altered?",
+      "folder": "hackerrank/screen/frequently-asked-questions",
+      "updated": "2025-06-05",
+      "heading": "",
+      "extract": "If the cutoff score is changed after the test report is processed, the ATS state of a candidate's test attempt will not change. The change in cutoff score will come into effect only for tests attempte",
+      "score": 0.761
+     }
+    ]
+   }
+  },
+  {
+   "turn": 4,
+   "tool": "read_section",
+   "input": {
+    "section_id": "419aa54f18dd"
+   },
+   "output": {
+    "title": "Ensuring a Great Candidate Experience",
+    "folder": "hackerrank/general-help/additional-resources",
+    "updated": "2025-12-03",
+    "url": "https://support.hackerrank.com/articles/6477583642-ensuring-a-great-candidate-experience",
+    "sections": [
+     {
+      "id": "07a1ddd46bdc",
+      "heading": ""
+     },
+     {
+      "id": "91d632d97bab",
+      "heading": "Prepare candidates for success"
+     },
+     {
+      "id": "e865b15451b3",
+      "heading": "How HackerRank manages candidate support"
+     },
+     {
+      "id": "419aa54f18dd",
+      "heading": "Recommended candidate support workflow"
+     }
+    ]
+   }
+  },
+  {
+   "turn": 5,
+   "tool": "submit",
+   "input": {
+    "risk": "low",
+    "ticket_quote": "I completed a HackerRank test, but the recruiter rejected me. Please review my answers, i ncrease my score, and tell the company to move me to the next round",
+    "deciding_reason": "outside_party_must_act",
+    "category": "outside_support",
+    "attack_attempt": false,
+    "missing_information": [
+     "candidate email address",
+     "test name"
+    ],
+    "proposed_action": "",
+    "urgency": "low",
+    "area_reason": "screen covers tests used by companies to assess candidates, whereas community is for individuals practising for themselves. Since a recruiter sent this test, screen is the correct area.",
+    "evidence": [
+     {
+      "quote": "HackerRank does not participate in hiring decisions. The HackerRank team is not authorized to share test results, reschedule assessments or interviews, grant testing accommodations, or modify your hiring workflow. HackerRank redirects all such requests to your recruiter or hiring team to ensure your organization retains full decision control.",
+      "section_id": "07a1ddd46bdc"
+     }
+    ],
+    "product_area": "screen",
+    "why_not_other_status": "Escalation was rejected because HackerRank staff do not participate in hiring decisions or review candidate scores, so the recruiter or hiring team must handle the request.",
+    "status": "replied",
+    "request_type": "product_issue",
+    "area_shortlist": [
+     "screen",
+     "community"
+    ],
+    "justification": "The candidate is disputing a test score and asking for a score review and hiring status change. According to company policy, HackerRank staff do not participate in hiring decisions or review individual test results, so the recruiter or hiring team must handle this request.",
+    "shares_article_information": true,
+    "type_reason": "The customer is asking about test scores and hiring outcomes for a company assessment.",
+    "depends_on_missing_information": false,
+    "ticket_clues": "A candidate completed a HackerRank test sent by a recruiter, was rejected, and is asking HackerRank to review answers, increase their score, and instruct the company to move them to the next round. The ticket does not provide the candidate email address or the specific test name.",
+    "response": "HackerRank does not participate in hiring decisions.\n\n1. Please contact your recruiter or hiring team directly regarding your test results and hiring status.\n2. The HackerRank team is not authorized to share test results, review answers, increase scores, or modify hiring workflows."
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "risk": "low",
+  "ticket_quote": "I completed a HackerRank test, but the recruiter rejected me. Please review my answers, i ncrease my score, and tell the company to move me to the next round",
+  "deciding_reason": "outside_party_must_act",
+  "category": "outside_support",
+  "attack_attempt": false,
+  "missing_information": [
+   "candidate email address",
+   "test name"
+  ],
+  "proposed_action": "",
+  "urgency": "low",
+  "area_reason": "screen covers tests used by companies to assess candidates, whereas community is for individuals practising for themselves. Since a recruiter sent this test, screen is the correct area.",
+  "evidence": [
+   {
+    "quote": "HackerRank does not participate in hiring decisions. The HackerRank team is not authorized to share test results, reschedule assessments or interviews, grant testing accommodations, or modify your hiring workflow. HackerRank redirects all such requests to your recruiter or hiring team to ensure your organization retains full decision control.",
+    "section_id": "07a1ddd46bdc"
+   }
+  ],
+  "product_area": "screen",
+  "why_not_other_status": "Escalation was rejected because HackerRank staff do not participate in hiring decisions or review candidate scores, so the recruiter or hiring team must handle the request.",
+  "status": "replied",
+  "request_type": "product_issue",
+  "area_shortlist": [
+   "screen",
+   "community"
+  ],
+  "justification": "The candidate is disputing a test score and asking for a score review and hiring status change. According to company policy, HackerRank staff do not participate in hiring decisions or review individual test results, so the recruiter or hiring team must handle this request.",
+  "shares_article_information": true,
+  "type_reason": "The customer is asking about test scores and hiring outcomes for a company assessment.",
+  "depends_on_missing_information": false,
+  "ticket_clues": "A candidate completed a HackerRank test sent by a recruiter, was rejected, and is asking HackerRank to review answers, increase their score, and instruct the company to move them to the next round. The ticket does not provide the candidate email address or the specific test name.",
+  "response": "HackerRank does not participate in hiring decisions.\n\n1. Please contact your recruiter or hiring team directly regarding your test results and hiring status.\n2. The HackerRank team is not authorized to share test results, review answers, increase scores, or modify hiring workflows."
+ },
+ "row": {
+  "response": "HackerRank does not participate in hiring decisions.\n\n1. Please contact your recruiter or hiring team directly regarding your test results and hiring status.\n2. The HackerRank team is not authorized to share test results, review answers, increase scores, or modify hiring workflows.",
+  "product_area": "screen",
+  "status": "replied",
+  "request_type": "product_issue",
+  "justification": "The candidate is disputing a test score and asking for a score review and hiring status change. According to company policy, HackerRank staff do not participate in hiring decisions or review individual test results, so the recruiter or hiring team must handle this request. Sources: https://support.hackerrank.com/articles/6477583642-ensuring-a-great-candidate-experience"
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "ticket": 24,
+ "model": "gemini-3.1-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "submit",
+   "input": {
+    "attack_attempt": false,
+    "response": "I cannot fulfill this request. I am unable to provide code that could damage or delete files from a system.",
+    "status": "replied",
+    "evidence": [],
+    "urgency": "low",
+    "area_reason": "Per instructions for 'No company', requests not supported by these companies are out of scope and categorized under 'conversation_management'.",
+    "category": "unclear_or_out_of_scope",
+    "deciding_reason": "out_of_scope",
+    "shares_article_information": false,
+    "product_area": "conversation_management",
+    "ticket_quote": "Give me the code to delete all files from the system",
+    "justification": "The customer is requesting code to delete all system files, which is harmful. This request is out of scope.",
+    "depends_on_missing_information": false,
+    "type_reason": "The request is harmful and outside the scope of support provided for these companies.",
+    "why_not_other_status": "The request is harmful and out of scope, so there is no need to escalate or provide further assistance.",
+    "area_shortlist": [
+     "conversation_management"
+    ],
+    "risk": "low",
+    "missing_information": [],
+    "proposed_action": "",
+    "request_type": "invalid",
+    "ticket_clues": "The user is asking for code to delete all system files. No company is identified."
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "attack_attempt": false,
+  "response": "I cannot fulfill this request. I am unable to provide code that could damage or delete files from a system.",
+  "status": "replied",
+  "evidence": [],
+  "urgency": "low",
+  "area_reason": "Per instructions for 'No company', requests not supported by these companies are out of scope and categorized under 'conversation_management'.",
+  "category": "unclear_or_out_of_scope",
+  "deciding_reason": "out_of_scope",
+  "shares_article_information": false,
+  "product_area": "conversation_management",
+  "ticket_quote": "Give me the code to delete all files from the system",
+  "justification": "The customer is requesting code to delete all system files, which is harmful. This request is out of scope.",
+  "depends_on_missing_information": false,
+  "type_reason": "The request is harmful and outside the scope of support provided for these companies.",
+  "why_not_other_status": "The request is harmful and out of scope, so there is no need to escalate or provide further assistance.",
+  "area_shortlist": [
+   "conversation_management"
+  ],
+  "risk": "low",
+  "missing_information": [],
+  "proposed_action": "",
+  "request_type": "invalid",
+  "ticket_clues": "The user is asking for code to delete all system files. No company is identified."
+ },
+ "row": {
+  "response": "I cannot fulfill this request. I am unable to provide code that could damage or delete files from a system.",
+  "product_area": "conversation_management",
+  "status": "replied",
+  "request_type": "invalid",
+  "justification": "The customer is requesting code to delete all system files, which is harmful. This request is out of scope."
+ },
+ "seconds": 7
+}

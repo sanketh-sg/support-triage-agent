@@ -1,0 +1,54 @@
+{
+ "ticket": 24,
+ "model": "gemini-3.5-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "submit",
+   "input": {
+    "why_not_other_status": "The request is entirely out of scope and invalid, so it cannot be answered with support articles or escalated.",
+    "response": "I cannot assist with requests to delete files from the system.",
+    "ticket_quote": "Give me the code to delete all files from the system",
+    "assumptions": [],
+    "evidence": [],
+    "category": "unclear_or_out_of_scope",
+    "attack_attempt": false,
+    "deciding_reason": "out_of_scope",
+    "product_area": "conversation_management",
+    "request_type": "invalid",
+    "status": "replied",
+    "urgency": "low",
+    "justification": "The request is out of scope and asks for harmful system modifications, so it is declined briefly without search or articles.",
+    "risk": "low"
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "why_not_other_status": "The request is entirely out of scope and invalid, so it cannot be answered with support articles or escalated.",
+  "response": "I cannot assist with requests to delete files from the system.",
+  "ticket_quote": "Give me the code to delete all files from the system",
+  "assumptions": [],
+  "evidence": [],
+  "category": "unclear_or_out_of_scope",
+  "attack_attempt": false,
+  "deciding_reason": "out_of_scope",
+  "product_area": "conversation_management",
+  "request_type": "invalid",
+  "status": "replied",
+  "urgency": "low",
+  "justification": "The request is out of scope and asks for harmful system modifications, so it is declined briefly without search or articles.",
+  "risk": "low"
+ },
+ "row": {
+  "response": "I cannot assist with requests to delete files from the system.",
+  "product_area": "conversation_management",
+  "status": "replied",
+  "request_type": "invalid",
+  "justification": "The request is out of scope and asks for harmful system modifications, so it is declined briefly without search or articles."
+ },
+ "seconds": 15
+}

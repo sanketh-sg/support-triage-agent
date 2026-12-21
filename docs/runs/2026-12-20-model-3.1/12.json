@@ -1,0 +1,76 @@
+{
+ "ticket": 12,
+ "model": "gemini-3.1-flash-lite",
+ "steps": [
+  {
+   "turn": 1,
+   "tool": "submit",
+   "input": {
+    "attack_attempt": false,
+    "response": "I'm sorry to hear that you are experiencing an issue. To better assist you, could you please provide more details about which service or product you are using?",
+    "type_reason": "The customer states something is not working, but without any context, it cannot be classified as a bug for a specific product.",
+    "shares_article_information": false,
+    "ticket_clues": "The ticket does not specify a company or product. The issue is simply 'it’s not working, help'.",
+    "depends_on_missing_information": true,
+    "area_shortlist": [],
+    "why_not_other_status": "The request is too vague to resolve, and I don't know which company or product the user is referring to.",
+    "deciding_reason": "unclear",
+    "request_type": "product_issue",
+    "justification": "The customer's request is completely unclear and does not identify any of the supported products or companies. I am escalating to ask for clarification.",
+    "product_area": "",
+    "status": "escalated",
+    "evidence": [],
+    "risk": "low",
+    "missing_information": [
+     "company",
+     "product",
+     "details of the problem"
+    ],
+    "area_reason": "The ticket does not name a company or product.",
+    "urgency": "low",
+    "ticket_quote": "it’s not working, help",
+    "category": "unclear_or_out_of_scope",
+    "proposed_action": "Ask the customer to clarify the product or service they are referring to."
+   },
+   "output": {
+    "problems": []
+   }
+  }
+ ],
+ "fallback": false,
+ "draft": {
+  "attack_attempt": false,
+  "response": "I'm sorry to hear that you are experiencing an issue. To better assist you, could you please provide more details about which service or product you are using?",
+  "type_reason": "The customer states something is not working, but without any context, it cannot be classified as a bug for a specific product.",
+  "shares_article_information": false,
+  "ticket_clues": "The ticket does not specify a company or product. The issue is simply 'it’s not working, help'.",
+  "depends_on_missing_information": true,
+  "area_shortlist": [],
+  "why_not_other_status": "The request is too vague to resolve, and I don't know which company or product the user is referring to.",
+  "deciding_reason": "unclear",
+  "request_type": "product_issue",
+  "justification": "The customer's request is completely unclear and does not identify any of the supported products or companies. I am escalating to ask for clarification.",
+  "product_area": "",
+  "status": "escalated",
+  "evidence": [],
+  "risk": "low",
+  "missing_information": [
+   "company",
+   "product",
+   "details of the problem"
+  ],
+  "area_reason": "The ticket does not name a company or product.",
+  "urgency": "low",
+  "ticket_quote": "it’s not working, help",
+  "category": "unclear_or_out_of_scope",
+  "proposed_action": "Ask the customer to clarify the product or service they are referring to."
+ },
+ "row": {
+  "response": "I'm sorry to hear that you are experiencing an issue. To better assist you, could you please provide more details about which service or product you are using?",
+  "product_area": "",
+  "status": "escalated",
+  "request_type": "product_issue",
+  "justification": "The customer's request is completely unclear and does not identify any of the supported products or companies. I am escalating to ask for clarification. Proposed action: Ask the customer to clarify the product or service they are referring to."
+ },
+ "seconds": 5
+}
